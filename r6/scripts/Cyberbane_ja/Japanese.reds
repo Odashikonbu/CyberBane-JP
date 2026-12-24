@@ -1326,7 +1326,7 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-TitleNaming-Wraiths", "レイス"); // EN: "Wraiths"
     this.Text("Cyberbane-TitleNaming-NCPD", "NCPD"); // EN: "NCPD"
     // {0} s
-    this.Text("Cyberbane-TitleNaming-S", "{0}の"); // EN: "{0}'s"
+    this.Text("Cyberbane-TitleNaming-S", "{0}"); // EN: "{0}'s"
     // {0} token
     this.Text("Cyberbane-TitleNaming-ButcherOf", "{0}の虐殺者"); // EN: "Butcher of {0}"
     // {0} token
