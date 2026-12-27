@@ -124,10 +124,8 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
   protected func DefineSettings() -> Void {
     // Keep this line in every language, translated or not: Cyberbane asks the game for it to learn whether mod texts
     // load on this setup at all.
-    // NEW: translate this line
     this.Text("Cyberbane-Probe", "ok"); // EN: "ok"
     // A notice, once a session, on a game whose mod texts do not load (Codeware's localization is not running).
-    // NEW: translate this line
     this.Text("Cyberbane-Localization-NotLoading", "MODのテキストを通常の方法で読み込めないため、Cyberbaneが独自に取得しています。解消するまではMOD設定に Cyberbane-Settings-Enabled などのキーが表示されます。ゲームのバージョンに合ったCodewareとRED4extに更新してください。詳細はログを確認してください。"); // EN: "your game is not loading mods' texts the usual way, so Cyberbane looks up its own. Mod Settings will still show keys like Cyberbane-Settings-Enabled until that is fixed: update Codeware and RED4ext for your game version. The log says more."
     // ---- Settings: categories -------------------------------------------
     this.Text("Cyberbane-Settings-Category-General", "一般"); // EN: "General"
@@ -235,9 +233,7 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Settings-OneOfTheirs-Desc", "同盟ギャングから加入を提案されることがある。受諾すると、その勢力の色を身にまとった扱いになり、敵対勢力にも所属が知られ、仲間から挨拶される。週1回の頼み事を無視すると評判が下がる。脱退もできるが代償がある。オフでは提案されない。"); // EN: "A gang that is Allied with you may offer to make you one of its own. Say yes to any of its people and you count as wearing their colours everywhere, their enemies know you as one of them, their people greet you, and once a week they ask a favour that costs standing if you ignore it. You can leave whenever you like, at a cost. Off, and nobody makes the offer."
     this.Text("Cyberbane-Settings-Ransom", "身代金"); // EN: "Ransom"
     this.Text("Cyberbane-Settings-Ransom-Desc", "降伏したギャングに話しかけ、身代金を所属組織に要求できる。支払いに応じるか、実力で奪還しに来る。敵対ギャングへ引き渡すことも可能。「降伏」の有効化が必要。オフでは解放のみ。"); // EN: "Talk to a ganger who has given up: hold them for their gang's money, which they pay or come to take back by force, or hand them to a gang at war with theirs. Needs Gangers surrender on. Off, and you can only let them go."
-    // NEW: translate this line
     this.Text("Cyberbane-Settings-Netrunning", "ネットランニング"); // EN: "Netrunning"
-    // NEW: translate this line
     this.Text("Cyberbane-Settings-Netrunning-Desc", "サイバーデッキ装備時、降伏したギャングに話しかけて口座を空にできる。行状が悪化し、相手のギャングにも伝わる。拠点内のアクセスポイント、または構成員へのリモート・ブリーチからネットワークに侵入し、資金の一部を奪える。味方化したドローンやアンドロイドは、ハックが切れるまでVについてくる。オフでも通常のクイックハックは使える。"); // EN: "With a cyberdeck in: empty the account of a ganger who has given up (talk to them; it costs some Conduct and their gang hears of it), take a cut of a stronghold's money by breaching its network from inside (an access point, or one of its people by Remote Breach), and have a drone or android you set friendly follow you until the hack wears off. Off, the game's own hacks work as they always do."
     this.Text("Cyberbane-Settings-TalkLies", "街に偽情報を流す"); // EN: "Feed the street a lie"
     this.Text("Cyberbane-Settings-TalkLies-Desc", "おしゃべりな通行人や怯えたギャングに「街を出た」と嘘を広めさせれば、追手が誤った場所を探してしばらく追跡が弱まる。嘘が下手だったり、相手が嘘を生業にしていたりすると逆に売られる。オフでは選択肢が出ない。"); // EN: "Tell a talkative passer-by or a frightened ganger that you have left town, and whoever is after you starts looking in the wrong place and cools off for a while. A bad liar, or a listener who lies for a living, sells you out instead. Off, and the line is not offered."
@@ -288,11 +284,8 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Settings-MaxRivals-Desc", "同時に活動するライバルの最大数。上限に達すると新しいライバルは生まれず、既存のライバルがより素早く接近する。"); // EN: "How many Rivals you carry at once. At the limit nobody new takes against you, and the ones you have close in faster."
     this.Text("Cyberbane-Settings-DeathsRemembered-Desc", "Vを殺した相手がライバルとして再登場する。"); // EN: "Whether whoever kills you can come back as a Rival."
     this.Text("Cyberbane-Settings-RivalHideouts-Desc", "ギャングや街の住民が、ライバルの最終目撃地点をメッセージで教えることがある。徒歩で向かうと、不意を突ける場合がある。"); // EN: "Gangs and the street sometimes text you where a Rival was last seen. Go there on foot and they may be waiting, not expecting you."
-    // NEW: translate this line
     this.Text("Cyberbane-Settings-RivalSurprise-Desc", "「ライバルが事前に警告する」がオンのとき、ライバルが予告なしで来る確率。襲撃のたびに判定する。"); // EN: "With Rivals warn you first on: the chance that a Rival comes without a word anyway, rolled each time one comes for you."
-    // NEW: translate this line
     this.Text("Cyberbane-Settings-RivalGrudgeHours-Desc", "見逃した相手や逃げ切った相手がライバルとして戻るまでの時間。0なら戦闘の直後。実際の時間は設定値の0.5～1.5倍。そもそも戻ってくる頻度はライバルの出現頻度で決まる。"); // EN: "Hours before somebody you spared, or who got away, comes back as a Rival. 0: soon after the fight. Each takes between half and one and a half times this. Rival frequency sets how often it happens at all."
-    // NEW: translate this line
     this.Text("Cyberbane-Settings-BrokersWait-Desc", "オンにすると、地元の情報屋はVから連絡があるまで噂を取っておく。初めて情報をつかんだときは一報だけ届くので、同じスレッドで「何かネタは？」と返信する。携帯のメッセージ機能が必要。"); // EN: "On: the local brokers keep what they hear about you until you text them. The first time one has word, they only text to say so; answer \"Anything for me?\" in their thread. Needs texts in the phone."
     this.Text("Cyberbane-Settings-RivalsWarnFirst-Desc", "オン：ライバルが襲撃してくる前にメッセージで警告が入り、画面上部にカウントダウンが表示されます。オフ：前触れなく現れます。雇った見張りやクルーの見張りがいれば、接近を察知することは可能です。"); // EN: "On: a Rival texts you before they come for you, and the line at the top of the screen counts down to them. Off: they turn up without a word. A lookout you paid, or your crew's lookouts, can still see them coming."
     this.Text("Cyberbane-Settings-RivalTeamUps-Desc", "ライバルが同じギャングの仲間を連れて来ることがある。部隊長であれば確率が上がる。それぞれ個別に戦闘、敗北、逃走、助命が判定される。オフでは単独で現れる。"); // EN: "Now and then, a Rival who comes for you brings other Rivals of the same gang, more often when the one leading runs a crew. Each fights, falls, runs or is spared on their own. Off, Rivals always come one at a time."
@@ -463,9 +456,7 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Settings-TributeMult", "上納金の額"); // EN: "Tribute amount"
     this.Text("Cyberbane-Settings-HitSquads", "ギャングの襲撃部隊"); // EN: "Hit squads"
     this.Text("Cyberbane-Settings-HitSquadFreq", "ギャングの報復速度"); // EN: "How eager gangs are"
-    // NEW: translate this line
     this.Text("Cyberbane-Settings-SpawnFloor", "敵の出現距離の下限（m）"); // EN: "Nearest an enemy appears (metres)"
-    // NEW: translate this line
     this.Text("Cyberbane-Settings-SpawnFloor-Desc", "Vに差し向けられた敵は、この距離より外に現れて歩いてくる。値が大きいほど遠くに現れ、Vがすでに現場にいる場合は交戦までに時間がかかる。自分のクルーはこれより近くに来る。"); // EN: "Nobody sent against you appears closer than this; they walk in from further out. Higher keeps them further off, and a fight at a place you're already standing at starts a little later while they walk up. Your own crew still come closer."
     this.Text("Cyberbane-Settings-EarlyGrace", "無名時代の猶予"); // EN: "Before you're known"
     this.Text("Cyberbane-Settings-EarlyGrace-Desc", "クレドが20に達する頃（「強奪」前後）まで、街はVの名をほとんど知らない。名声の上昇が遅く、ギャングやライバルの襲撃間隔が長く、復讐を誓われにくい。クレド15未満では精鋭部隊も派遣されない。クレド上昇に伴い緩和される。オフでは最初から名が知られているものとして扱う。"); // EN: "Until your Street Cred reaches 20, around the time of the Heist, the street has barely heard of you. Your name grows more slowly, gangs and Rivals take longer to come for you, fewer people swear to get even, and no gang sends its best before Street Cred 15. It all eases off as your Street Cred climbs. Off, the street treats you as known from your first day."
@@ -515,11 +506,8 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Settings-DeathsRemembered", "ナイトシティはVの死を覚えている"); // EN: "Night City remembers your deaths"
     this.Text("Cyberbane-Settings-RivalHideouts", "ライバルの潜伏先情報"); // EN: "Tips on where Rivals are"
     this.Text("Cyberbane-Settings-RivalTeamUps", "ライバルが共闘する"); // EN: "Rivals team up"
-    // NEW: translate this line
     this.Text("Cyberbane-Settings-RivalSurprise", "ライバルが予告なしで来る確率"); // EN: "Chance a Rival comes unannounced"
-    // NEW: translate this line
     this.Text("Cyberbane-Settings-RivalGrudgeHours", "遺恨が襲撃に変わるまで（時間）"); // EN: "Grudges take time (hours)"
-    // NEW: translate this line
     this.Text("Cyberbane-Settings-BrokersWait", "聞かれるまで情報を伏せる"); // EN: "Brokers wait to be asked"
     this.Text("Cyberbane-Settings-RivalsWarnFirst", "ライバルの事前警告"); // EN: "Rivals warn you first"
     this.Text("Cyberbane-Settings-AtTheirMercy", "敗北時の見逃し・要求"); // EN: "At their mercy"
@@ -532,9 +520,7 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Settings-Value-ShameNames-Clean", "標準"); // EN: "Clean"
     this.Text("Cyberbane-Settings-Value-ShameNames-Crude", "過激"); // EN: "Crude"
     this.Text("Cyberbane-Settings-CrewHealthBars", "クルーの体力バー"); // EN: "Crew health bars"
-    // NEW: translate this line
     this.Text("Cyberbane-Settings-CrewNicknames", "クルーの通り名"); // EN: "Crew nicknames"
-    // NEW: translate this line
     this.Text("Cyberbane-Settings-CrewNicknames-Desc", "クルーの名前に通り名を表示する。ベテランになった時にストリートでついた名、ライバル時代の名、「名前変更」でつけた名が対象。オフにすると通り名はすべて非表示になる。"); // EN: "Nicknames on your crew's names: the one the street gives them at Veteran, a Rival's own, or one you give them from Rename. Off takes every one of them away."
     this.Text("Cyberbane-Settings-CrewHealthBars-Desc", "クルーと一緒に戦っているときや、誰かが負傷・ダウンしているときに、画面左側にクルーの体力バーを表示します。"); // EN: "Your crew's health on the left of the screen while you fight beside them, or while one of them is hurt or down."
     this.Text("Cyberbane-Settings-RivalTeamSize", "共闘するライバルの最大数"); // EN: "Rivals per team-up"
@@ -720,7 +706,6 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-SafeAreas-WorldStillLoading", "ワールドをロード中"); // EN: "world still loading"
     this.Text("Cyberbane-SafeAreas-YouCannotDrawHere", "武器を抜けない場所"); // EN: "you cannot draw here"
     this.Text("Cyberbane-SafeAreas-YouAreOnAJob", "ジョブ進行中"); // EN: "you are on a job"
-    // NEW: translate this line
     this.Text("Cyberbane-SafeAreas-AJobIsRightHere", "すぐそばで依頼が進行中"); // EN: "there's a job going on right here"
     this.Text("Cyberbane-SafeAreas-ProtectedArea", "保護エリア"); // EN: "protected area"
     this.Text("Cyberbane-SafeAreas-SafeArea", "安全地帯"); // EN: "safe area"
@@ -728,7 +713,6 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-SafeAreas-TheGameRefusedTheSpawn", "ゲームが出現処理を拒否した"); // EN: "the game refused the spawn"
     this.Text("Cyberbane-SafeAreas-NoGangMemberOnFile", "ギャング構成員のデータなし"); // EN: "no gang member on file"
     this.Text("Cyberbane-SafeAreas-NowhereOutOfYourSight", "視界外の出現地点なし"); // EN: "nowhere out of your sight"
-    // NEW: translate this line
     this.Text("Cyberbane-SafeAreas-OnlyRightBesideYou", "すぐそばにしか出られない"); // EN: "nowhere but right beside you"
     this.Text("Cyberbane-SafeAreas-YouAreTalking", "会話中"); // EN: "you are in a conversation"
     this.Text("Cyberbane-SafeAreas-NoWayToYou", "到達経路なし"); // EN: "no way through to you"
@@ -894,23 +878,16 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Titles-TrophyHunter", "トロフィーハンター"); // EN: "Trophy Hunter"
     this.Text("Cyberbane-Titles-Made", "一人前のギャング"); // EN: "Made"
     this.Text("Cyberbane-Titles-RewardsForKillsPay25More", "撃破報酬が25％増加し、周囲からの恐怖度が10％増す。"); // EN: "Rewards for kills pay 25% more, and people read you as 10% more frightening."
-    // NEW: translate this line
     this.Text("Cyberbane-Titles-PerkWarlord", "ギャング抗争でのクルーの戦力が10%増加し、敵を倒したときに減る相手の縄張り支配率が10%増加する。"); // EN: "Your crew counts for 10% more in a gang war, and your kills hurt a gang's hold on its streets 10% more."
-    // NEW: translate this line
     this.Text("Cyberbane-Titles-PerkSeasonSurvivor", "追っ手が15%早く手を引き、敵は10%降伏しやすくなる。"); // EN: "Hunters give up on you 15% sooner, and enemies are 10% more likely to break."
-    // NEW: translate this line
     this.Text("Cyberbane-Titles-PerkPartyCrasher", "敵を倒したときに減る相手の縄張り支配率が15%増加し、ギャング部隊の戦利品が10%増える。"); // EN: "Your kills hurt a gang's hold on its streets 15% more, and crews leave 10% more loot."
-    // NEW: translate this line
     this.Text("Cyberbane-Titles-PerkTrophyHunter", "ライバルの賞金が25%増え、ストリートでの名声が10%早く上がる。"); // EN: "Bounties on Rivals pay 25% more, and your name grows 10% faster."
-    // NEW: translate this line
     this.Text("Cyberbane-Titles-PerkMade", "相手がVに抱く恐怖が10%増し、ギャングへの手打ち金が15%安くなる。"); // EN: "People read you as 10% more frightening, and paying a gang off costs 15% less."
     this.Text("Cyberbane-Titles-EnemiesAre25MoreLikelyTo", "敵の戦意喪失率が25％、恐怖度が15％増す。撃破報酬が25％増加し、敵部隊の派遣人数が1人増える。"); // EN: "Enemies are 25% more likely to break and people read you as 15% more frightening. Rewards for kills pay 25% more. Crews send one extra."
     this.Text("Cyberbane-Titles-YouEarnAnExtra10On", "依頼報酬が10％増加、店の価格が5％低下。Vに気づく人物が10％増す。"); // EN: "You earn an extra 10% on every job and vendors charge 5% less. 10% more people recognise you."
     this.Text("Cyberbane-Titles-EnemiesAre20MoreLikelyTo", "敵の戦意喪失率が20％増す。ギャングへの手切れ金は25％増額。"); // EN: "Enemies are 20% more likely to break. Paying a gang off costs 25% more."
     this.Text("Cyberbane-Titles-PayingAGangOffCosts30", "ギャングへの手切れ金が30％減り、その勢力を殺した際の評判低下が25％軽減される。"); // EN: "Paying a gang off costs 30% less, and each kill costs you 25% less standing with that gang."
-    // NEW: translate this line
     this.Text("Cyberbane-Titles-PerkRivalBreaker", "ライバルの賞金が50%増え、敵は10%降伏しやすくなる。"); // EN: "Bounties on Rivals pay 50% more, and enemies are 10% more likely to break."
-    // NEW: translate this line
     this.Text("Cyberbane-Titles-PerkMaxTacProblem", "精鋭部隊の賞金が50%増え、ギャング部隊、ライバル、精鋭部隊の戦利品が15%増える。"); // EN: "Bounties on apex squads pay 50% more, and crews, Rivals and apex squads leave 15% more loot."
     this.Text("Cyberbane-Titles-YourKillsHurtAGangS", "ギャングの縄張り支配力に与える殺害の影響が30％増す。殺害による評判低下も25％増す。"); // EN: "Your kills hurt a gang's hold on its streets 30% more. Each kill costs you 25% more standing."
     this.Text("Cyberbane-Titles-HuntersFindYou20LessEasily", "追跡者に発見される確率が20％下がり、Vを認識する人物が10％減る。"); // EN: "Hunters find you 20% less easily, and 10% fewer people recognise you."
@@ -1270,11 +1247,8 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-TitleEngine-ReachThisMuchRenownInOne", "1地区でこの名声値に到達する"); // EN: "Reach this much Renown in one district"
     this.Text("Cyberbane-TitleEngine-KillsNobodySaw", "目撃者のいない殺害"); // EN: "Kills nobody saw"
     // {0} "done" or "not yet" (the two below), {1} the fighting style it needs, {2} kills nobody saw, with a count
-    // NEW: translate this line
     this.Text("Cyberbane-TitleEngine-FinishTheHeistThenBoth", "「強奪」（{0}）を終えてから、次の両方を達成する：\n{1}\n{2}。"); // EN: "Finish The Heist ({0}), then do both of these:\n{1}\n{2}."
-    // NEW: translate this line
     this.Text("Cyberbane-TitleEngine-HeistDone", "完了"); // EN: "done"
-    // NEW: translate this line
     this.Text("Cyberbane-TitleEngine-HeistNotYet", "未完了"); // EN: "not yet"
     this.Text("Cyberbane-TitleEngine-Renown", "名声"); // EN: "Renown"
     this.Text("Cyberbane-TitleEngine-Dread", "恐怖度"); // EN: "Dread"
@@ -2143,11 +2117,8 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
   // ---- Allies ----------------------------------------------------------------------------------------------
   protected func DefineAllies() -> Void {
     this.Text("Cyberbane-Allies-RansomYourPeopleCanHaveYou", "[身代金] 仲間の元へ帰してやる。タダじゃないがな。"); // EN: "[Ransom] Your people can have you back. For a price."
-    // NEW: translate this line
     this.Text("Cyberbane-Allies-FateWhatHappensToYou", "[降伏] お前をどうするか話そうか。"); // EN: "[Hands up] Let's talk about what happens to you."
-    // NEW: translate this line
     this.Text("Cyberbane-Allies-FateAnswer1", "何でもする。頼む…殺さないでくれ。"); // EN: "Whatever you want. Just... don't kill me."
-    // NEW: translate this line
     this.Text("Cyberbane-Allies-FateAnswer2", "わかった、わかった！ 何をすればいい？"); // EN: "Okay, okay! What do you want from me?"
     // {0} CBCapFirst(CBFactionLabel(buyer))
     this.Text("Cyberbane-Allies-HandOverWillWantAWord", "[引き渡す] {0}があんたに話があるそうだ。"); // EN: "[Hand over] {0} will want a word with you."
@@ -2559,22 +2530,15 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     // {0} name
     this.Text("Cyberbane-Crew-YouAvenged", "{0}の仇を討った。"); // EN: "You avenged {0}."
     // History: what V's crew did. {0} the one of the crew, {1} the gang
-    // NEW: translate this line
     this.Text("Cyberbane-Crew-LogDuelWon", "{0}がクルーを代表して{1}のメンバーと決闘し、勝利した。"); // EN: "{0} won a duel for your crew against one of {1}."
-    // NEW: translate this line
     this.Text("Cyberbane-Crew-LogDuelLost", "{0}がクルーを代表して{1}のメンバーと決闘し、敗れた。"); // EN: "{0} lost a duel for your crew against one of {1}."
     // {0} the Rival
-    // NEW: translate this line
     this.Text("Cyberbane-Crew-LogHit", "クルーが{0}を始末した。"); // EN: "Your crew put down {0}."
-    // NEW: translate this line
     this.Text("Cyberbane-Crew-LogHitLost", "{0}を追っていたクルーの一人が死亡した。"); // EN: "One of your crew died going after {0}."
     // {0} the gang, {1} eddies
-    // NEW: translate this line
     this.Text("Cyberbane-Crew-LogBag", "クルーが{0}から金の入ったバッグを奪った。{1}エディー。"); // EN: "Your crew lifted a bag of money from {0}: {1} eddies."
     // {0} eddies
-    // NEW: translate this line
     this.Text("Cyberbane-Crew-LogTax", "クルーにみかじめ料が入った。{0}エディー。"); // EN: "The crew's street tax came in: {0} eddies."
-    // NEW: translate this line
     this.Text("Cyberbane-Crew-LogHarsh", "クルーの一人に厳しく当たった。"); // EN: "You were hard on one of your crew."
     // {0} StrUpper(CBCrewRankWord(CBCrewRankOf(npc.GetGame, m))), {1} StrUpper(CBCrewSeatWord(m.seat))
     this.Text("Cyberbane-Crew-YOURCREW", "自分のクルー  /  {0}  /  {1}"); // EN: "YOUR CREW  /  {0}  /  {1}"
@@ -3009,6 +2973,10 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-StreetTalk-AmbushTipWhereSLyingLow", "[待ち伏せ情報] {0}はどこに潜んでる？ 金なら払う。"); // EN: "[Where's {0} lying low?] I need this info. Name your price."
     this.Text("Cyberbane-StreetTalk-IntimidateYouWorkForMeNow", "[威圧] 今日から俺の下で働け。"); // EN: "[Intimidate] You work for me now."
     this.Text("Cyberbane-StreetTalk-AskNeedAnythingDone", "[質問] 手を貸そうか？"); // EN: "[Ask] Need a hand?"
+    // Greyed: {0} the gang or corporation whose job V has open
+    this.Text("Cyberbane-StreetTalk-NeedAHandAfterYourJob", "[尋ねる] 手を貸そうか？（先に{0}の仕事を終わらせる）"); // EN: "[Ask] Need a hand? (Finish your job for {0} first)"
+    // Greyed: their gang gave V a job a short while ago
+    this.Text("Cyberbane-StreetTalk-NeedAHandNotYet", "[尋ねる] 手を貸そうか？（今は仕事がない。数時間後に聞き直す）"); // EN: "[Ask] Need a hand? (Nothing yet. Ask again in a few hours)"
     this.Text("Cyberbane-StreetTalk-DealLetSTalkBusiness", "[取引] いいだろう、何の用だ？"); // EN: "[Deal] All right, what're you offerin'?"
     this.Text("Cyberbane-StreetTalk-DismissCatchYouLater", "[切り上げる] 話せてよかったよ。"); // EN: "[Dismiss] Nice talkin' to ya."
     this.Text("Cyberbane-StreetTalk-DismissGetLost", "[切り上げる] 消えな。"); // EN: "[Dismiss] Get lost."
@@ -3182,6 +3150,15 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-TalkTopics-ForgetItNeverMind", "[やめる] なんでもない。"); // EN: "[Forget it] Never mind."
     this.Text("Cyberbane-TalkTopics-PayWhatDoesItCostTo", "[通行料] いくらだ？"); // EN: "[Safe passage] How much?"
     this.Text("Cyberbane-TalkTopics-PayCallOffTheCrewYou", "[支払う] 俺に差し向けた連中を引かせろ。"); // EN: "[Call off the crew you sent] What's your price?"
+    // {0} a Rival of this ganger's own gang
+    this.Text("Cyberbane-TalkTopics-GetRivalOffMyBack", "[{0}に狙われている] お前らから手を引くように言ってくれないか？"); // EN: "[{0} keeps coming for me] Can your people make it stop?"
+    // {0} the Rival, {1} the price in eddies
+    this.Text("Cyberbane-TalkTopics-RivalAnswersToUsEb", "{0}はうちのもんだ。{1}エディー出せば、きっぱり手を引かせる。"); // EN: "{0} answers to us. {1} eddies and they let it go, for good."
+    // {0} the price in eddies
+    this.Text("Cyberbane-TalkTopics-PayEbTellThemToLetItGo", "[{0}エディー支払う] 手を引くように言ってくれ。"); // EN: "[Pay {0} eddies] Tell them to let it go."
+    // {0} the Rival
+    this.Text("Cyberbane-TalkTopics-DoneRivalLetsItGo", "話はついた。{0}はもうあんたを狙わない。"); // EN: "Done. {0} won't come looking for you again."
+    this.Text("Cyberbane-TalkTopics-NobodyOfOursIsAfterYou", "今はうちの誰もあんたを狙っちゃいない。"); // EN: "Nobody of ours has a problem with you now."
     this.Text("Cyberbane-TalkTopics-BusinessYeahBusinessIsGoodWhat", "取引か。いいぜ。何が欲しい？"); // EN: "Yeah. Sure. Whatever you need."
     this.Text("Cyberbane-TalkTopics-AnythingNameIt", "何でも言ってみな"); // EN: "Anything. Name it."
     this.Text("Cyberbane-TalkTopics-MoneyTalksGoOn", "エディー次第だ。続けろ"); // EN: "Money talks. Go on."
@@ -3424,6 +3401,7 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-RivalLife-WaitingForYouAtTheirPlace", "自分の縄張りでVを待ち構えている。挑戦状を叩きつけたことは街中に知れ渡っている。"); // EN: "Waiting for you at their place, ready. The street knows you called them out."
     this.Text("Cyberbane-RivalLife-OwesYouTheirLifeAndKnows", "Vに命を助けられた借りを自覚し、おとなしくしている。"); // EN: "Owes you their life, and knows it. Keeps their head down."
     this.Text("Cyberbane-RivalLife-LeftNightCityNobodyExpectsThem", "ナイトシティを去った。戻ってくるとは誰も思っていない。"); // EN: "Left Night City. Nobody expects them back."
+    this.Text("Cyberbane-RivalLife-SquareWithYou", "Vとは手打ちになった。もう手を引いたそうだ。"); // EN: "Square with you now. Word is they've let it go."
     this.Text("Cyberbane-RivalLife-DeadPeopleStillTalkAboutHow", "死亡。死に様は今も語り草だ。"); // EN: "Dead. People still talk about how."
     this.Text("Cyberbane-RivalLife-GoneQuietNobodySSeenThem", "姿を消した。しばらく目撃情報がない。"); // EN: "Gone quiet. Nobody's seen them in a while."
     this.Text("Cyberbane-RivalLife-OutLookingForYouAskingEverybody", "Vを探している。寝ぐらを知る者がいないか聞き回っている。"); // EN: "Out looking for you. Asking everybody where you sleep."
@@ -3723,12 +3701,12 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
   // ---- Concealment -----------------------------------------------------------------------------------------
   protected func DefineConcealment() -> Void {
     this.Text("Cyberbane-Concealment-ItsDisguiseClassIsNotIn", "このビルドに変装クラスが存在しない"); // EN: "its disguise class is not in this build"
-    this.Text("Cyberbane-Concealment-IsDisguiseReady", " IsDisguiseReady"); // EN: " IsDisguiseReady"
-    this.Text("Cyberbane-Concealment-IsFaceDisguiseEnabled", " IsFaceDisguiseEnabled"); // EN: " IsFaceDisguiseEnabled"
-    this.Text("Cyberbane-Concealment-IsAffiliationDisguiseEnabled", " IsAffiliationDisguiseEnabled"); // EN: " IsAffiliationDisguiseEnabled"
-    this.Text("Cyberbane-Concealment-DisguiseScore", " DisguiseScore"); // EN: " DisguiseScore"
-    this.Text("Cyberbane-Concealment-Cover", " Cover"); // EN: " Cover"
-    this.Text("Cyberbane-Concealment-CoverScore", " CoverScore"); // EN: " CoverScore"
+    this.Text("Cyberbane-Concealment-IsDisguiseReady", " 変装の準備状態"); // EN: " IsDisguiseReady"
+    this.Text("Cyberbane-Concealment-IsFaceDisguiseEnabled", " 顔の変装の有効状態"); // EN: " IsFaceDisguiseEnabled"
+    this.Text("Cyberbane-Concealment-IsAffiliationDisguiseEnabled", " 所属の偽装の有効状態"); // EN: " IsAffiliationDisguiseEnabled"
+    this.Text("Cyberbane-Concealment-DisguiseScore", " 変装スコア"); // EN: " DisguiseScore"
+    this.Text("Cyberbane-Concealment-Cover", " 身分偽装"); // EN: " Cover"
+    this.Text("Cyberbane-Concealment-CoverScore", " 身分偽装スコア"); // EN: " CoverScore"
     // {0} missing
     this.Text("Cyberbane-Concealment-ItHasNeitherAFaceReading", "Cyberbaneが照会可能な顔認識やギャング認識が存在しない（不足：{0}）"); // EN: "it has neither a face reading nor a gang reading Cyberbane can ask for (missing:{0})"
     this.Text("Cyberbane-Concealment-ItsDisguiseSystemIsNotRunning", "変装システムが動作していない"); // EN: "its disguise system is not running"
@@ -4140,7 +4118,6 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
   // ---- StreetEvents ----------------------------------------------------------------------------------------
   protected func DefineStreetEvents() -> Void {
     // A notice: an event already on the map is called off because its gang went to war with V's crew. {0}: the gang.
-    // NEW: translate this line
     this.Text("Cyberbane-StreetEvents-OffForTheWar", "{0}が取引を取りやめた。Vのクルーと抗争中だ。"); // EN: "{0} called off their business: they are at war with your crew."
     this.Text("Cyberbane-StreetEvents-Now", "、現在"); // EN: ", now"
     // {0} when
@@ -4356,9 +4333,7 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-StreetEvents-PrisonerTurnedTheTablesOnThem", "{0}の捕虜が反撃して形勢を逆転した。"); // EN: "{0} prisoner turned the tables on them."
     // {0} a
     this.Text("Cyberbane-StreetEvents-TheOneWereHuntingGotAway", "{0}が追っていた標的は逃亡した。Vの手柄ではない。"); // EN: "The one {0} were hunting got away. Not your doing."
-    // NEW: translate this line
     this.Text("Cyberbane-StreetEvents-FightCameToNothing", "{0}と{1}は鉢合わせなかった。抗争はお流れだ。"); // EN: "{0} and {1} never got to each other. The fight came to nothing."
-    // NEW: translate this line
     this.Text("Cyberbane-StreetEvents-FightBothDown", "{0}と{1}は相打ちになった。縄張りを取った者はいない。"); // EN: "{0} and {1} put each other down. Nobody holds the street."
     // {0} CBFactionLabel(mine), {1} pay
     this.Text("Cyberbane-StreetEvents-YouStoodWithAndTheStreet", "{0}に加勢し、縄張りを勝ち取った。報酬{1}エディー。味方も増えた。"); // EN: "You stood with {0}, and the street is theirs. {1} eddies, and friends who saw it."
@@ -4530,7 +4505,6 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     // {0} postureText
     this.Text("Cyberbane-Hud-Set", "{0}（設定済み）"); // EN: "{0} (set)"
     // {0} postureText: a gang chosen in the Street Allegiance mod.
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-SetByAllegiance", "{0}（Street Allegiance）"); // EN: "{0} (Street Allegiance)"
     this.Text("Cyberbane-Hud-Off", "オフ"); // EN: "Off"
     this.Text("Cyberbane-Hud-OffHostile", "無効：敵対"); // EN: "Off: hostile"
@@ -4549,19 +4523,18 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Hud-YouHaveNeverCrossedThemAnd", "{0}   {1}\n{2}まだ敵対したことがなく、Vへの評価もない。"); // EN: "{0}   {1}\n{2}You have never crossed them, and they have no opinion of you yet."
     // {0} (StrLen(ties) > 0 ? ties + " ": ""), {1} CBPostureName(posture), {2} RoundF(score.GetStanding(id))
     this.Text("Cyberbane-Hud-ToYou", "{0}{1}：Vへの評価は{2}。\n"); // EN: "{0}{1} to you, {2}.\n"
-    this.Text("Cyberbane-Hud-SwitchedOffUnderFactionsInMod", "MOD設定の「勢力」で無効化されている。Cyberbaneはこの勢力に干渉しない。\nCyberbaneが原因で敵対することも、追手を送ることもなく、評判は保存される。\n"); // EN: "Switched off under Factions in Mod Settings: Cyberbane leaves them alone and keeps your standing for later.\n"
+    this.Text("Cyberbane-Hud-SwitchedOffUnderFactionsInMod", "MOD設定の「勢力」で無効化されている。Cyberbaneはこの勢力に干渉せず、Vへの評価は保存される。\n"); // EN: "Switched off under Factions in Mod Settings: Cyberbane leaves them alone and keeps your standing for later.\n"
     // {0} CBPostureName(posture), {1} CBPostureName(CBPostureFromStanding(fs.standing))
-    this.Text("Cyberbane-Hud-SetToUnderHowGangsSee", "MOD設定の「ギャングからの評価」で{0}に設定されている。\nプレイで得た評価は{1}。「プレイ結果を反映」に戻せば反映される。\n"); // EN: "Set to {0} under How gangs and corps see you in Mod Settings. What you have earned with them is {1}.\n"
+    this.Text("Cyberbane-Hud-SetToUnderHowGangsSee", "MOD設定の「ギャングから見たV」で{0}に設定されている。プレイで得た評価は{1}。\n"); // EN: "Set to {0} under How gangs and corps see you in Mod Settings. What you have earned with them is {1}.\n"
     // {0} CBPostureName(posture), {1} CBPostureName(CBPostureFromStanding(fs.standing))
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-SetToByAllegiance", "Street Allegianceで選んだ勢力のため、現在の関係は{0}。相手はVに刺客を送らず、Vのクルーも相手に抗争を仕掛けない。実際に築いた関係は{1}。\n"); // EN: "{0}, because you chose them in Street Allegiance: they send nobody after you, and your crew makes no war on them. What you have earned with them is {1}.\n"
     // {0} CBRememberModName
     this.Text("Cyberbane-Hud-DecidesWhetherTheyAreHostileAnd", "{0}が敵対状態を決定し、Cyberbaneはそれに従う。\n"); // EN: "{0} decides whether they are hostile, and Cyberbane follows it.\n"
     // {0} CBRememberModName, {1} CBTwrHostilityWhy
-    this.Text("Cyberbane-Hud-DecidesWhetherTheyAreHostileBut", "{0}が敵対状態を決定するが、照会できなかった（{1}）。\n回答が得られるまで、Cyberbaneは最近目撃時に敵対したかどうかを基準にし、\nそれ以外は独自の評価に従う。\n"); // EN: "{0} decides whether they are hostile but could not be asked ({1}), so Cyberbane goes by what their people do until it answers.\n"
+    this.Text("Cyberbane-Hud-DecidesWhetherTheyAreHostileBut", "{0}が敵対状態を決めるが、照会できなかった（{1}）。回答が得られるまで、Cyberbaneはこの勢力の構成員の行動を基準にする。\n"); // EN: "{0} decides whether they are hostile but could not be asked ({1}), so Cyberbane goes by what their people do until it answers.\n"
     // {0} CBRememberModName
-    this.Text("Cyberbane-Hud-HasThemHostileOnSightTheir", "{0}によって目撃時に敵対する設定になっている。正体がわかれば攻撃される。\nこの評価とは別に管理されており、ここでの操作は影響しない。\n"); // EN: "{0} has them hostile on sight, apart from your standing here. Nothing here changes it.\n"
-    this.Text("Cyberbane-Hud-TheirPeopleHaveBeenHostileTo", "この勢力の構成員はVを見つけると敵対するが、Cyberbaneが原因ではない。\nThey Will Remember、Night City Remembers、ほかのMOD、またはゲーム本体によるもので、ここでは変更できない。\n"); // EN: "Their people are hostile to you on sight because of another mod or the game itself, not Cyberbane. Nothing here changes it.\n"
+    this.Text("Cyberbane-Hud-HasThemHostileOnSightTheir", "{0}の設定により、この勢力はVを見つけ次第敵対する。この挙動はVへの評価とは別に管理され、ここでは変更できない。\n"); // EN: "{0} has them hostile on sight, apart from your standing here. Nothing here changes it.\n"
+    this.Text("Cyberbane-Hud-TheirPeopleHaveBeenHostileTo", "ほかのMODやゲーム本体の影響で、この勢力はVを見つけ次第敵対する。この挙動はここでは変更できない。\n"); // EN: "Their people are hostile to you on sight because of another mod or the game itself, not Cyberbane. Nothing here changes it.\n"
     // {0} leader
     this.Text("Cyberbane-Hud-LedBy", "リーダー：{0}。\n"); // EN: "Led by {0}.\n"
     // {0} enemy, {1} enemy
@@ -4636,6 +4609,7 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Hud-NEXT", "次：{0}"); // EN: "NEXT: {0}"
     this.Text("Cyberbane-Hud-NOBODYYET", "後継者なし"); // EN: "NOBODY YET"
     this.Text("Cyberbane-Hud-LEFTNIGHTCITY", "ナイトシティから退去"); // EN: "LEFT NIGHT CITY"
+    this.Text("Cyberbane-Hud-SQUAREWITHYOU", "手打ち済み"); // EN: "SQUARE WITH YOU"
     this.Text("Cyberbane-Hud-KILLEDNOTBYYOU", "他者により死亡"); // EN: "KILLED, NOT BY YOU"
     this.Text("Cyberbane-Hud-DEADBYYOURHAND", "Vにより死亡"); // EN: "DEAD BY YOUR HAND"
     this.Text("Cyberbane-Hud-HuntingYou", "Vを追跡中"); // EN: "hunting you"
@@ -4682,7 +4656,6 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Hud-HoldIt", "支配勢力：{0}。 "); // EN: "{0} hold it. "
     // {0} list
     this.Text("Cyberbane-Hud-WhoHasStreetsHere", "この地区の支配勢力：{0}。\n"); // EN: "Who has streets here: {0}.\n"
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-CrewTopShare", "これ以上は広げられない。地元のギャングには一角が残り、Vのクルーには地区を支配する恩恵がすべて入る。\n"); // EN: "That's as far as it goes: the gangs who live here always keep a corner, and your crew gets everything a held district gives.\n"
     this.Text("Cyberbane-Hud-NoGangHasStreetsHere", "この地区に縄張りを持つギャングはいない。\n"); // EN: "No gang has streets here.\n"
     // {0} renown
@@ -4719,7 +4692,6 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     // {0} kbWars.WarsWon
     this.Text("Cyberbane-Hud-WarsYourCrewStartedAndWon", "クルーが仕掛けて勝利した抗争：{0}回。\n"); // EN: "Wars your crew started and won: {0}.\n"
     this.Text("Cyberbane-Hud-SaveTheName", "名前を保存"); // EN: "Save the name"
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-SaveTheNickname", "通り名を保存"); // EN: "Save the nickname"
     this.Text("Cyberbane-Hud-Cancel", "キャンセル"); // EN: "Cancel"
     this.Text("Cyberbane-Hud-TypeANameForYourCrew", "クルーの名前を入力して保存。英数字、空白、- ' . & ! のみ、最大24文字。空欄で保存すると名前なしになる。"); // EN: "Type a name for your crew (letters, numbers, spaces and - ' . & !, up to 24). Save it empty to go without one."
@@ -4826,7 +4798,6 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Hud-CREW", "襲撃部隊 {0}"); // EN: "CREW {0}"
     this.Text("Cyberbane-Hud-SwitchedOffUnderFactionsInMod-2", "MOD設定の『勢力』で無効化されているため、Cyberbaneはこの勢力に干渉しない。金を払う必要はない。"); // EN: "Switched off under Factions in Mod Settings: there is nothing to pay them for."
     this.Text("Cyberbane-Hud-HowTheyTreatYouIsSet", "この勢力の態度はMOD設定の『ギャングから見たV』で固定されており、金では変わらない。取引するには『プレイ結果を反映』に戻す。"); // EN: "How they treat you is set under How gangs and corps see you in Mod Settings, so money changes nothing."
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-AllegianceDecides", "相手の態度はStreet Allegianceの設定で決まる。金を払っても変わらない。"); // EN: "Street Allegiance decides how they treat you, so money changes nothing."
     this.Text("Cyberbane-Hud-NobodyHereTakesMoneyToForget", "企業や警察は金で恨みを忘れない。買収できない相手だ。"); // EN: "Nobody here takes money to forget you. Corporations and the law cannot be bought off."
     this.Text("Cyberbane-Hud-TheyLikeYouFriendlyGangsCut", "この勢力はVに好意的。縄張りでの割引や敵の接近の警告が受けられる。"); // EN: "They like you. Friendly gangs cut their prices on their own turf and warn you when their enemies come for you."
@@ -4930,13 +4901,14 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Hud-TheyRememberYou", "Vのことを覚えている。"); // EN: "They remember you."
     this.Text("Cyberbane-Hud-TheyAreDead", "死亡している。"); // EN: "They are dead."
     this.Text("Cyberbane-Hud-TheyHaveLeftNightCity", "ナイトシティを去った。"); // EN: "They have left Night City."
+    this.Text("Cyberbane-Hud-TheyAreSquareWithYou", "手打ちが成立した。もうVを狙うことはない。"); // EN: "They're square with you and won't come looking again."
     this.Text("Cyberbane-Hud-TheyAreHuntingYou", "Vを追跡している。"); // EN: "They are hunting you."
     this.Text("Cyberbane-Hud-TheyOweYouTheirLife", "Vに命の恩がある。"); // EN: "They owe you their life."
     this.Text("Cyberbane-Hud-TheyHaveGoneQuiet", "消息を絶っている。"); // EN: "They have gone quiet."
     this.Text("Cyberbane-Hud-TheyAreAtLargeAndNext", "逃亡中で、次にVを襲う順番だ。"); // EN: "They are at large, and next in line to come for you."
     this.Text("Cyberbane-Hud-TheyAreAtLarge", "現在も逃亡中。"); // EN: "They are at large."
-    this.Text("Cyberbane-Hud-EveryRivalIsForgottenInThe", "ゲームに戻って数秒後、すべてのライバルの記録が消える。\n\n追跡中の者は追跡を中止し、一覧の誰も二度とVを襲わない。\n同じ周回の古いセーブをロードしても消去は維持される。\nもう一度ボタンを押すとキャンセルする。"); // EN: "Every Rival is forgotten as soon as you are back in the game: the ones after you stop, and nobody on this list comes for you again. Loading an older save of this playthrough forgets them too.\nClick again to take it back."
-    this.Text("Cyberbane-Hud-NoActiveRivalsYetLeaveSomeone", "現在活動中のライバルはいない。\n\n敵を倒して生かしておくか、\n負傷した敵を逃がすと、名前を持つライバルとして再登場することがある。"); // EN: "No Rivals yet.\n\nLeave somebody alive after you put them down, or let a wounded enemy get away, and they may come back with your name."
+    this.Text("Cyberbane-Hud-EveryRivalIsForgottenInThe", "ゲームに戻ると、すべてのライバルの記録が消える。追跡中の者は追跡をやめ、一覧の誰も二度とVを襲わない。同じ周回の古いセーブをロードしても記録は消去される。\nもう一度押すとキャンセルする。"); // EN: "Every Rival is forgotten as soon as you are back in the game: the ones after you stop, and nobody on this list comes for you again. Loading an older save of this playthrough forgets them too.\nClick again to take it back."
+    this.Text("Cyberbane-Hud-NoActiveRivalsYetLeaveSomeone", "まだライバルはいない。\n\n倒した敵を生かしておくか、負傷した敵を逃がすと、Vの名を覚えて戻ってくることがある。"); // EN: "No Rivals yet.\n\nLeave somebody alive after you put them down, or let a wounded enemy get away, and they may come back with your name."
     // {0} strong
     this.Text("Cyberbane-Hud-Strengths", "強み：{0}。\n"); // EN: "Strengths: {0}.\n"
     // {0} weak
@@ -5154,6 +5126,8 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Hud-YouBeatOneOnOneWhile", "{0}との一騎打ちに部下たちの前で勝利した。"); // EN: "You beat {0} one on one while their people watched."
     // {0} rn
     this.Text("Cyberbane-Hud-YouAndCalledItEven", "{0}と手打ちにした。"); // EN: "You and {0} called it even."
+    // {0} the Rival
+    this.Text("Cyberbane-Hud-TheirGangTalkedOutOfIt", "{0}は仲間に説得され、Vを狙うのをやめた。"); // EN: "{0}'s own people talked them out of coming after you."
     // {0} rn
     this.Text("Cyberbane-Hud-YouHumiliatedWhereTheyLay", "倒れていた{0}に屈辱を与えた。"); // EN: "You humiliated {0} where they lay."
     // {0} rn
@@ -5268,30 +5242,18 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Hud-YouBeatApexSquadAllFour", "{0}の精鋭部隊4人を全員倒した。"); // EN: "You beat {0} apex squad, all four."
     this.Text("Cyberbane-Hud-YouBeatAnApexSquadAll", "精鋭部隊の4人全員を倒した。"); // EN: "You beat an apex squad, all four."
     // History, what V did. {0} the gang (the "Somebody" lines stand in when it's not known which)
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-LogFavourKilled", "{0}の頼みを聞いたが、やり方を間違えた。借りのあった相手は死んだ。"); // EN: "You did {0} a favour the wrong way: the one who owed them is dead."
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-LogFavourKilledSomebody", "頼みを聞いたが、やり方を間違えた。借りのあった相手は死んだ。"); // EN: "You did a favour the wrong way: the one who owed is dead."
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-LogRansomTrap", "{0}から身代金を回収しに行ったが、罠だった。"); // EN: "You went to collect a ransom from {0}, and it was a trap."
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-LogRansomTrapSomebody", "身代金を回収しに行ったが、罠だった。"); // EN: "You went to collect a ransom, and it was a trap."
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-LogSpokeFor", "会談で{0}を擁護した。"); // EN: "You spoke for {0} at a sit-down."
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-LogSpokeForSomebody", "会談であるギャングを擁護した。"); // EN: "You spoke for a gang at a sit-down."
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-LogBetrayal", "{0}がVを仲間だと思っている間に抗争を仕掛けた。"); // EN: "You went to war on {0} while they called you a friend."
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-LogBetrayalSomebody", "Vを仲間だと思っていたギャングに抗争を仕掛けた。"); // EN: "You went to war on a gang that called you a friend."
     // {0} the gang, {1} eddies ("Somebody": {0} eddies)
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-LogGoodsSold", "{0}に積み荷を売り、{1}エディーを得た。"); // EN: "You sold {0} a load of goods for {1} eddies."
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-LogGoodsSoldSomebody", "積み荷を売り、{0}エディーを得た。"); // EN: "You sold a load of goods for {0} eddies."
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-LogStronghold", "{0}の拠点を制圧し、{1}エディーを得た。"); // EN: "You cleared out a stronghold of {0}, for {1} eddies."
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-LogStrongholdSomebody", "ギャングの拠点を制圧し、{0}エディーを得た。"); // EN: "You cleared out a gang's stronghold, for {0} eddies."
     // {0} who, {1} gang
     this.Text("Cyberbane-Hud-OfTookItPersonally", "{0}（{1}）が個人的な恨みを抱いた。"); // EN: "{0} of {1} took it personally."
@@ -5402,33 +5364,21 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Hud-CutOwedWhere", "クルーの取り分{0}エディーが未払い。「抗争、資金、名前、戦死者」または電話のクルーチャットから支払える。\n"); // EN: "Your crew is owed their cut: {0} eddies. Pay it on the Crew view, or in the crew's chat.\n"
     this.Text("Cyberbane-Hud-TheyWaitOnIt", "支払いを待っている"); // EN: "they're waiting on it"
     // Renaming one of the crew
-    this.Text("Cyberbane-Hud-RenameThem", "名前を変更"); // EN: "Name, nickname and look"
-    // NEW: translate this line
+    this.Text("Cyberbane-Hud-RenameThem", "名前・通り名・外見"); // EN: "Name, nickname and look"
     this.Text("Cyberbane-Hud-TheirLook", "合流時の外見。Appearance Menu Modなどで外見を変えた場合、保存すれば次回以降もその姿で現れる。次の合流時に別の外見で来させることもできる。"); // EN: "How they look when they turn up. If you changed their look out in the world, with Appearance Menu Mod or another mod, keep it and they turn up in it from now on. Or send them off to come back in a new one."
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-KeepTheLookTheyHaveNow", "今の外見を保存"); // EN: "Keep the look they have now"
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-ANewLookNextTime", "次回の外見を変更"); // EN: "A new look next time"
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-HelpKeepLook", "次回も今と同じ姿で現れる。"); // EN: "They turn up looking the way they do right now."
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-HelpNewLook", "次の合流時に外見を変え、それ以降もその姿で現れる。"); // EN: "The next time they turn up it's in a new look, and they keep that one."
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-HelpLookBack", "指示に戻る。外見はそのまま。"); // EN: "Back to their orders. Their look stays as it is."
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-LookKept", "この外見を保存した。"); // EN: "They'll keep this look."
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-LookNotHere", "今は近くにいない。呼び出してから外見を保存できる。"); // EN: "They're not around right now. Call them in first to keep the look they have."
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-LookUnreadable", "この外見は保存できない。体型に合わないか、まだ反映されていない。"); // EN: "That look can't be kept: it isn't one their body has, or it hasn't settled yet."
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-LookNewNextTime", "次の合流時に外見を変更する。"); // EN: "A new look next time they turn up."
     this.Text("Cyberbane-Hud-TheNameTheyCameWith", "元の名前"); // EN: "the name they came with"
     this.Text("Cyberbane-Hud-ANameForThem", "新しい名前"); // EN: "A name for them"
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-ANicknameForThem", "通り名なし"); // EN: "No nickname"
     // {0} CBCrewStreetNick(sys, m), the nickname the street gives them
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-TypeANickname", "通り名を入力。空欄なら通り名なし。ベテランになるとストリートでつく通り名は\"{0}\"。"); // EN: "Now the nickname they go by. Leave it empty for none. \"{0}\" is the one the street gives them, once they make Veteran."
     // {0} the name they came with
     this.Text("Cyberbane-Hud-TypeANameForThem", "仲間の呼び名を入力する。メッセージの送信者名、クルーページ、戦死時の慰霊名に使われる。空欄で保存すると{0}に戻る。"); // EN: "Type the name you know them by: their texts, the crew page and the memorial use it. Leave it empty for {0}."
@@ -5444,7 +5394,6 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-MapPins-HeldDesc", "仲間の一人がギャングに捕らわれている。助け出せ。"); // EN: "One of yours, held by the gang. Go and get them out."
     this.Text("Cyberbane-MapPins-CounterDesc", "奴らがこの通りを取り戻しに来る。迎え撃って守り抜け。"); // EN: "They want these streets back. Be here to hold them."
     this.Text("Cyberbane-MapPins-CornerDesc", "クルーのシマを見張っている。車から降りて歩けば一緒に付いてくる。"); // EN: "Keeping an eye on your crew's streets. Get out and walk, and they'll come along with you."
-    // NEW: translate this line
     this.Text("Cyberbane-MapPins-CornerDescAsk", "クルーの縄張りを見張っている。連れていくなら声をかけよう。"); // EN: "Keeping an eye on your crew's streets. Talk to them if you want them along."
     this.Text("Cyberbane-MapPins-CardDesc", "あなた宛てに残されている。長くは残らない。"); // EN: "Left here for you to find. It won't stay long."
     this.Text("Cyberbane-MapPins-HangoutDesc", "数人が自分たちのシマで暇を潰している。声をかけるか、そのまま通り過ぎろ。"); // EN: "A few of them passing the time on their own streets. Stop for a word, or keep walking."
@@ -5499,11 +5448,8 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
   protected func DefineRealPhone() -> Void {
     this.Text("Cyberbane-RealPhone-ForgetIt", "やっぱりいい"); // EN: "Forget it"
     // A broker keeping word for V (Brokers wait to be asked): their first text, V's ask, and nothing yet.
-    // NEW: translate this line
     this.Text("Cyberbane-RealPhone-BrokerHasWord", "あんたの噂を拾った。聞きたきゃメッセージをくれ。"); // EN: "Got some word on you. Text me when you want it."
-    // NEW: translate this line
     this.Text("Cyberbane-RealPhone-AnythingForMe", "何かネタは？"); // EN: "Anything for me?"
-    // NEW: translate this line
     this.Text("Cyberbane-RealPhone-BrokerNothing", "まだ何もない。耳は澄ませておく。"); // EN: "Nothing yet. I'll keep my ears open."
     // {0} CBPeaceQuote(sys, game, store.ThreadOffer(thread))
     this.Text("Cyberbane-RealPhone-PayEbToCallItOff", "{0}エディー払って手を引かせる"); // EN: "Pay {0} eddies to call it off"
@@ -5944,2233 +5890,1119 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
   // with its key left out stays as it is. Like a nickname, a translated name changes only what the player reads, never
   // who a Rival is. tools/check_loc.py checks every name in the lists has its line here.
   protected func DefineNames() -> Void {
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Marcus", "マーカス"); // EN: "Marcus"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dana", "ダナ"); // EN: "Dana"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Elliot", "エリオット"); // EN: "Elliot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rosa", "ローザ"); // EN: "Rosa"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tyler", "タイラー"); // EN: "Tyler"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hal", "ハル"); // EN: "Hal"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-June", "ジューン"); // EN: "June"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ivan", "イワン"); // EN: "Ivan"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Priya", "プリヤ"); // EN: "Priya"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Owen", "オーウェン"); // EN: "Owen"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Terrence", "テレンス"); // EN: "Terrence"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Gwen", "グウェン"); // EN: "Gwen"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sam", "サム"); // EN: "Sam"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Lourdes", "ルルデス"); // EN: "Lourdes"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nate", "ネイト"); // EN: "Nate"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bea", "ビー"); // EN: "Bea"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Curtis", "カーティス"); // EN: "Curtis"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Reyes", "レイエス"); // EN: "Reyes"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Okafor", "オカフォー"); // EN: "Okafor"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Vasquez", "バスケス"); // EN: "Vasquez"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Delgado", "デルガド"); // EN: "Delgado"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Brennan", "ブレナン"); // EN: "Brennan"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Park", "パク"); // EN: "Park"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Whitfield", "ホイットフィールド"); // EN: "Whitfield"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nguyen", "グエン"); // EN: "Nguyen"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Castellano", "カステラーノ"); // EN: "Castellano"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Abara", "アバラ"); // EN: "Abara"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Doyle", "ドイル"); // EN: "Doyle"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Mwangi", "ムワンギ"); // EN: "Mwangi"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sorensen", "ソーレンセン"); // EN: "Sorensen"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hiroshi", "ヒロシ"); // EN: "Hiroshi"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Yuki", "ユキ"); // EN: "Yuki"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Kenzo", "ケンゾウ"); // EN: "Kenzo"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Mariko", "マリコ"); // EN: "Mariko"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Takeda", "タケダ"); // EN: "Takeda"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Noboru", "ノボル"); // EN: "Noboru"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sayuri", "サユリ"); // EN: "Sayuri"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Masato", "マサト"); // EN: "Masato"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ayane", "アヤネ"); // EN: "Ayane"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Shinji", "シンジ"); // EN: "Shinji"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Kiyomi", "キヨミ"); // EN: "Kiyomi"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Isao", "イサオ"); // EN: "Isao"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Reiko", "レイコ"); // EN: "Reiko"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tetsuo", "テツオ"); // EN: "Tetsuo"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Natsuko", "ナツコ"); // EN: "Natsuko"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Yoshiro", "ヨシロウ"); // EN: "Yoshiro"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hanae", "ハナエ"); // EN: "Hanae"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Oshima", "オオシマ"); // EN: "Oshima"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nakai", "ナカイ"); // EN: "Nakai"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Fujimoto", "フジモト"); // EN: "Fujimoto"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Arakawa", "アラカワ"); // EN: "Arakawa"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Kobayashi", "コバヤシ"); // EN: "Kobayashi"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tachibana", "タチバナ"); // EN: "Tachibana"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Miura", "ミウラ"); // EN: "Miura"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ueda", "ウエダ"); // EN: "Ueda"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hasegawa", "ハセガワ"); // EN: "Hasegawa"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Kondo", "コンドウ"); // EN: "Kondo"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sakai", "サカイ"); // EN: "Sakai"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nomura", "ノムラ"); // EN: "Nomura"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Iwata", "イワタ"); // EN: "Iwata"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Grant", "グラント"); // EN: "Grant"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dallas", "ダラス"); // EN: "Dallas"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Vera", "ヴェラ"); // EN: "Vera"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Cole", "コール"); // EN: "Cole"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Shane", "シェーン"); // EN: "Shane"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Reid", "リード"); // EN: "Reid"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Morgan", "モーガン"); // EN: "Morgan"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Blair", "ブレア"); // EN: "Blair"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Logan", "ローガン"); // EN: "Logan"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sloan", "スローン"); // EN: "Sloan"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Quentin", "クエンティン"); // EN: "Quentin"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Regan", "レーガン"); // EN: "Regan"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Harper", "ハーパー"); // EN: "Harper"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Drew", "ドリュー"); // EN: "Drew"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nash", "ナッシュ"); // EN: "Nash"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tessa", "テッサ"); // EN: "Tessa"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bryce", "ブライス"); // EN: "Bryce"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hollister", "ホリスター"); // EN: "Hollister"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Pryce", "プライス"); // EN: "Pryce"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Kowalski", "コワルスキー"); // EN: "Kowalski"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ramsey", "ラムジー"); // EN: "Ramsey"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Whitlock", "ホイットロック"); // EN: "Whitlock"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Stanton", "スタントン"); // EN: "Stanton"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Mallory", "マロリー"); // EN: "Mallory"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Drummond", "ドラモンド"); // EN: "Drummond"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Kincaid", "キンケイド"); // EN: "Kincaid"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sawyer", "ソーヤー"); // EN: "Sawyer"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Thorne", "ソーン"); // EN: "Thorne"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Lockhart", "ロックハート"); // EN: "Lockhart"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Voss", "ヴォス"); // EN: "Voss"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wei", "ウェイ"); // EN: "Wei"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Lian", "リエン"); // EN: "Lian"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Jun", "ジュン"); // EN: "Jun"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Mei", "メイ"); // EN: "Mei"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bohai", "ボーハイ"); // EN: "Bohai"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Feng", "フォン"); // EN: "Feng"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Xiu", "シウ"); // EN: "Xiu"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tao", "タオ"); // EN: "Tao"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Yan", "イェン"); // EN: "Yan"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Haoran", "ハオラン"); // EN: "Haoran"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ning", "ニン"); // EN: "Ning"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Zihan", "ズーハン"); // EN: "Zihan"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Qing", "チン"); // EN: "Qing"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Shen", "シェン"); // EN: "Shen"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ruolan", "ルオラン"); // EN: "Ruolan"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Kai", "カイ"); // EN: "Kai"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Yifei", "イーフェイ"); // EN: "Yifei"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Zhao", "ジャオ"); // EN: "Zhao"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ling", "リン"); // EN: "Ling"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Xu", "シュー"); // EN: "Xu"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Chen", "チェン"); // EN: "Chen"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wang", "ワン"); // EN: "Wang"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Liu", "リウ"); // EN: "Liu"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Huang", "ホアン"); // EN: "Huang"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Zhou", "ジョウ"); // EN: "Zhou"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wu", "ウー"); // EN: "Wu"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Gao", "ガオ"); // EN: "Gao"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Luo", "ルオ"); // EN: "Luo"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tang", "タン"); // EN: "Tang"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Deng", "ドン"); // EN: "Deng"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Santiago", "サンティアゴ"); // EN: "Santiago"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Paloma", "パロマ"); // EN: "Paloma"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Esteban", "エステバン"); // EN: "Esteban"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Luz", "ルス"); // EN: "Luz"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Mateo", "マテオ"); // EN: "Mateo"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rosario", "ロサリオ"); // EN: "Rosario"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Joaquin", "ホアキン"); // EN: "Joaquin"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ximena", "ヒメナ"); // EN: "Ximena"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ruben", "ルベン"); // EN: "Ruben"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Alma", "アルマ"); // EN: "Alma"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Gael", "ガエル"); // EN: "Gael"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Marta", "マルタ"); // EN: "Marta"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ignacio", "イグナシオ"); // EN: "Ignacio"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Soledad", "ソレダド"); // EN: "Soledad"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dario", "ダリオ"); // EN: "Dario"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Elena", "エレナ"); // EN: "Elena"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nico", "ニコ"); // EN: "Nico"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tomasa", "トマサ"); // EN: "Tomasa"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hugo", "ウーゴ"); // EN: "Hugo"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Consuelo", "コンスエロ"); // EN: "Consuelo"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Felix", "フェリクス"); // EN: "Felix"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Inez", "イネス"); // EN: "Inez"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Lorenzo", "ロレンソ"); // EN: "Lorenzo"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ibarra", "イバラ"); // EN: "Ibarra"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Cortes", "コルテス"); // EN: "Cortes"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Mendoza", "メンドーサ"); // EN: "Mendoza"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rivas", "リバス"); // EN: "Rivas"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Cardenas", "カルデナス"); // EN: "Cardenas"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Solis", "ソリス"); // EN: "Solis"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Montoya", "モントーヤ"); // EN: "Montoya"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Pacheco", "パチェコ"); // EN: "Pacheco"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sandoval", "サンドバル"); // EN: "Sandoval"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Trujillo", "トルヒージョ"); // EN: "Trujillo"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Arroyo", "アロヨ"); // EN: "Arroyo"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Campos", "カンポス"); // EN: "Campos"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Duran", "デュラン"); // EN: "Duran"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Escobar", "エスコバル"); // EN: "Escobar"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Galindo", "ガリンド"); // EN: "Galindo"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Lozano", "ロサノ"); // EN: "Lozano"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Medina", "メディナ"); // EN: "Medina"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Osorio", "オソリオ"); // EN: "Osorio"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tapia", "タピア"); // EN: "Tapia"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Kenji", "ケンジ"); // EN: "Kenji"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Haru", "ハル"); // EN: "Haru"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Daisuke", "ダイスケ"); // EN: "Daisuke"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Aiko", "アイコ"); // EN: "Aiko"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ren", "レン"); // EN: "Ren"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Akira", "アキラ"); // EN: "Akira"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sora", "ソラ"); // EN: "Sora"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Naoki", "ナオキ"); // EN: "Naoki"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ryo", "リョウ"); // EN: "Ryo"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Yuna", "ユナ"); // EN: "Yuna"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Kaito", "カイト"); // EN: "Kaito"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Shun", "シュン"); // EN: "Shun"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Emi", "エミ"); // EN: "Emi"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hayato", "ハヤト"); // EN: "Hayato"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rin", "リン"); // EN: "Rin"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tatsuya", "タツヤ"); // EN: "Tatsuya"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nao", "ナオ"); // EN: "Nao"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Kazuki", "カズキ"); // EN: "Kazuki"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Saki", "サキ"); // EN: "Saki"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Jiro", "ジロウ"); // EN: "Jiro"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Koji", "コウジ"); // EN: "Koji"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Mio", "ミオ"); // EN: "Mio"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Morita", "モリタ"); // EN: "Morita"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sato", "サトウ"); // EN: "Sato"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Kuroda", "クロダ"); // EN: "Kuroda"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ishikawa", "イシカワ"); // EN: "Ishikawa"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hayashi", "ハヤシ"); // EN: "Hayashi"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Mori", "モリ"); // EN: "Mori"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tanaka", "タナカ"); // EN: "Tanaka"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nishida", "ニシダ"); // EN: "Nishida"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Kimura", "キムラ"); // EN: "Kimura"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Aoki", "アオキ"); // EN: "Aoki"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Fujita", "フジタ"); // EN: "Fujita"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Shimizu", "シミズ"); // EN: "Shimizu"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Endo", "エンドウ"); // EN: "Endo"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ogawa", "オガワ"); // EN: "Ogawa"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Yamane", "ヤマネ"); // EN: "Yamane"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hoshino", "ホシノ"); // EN: "Hoshino"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Kubo", "クボ"); // EN: "Kubo"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Taniguchi", "タニグチ"); // EN: "Taniguchi"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Inoue", "イノウエ"); // EN: "Inoue"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Lupe", "ルペ"); // EN: "Lupe"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rafael", "ラファエル"); // EN: "Rafael"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ines", "イネス"); // EN: "Ines"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Diego", "ディエゴ"); // EN: "Diego"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Carmen", "カルメン"); // EN: "Carmen"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Alejandro", "アレハンドロ"); // EN: "Alejandro"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Marisol", "マリソル"); // EN: "Marisol"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hector", "エクトル"); // EN: "Hector"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Emilio", "エミリオ"); // EN: "Emilio"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Paz", "パス"); // EN: "Paz"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dolores", "ドロレス"); // EN: "Dolores"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ramon", "ラモン"); // EN: "Ramon"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Yolanda", "ヨランダ"); // EN: "Yolanda"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Cesar", "セサル"); // EN: "Cesar"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tomas", "トマス"); // EN: "Tomas"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nayeli", "ナイェリ"); // EN: "Nayeli"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Beto", "ベト"); // EN: "Beto"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Reina", "レイナ"); // EN: "Reina"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ortega", "オルテガ"); // EN: "Ortega"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Vargas", "バルガス"); // EN: "Vargas"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Cruz", "クルス"); // EN: "Cruz"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Morales", "モラレス"); // EN: "Morales"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Salazar", "サラサール"); // EN: "Salazar"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Fuentes", "フエンテス"); // EN: "Fuentes"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Herrera", "エレラ"); // EN: "Herrera"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Castillo", "カスティージョ"); // EN: "Castillo"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Navarro", "ナバロ"); // EN: "Navarro"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ruiz", "ルイス"); // EN: "Ruiz"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Quintero", "キンテロ"); // EN: "Quintero"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Aguilar", "アギラール"); // EN: "Aguilar"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Mejia", "メヒア"); // EN: "Mejia"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Cabrera", "カブレラ"); // EN: "Cabrera"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Zamora", "サモラ"); // EN: "Zamora"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Luna", "ルナ"); // EN: "Luna"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Trevino", "トレビーニョ"); // EN: "Trevino"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bautista", "バウティスタ"); // EN: "Bautista"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Cody", "コーディ"); // EN: "Cody"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Travis", "トラヴィス"); // EN: "Travis"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wade", "ウェイド"); // EN: "Wade"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Brooke", "ブルック"); // EN: "Brooke"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hank", "ハンク"); // EN: "Hank"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Colt", "コルト"); // EN: "Colt"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Reese", "リース"); // EN: "Reese"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Mason", "メイソン"); // EN: "Mason"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tanner", "タナー"); // EN: "Tanner"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Kayla", "ケイラ"); // EN: "Kayla"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dale", "デイル"); // EN: "Dale"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Shelby", "シェルビー"); // EN: "Shelby"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Garrett", "ギャレット"); // EN: "Garrett"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Jolene", "ジョリーン"); // EN: "Jolene"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Clint", "クリント"); // EN: "Clint"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Riley", "ライリー"); // EN: "Riley"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Boyd", "ボイド"); // EN: "Boyd"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Darla", "ダーラ"); // EN: "Darla"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hunter", "ハンター"); // EN: "Hunter"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Lacey", "レイシー"); // EN: "Lacey"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Vern", "ヴァーン"); // EN: "Vern"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tucker", "タッカー"); // EN: "Tucker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hollis", "ホリス"); // EN: "Hollis"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-McCray", "マクレイ"); // EN: "McCray"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Barnes", "バーンズ"); // EN: "Barnes"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tate", "テイト"); // EN: "Tate"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dawson", "ドーソン"); // EN: "Dawson"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Pruitt", "プルイット"); // EN: "Pruitt"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Whitaker", "ホイテカー"); // EN: "Whitaker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Cobb", "コブ"); // EN: "Cobb"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Riggs", "リッグス"); // EN: "Riggs"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Mercer", "マーサー"); // EN: "Mercer"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sutter", "サター"); // EN: "Sutter"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Lowry", "ラウリー"); // EN: "Lowry"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Boone", "ブーン"); // EN: "Boone"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Crane", "クレイン"); // EN: "Crane"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Haskell", "ハスケル"); // EN: "Haskell"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Pickett", "ピケット"); // EN: "Pickett"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Yates", "イェーツ"); // EN: "Yates"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Stroud", "ストラウド"); // EN: "Stroud"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Garner", "ガーナー"); // EN: "Garner"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Jean", "ジャン"); // EN: "Jean"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Mirlande", "ミルランド"); // EN: "Mirlande"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Placid", "プラシッド"); // EN: "Placid"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Fabienne", "ファビエンヌ"); // EN: "Fabienne"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Emmanuel", "エマニュエル"); // EN: "Emmanuel"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Widline", "ウィドリーヌ"); // EN: "Widline"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Frantz", "フランツ"); // EN: "Frantz"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nadege", "ナデージュ"); // EN: "Nadege"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wilner", "ウィルネール"); // EN: "Wilner"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Guerline", "ゲルリーヌ"); // EN: "Guerline"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dieudonne", "デュドネ"); // EN: "Dieudonne"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Marjorie", "マルジョリー"); // EN: "Marjorie"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Jacques", "ジャック"); // EN: "Jacques"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Roseline", "ロズリーヌ"); // EN: "Roseline"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Evens", "エヴァンス"); // EN: "Evens"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Islande", "イスランド"); // EN: "Islande"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ricot", "リコ"); // EN: "Ricot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Yolette", "ヨレット"); // EN: "Yolette"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Stanley", "スタンリー"); // EN: "Stanley"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Mackenson", "マッケンソン"); // EN: "Mackenson"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Darline", "ダルリーヌ"); // EN: "Darline"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Jude", "ジュード"); // EN: "Jude"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sabine", "サビーヌ"); // EN: "Sabine"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Duval", "デュヴァル"); // EN: "Duval"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Toussaint", "トゥーサン"); // EN: "Toussaint"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Celestin", "セレスタン"); // EN: "Celestin"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Baptiste", "バティスト"); // EN: "Baptiste"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Joseph", "ジョゼフ"); // EN: "Joseph"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Pierre", "ピエール"); // EN: "Pierre"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Charles", "シャルル"); // EN: "Charles"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Desir", "デジール"); // EN: "Desir"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Etienne", "エティエンヌ"); // EN: "Etienne"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Francois", "フランソワ"); // EN: "Francois"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Louissaint", "ルイサン"); // EN: "Louissaint"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Augustin", "オーギュスタン"); // EN: "Augustin"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dorval", "ドルヴァル"); // EN: "Dorval"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Laguerre", "ラゲール"); // EN: "Laguerre"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Metellus", "メテルス"); // EN: "Metellus"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Philippe", "フィリップ"); // EN: "Philippe"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Alexis", "アレクシ"); // EN: "Alexis"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Cadet", "カデ"); // EN: "Cadet"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Noel", "ノエル"); // EN: "Noel"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tess", "テス"); // EN: "Tess"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Coral", "コーラル"); // EN: "Coral"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dex", "デックス"); // EN: "Dex"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Jo", "ジョー"); // EN: "Jo"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Roxy", "ロキシー"); // EN: "Roxy"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Billie", "ビリー"); // EN: "Billie"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sky", "スカイ"); // EN: "Sky"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Frankie", "フランキー"); // EN: "Frankie"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Lux", "ラックス"); // EN: "Lux"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Marlowe", "マーロウ"); // EN: "Marlowe"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ash", "アッシュ"); // EN: "Ash"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Vee", "ヴィー"); // EN: "Vee"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sloane", "スローン"); // EN: "Sloane"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Piper", "パイパー"); // EN: "Piper"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Remy", "レミー"); // EN: "Remy"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Kit", "キット"); // EN: "Kit"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Harlow", "ハーロウ"); // EN: "Harlow"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nova", "ノヴァ"); // EN: "Nova"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bex", "ベックス"); // EN: "Bex"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Indie", "インディー"); // EN: "Indie"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Cass", "キャス"); // EN: "Cass"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Zia", "ジア"); // EN: "Zia"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wren", "レン"); // EN: "Wren"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Lane", "レーン"); // EN: "Lane"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rivera", "リベラ"); // EN: "Rivera"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Shaw", "ショー"); // EN: "Shaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Monroe", "モンロー"); // EN: "Monroe"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Vale", "ヴェイル"); // EN: "Vale"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Holloway", "ホロウェイ"); // EN: "Holloway"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Quinn", "クイン"); // EN: "Quinn"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sinclair", "シンクレア"); // EN: "Sinclair"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Moreau", "モロー"); // EN: "Moreau"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Blake", "ブレイク"); // EN: "Blake"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Carver", "カーヴァー"); // EN: "Carver"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hart", "ハート"); // EN: "Hart"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Lennox", "レノックス"); // EN: "Lennox"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ward", "ウォード"); // EN: "Ward"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bell", "ベル"); // EN: "Bell"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sterling", "スターリング"); // EN: "Sterling"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dane", "デイン"); // EN: "Dane"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Viktor", "ヴィクター"); // EN: "Viktor"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Aleks", "アレクス"); // EN: "Aleks"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Jonas", "ヨナス"); // EN: "Jonas"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Mira", "ミラ"); // EN: "Mira"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dragan", "ドラガン"); // EN: "Dragan"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Yusuf", "ユスフ"); // EN: "Yusuf"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Katya", "カーチャ"); // EN: "Katya"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Omar", "オマル"); // EN: "Omar"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ilya", "イリヤ"); // EN: "Ilya"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nadia", "ナディア"); // EN: "Nadia"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Emre", "エムレ"); // EN: "Emre"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tarek", "タレク"); // EN: "Tarek"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sasha", "サーシャ"); // EN: "Sasha"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Lena", "レナ"); // EN: "Lena"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Goran", "ゴラン"); // EN: "Goran"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Zara", "ザラ"); // EN: "Zara"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Milos", "ミロシュ"); // EN: "Milos"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Anton", "アントン"); // EN: "Anton"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rania", "ラニア"); // EN: "Rania"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Stefan", "シュテファン"); // EN: "Stefan"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dimitri", "ドミトリ"); // EN: "Dimitri"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Samir", "サミール"); // EN: "Samir"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Irina", "イリーナ"); // EN: "Irina"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Kessler", "ケスラー"); // EN: "Kessler"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Brandt", "ブラント"); // EN: "Brandt"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Novak", "ノヴァク"); // EN: "Novak"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Haddad", "ハダド"); // EN: "Haddad"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Petrov", "ペトロフ"); // EN: "Petrov"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Vogel", "フォーゲル"); // EN: "Vogel"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Demir", "デミル"); // EN: "Demir"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sokolov", "ソコロフ"); // EN: "Sokolov"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Weber", "ヴェーバー"); // EN: "Weber"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Marek", "マレク"); // EN: "Marek"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rahimi", "ラヒミ"); // EN: "Rahimi"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Kovac", "コヴァチ"); // EN: "Kovac"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Lang", "ラング"); // EN: "Lang"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Mansour", "マンスール"); // EN: "Mansour"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Horvat", "ホルヴァト"); // EN: "Horvat"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Schiller", "シラー"); // EN: "Schiller"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Antonov", "アントノフ"); // EN: "Antonov"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Yilmaz", "イルマズ"); // EN: "Yilmaz"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bauer", "バウアー"); // EN: "Bauer"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Static", "スタティック"); // EN: "Static"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rustbite", "ラストバイト"); // EN: "Rustbite"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nullwire", "ヌルワイヤー"); // EN: "Nullwire"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Shardjaw", "シャードジョー"); // EN: "Shardjaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Flatscan", "フラットスキャン"); // EN: "Flatscan"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hexrot", "ヘックスロット"); // EN: "Hexrot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ironlung", "アイアンラング"); // EN: "Ironlung"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Deadpixel", "デッドピクセル"); // EN: "Deadpixel"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Chromeskull", "クロームスカル"); // EN: "Chromeskull"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wirehead", "ワイヤーヘッド"); // EN: "Wirehead"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bitrot", "ビットロット"); // EN: "Bitrot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Kernel", "カーネル"); // EN: "Kernel"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scrapcode", "スクラップコード"); // EN: "Scrapcode"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Voidtooth", "ヴォイドトゥース"); // EN: "Voidtooth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Burnout", "バーンアウト"); // EN: "Burnout"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Overclock", "オーバークロック"); // EN: "Overclock"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sparkplug", "スパークプラグ"); // EN: "Sparkplug"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Gearrot", "ギアロット"); // EN: "Gearrot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Corrode", "コロード"); // EN: "Corrode"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Blackscreen", "ブラックスクリーン"); // EN: "Blackscreen"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Feedback", "フィードバック"); // EN: "Feedback"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Solder", "ソルダー"); // EN: "Solder"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Cathode", "カソード"); // EN: "Cathode"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bullneck", "ブルネック"); // EN: "Bullneck"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tusk", "タスク"); // EN: "Tusk"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Brickhouse", "ブリックハウス"); // EN: "Brickhouse"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Anvil", "アンヴィル"); // EN: "Anvil"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Mastodon", "マストドン"); // EN: "Mastodon"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ironjaw", "アイアンジョー"); // EN: "Ironjaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slab", "スラブ"); // EN: "Slab"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hogtie", "ホグタイ"); // EN: "Hogtie"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Boar", "ボア"); // EN: "Boar"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bison", "バイソン"); // EN: "Bison"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Knuckles", "ナックルズ"); // EN: "Knuckles"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tank", "タンク"); // EN: "Tank"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Gristle", "グリスル"); // EN: "Gristle"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Grizzly", "グリズリー"); // EN: "Grizzly"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bulldozer", "ブルドーザー"); // EN: "Bulldozer"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sledge", "スレッジ"); // EN: "Sledge"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Meathook", "ミートフック"); // EN: "Meathook"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Crusher", "クラッシャー"); // EN: "Crusher"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Haunch", "ホーンチ"); // EN: "Haunch"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ox", "オックス"); // EN: "Ox"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Mauler", "モーラー"); // EN: "Mauler"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Gorilla", "ゴリラ"); // EN: "Gorilla"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Stampede", "スタンピード"); // EN: "Stampede"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Gutter", "ガター"); // EN: "Gutter"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scalpel", "スカルペル"); // EN: "Scalpel"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tin", "ティン"); // EN: "Tin"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ragpicker", "ラグピッカー"); // EN: "Ragpicker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bonesaw", "ボーンソー"); // EN: "Bonesaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Stitch", "スティッチ"); // EN: "Stitch"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Cutter", "カッター"); // EN: "Cutter"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Harvest", "ハーヴェスト"); // EN: "Harvest"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Leech", "リーチ"); // EN: "Leech"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scrap", "スクラップ"); // EN: "Scrap"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Vulture", "ヴァルチャー"); // EN: "Vulture"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rust", "ラスト"); // EN: "Rust"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Organ", "オルガン"); // EN: "Organ"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Forceps", "フォーセプス"); // EN: "Forceps"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tongs", "トング"); // EN: "Tongs"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Magpie", "マグパイ"); // EN: "Magpie"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Junker", "ジャンカー"); // EN: "Junker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hacksaw", "ハックソー"); // EN: "Hacksaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sawbones", "ソーボーンズ"); // EN: "Sawbones"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Maggot", "マゴット"); // EN: "Maggot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Clamp", "クランプ"); // EN: "Clamp"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tourniquet", "ターニケット"); // EN: "Tourniquet"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-SpareParts", "スペアパーツ"); // EN: "Spare Parts"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dustdevil", "ダストデビル"); // EN: "Dustdevil"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rattler", "ラトラー"); // EN: "Rattler"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bonefire", "ボーンファイア"); // EN: "Bonefire"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sidewinder", "サイドワインダー"); // EN: "Sidewinder"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sunburn", "サンバーン"); // EN: "Sunburn"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Mirage", "ミラージュ"); // EN: "Mirage"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Coyote", "コヨーテ"); // EN: "Coyote"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Stinger", "スティンガー"); // EN: "Stinger"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Buzzard", "バザード"); // EN: "Buzzard"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Drywell", "ドライウェル"); // EN: "Drywell"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hardpan", "ハードパン"); // EN: "Hardpan"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tumbleweed", "タンブルウィード"); // EN: "Tumbleweed"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Gila", "ヒラ"); // EN: "Gila"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Saltflat", "ソルトフラット"); // EN: "Saltflat"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sandstorm", "サンドストーム"); // EN: "Sandstorm"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Cinder", "シンダー"); // EN: "Cinder"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dune", "デューン"); // EN: "Dune"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Jackal", "ジャッカル"); // EN: "Jackal"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Vagrant", "ヴェイグラント"); // EN: "Vagrant"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Mesquite", "メスキート"); // EN: "Mesquite"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-DryGulch", "ドライガルチ"); // EN: "Dry Gulch"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Heatstroke", "ヒートストローク"); // EN: "Heatstroke"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Chromebite", "クロームバイト"); // EN: "Chromebite"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Chromejaw", "クロームジョー"); // EN: "Chromejaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Chromerot", "クロームロット"); // EN: "Chromerot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Chrometooth", "クロームトゥース"); // EN: "Chrometooth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Chromelung", "クロームラング"); // EN: "Chromelung"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Chromespine", "クロームスパイン"); // EN: "Chromespine"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Chromesocket", "クロームソケット"); // EN: "Chromesocket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Chromegut", "クロームガット"); // EN: "Chromegut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Chromevein", "クロームヴェイン"); // EN: "Chromevein"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rustjaw", "ラストジョー"); // EN: "Rustjaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rustrot", "ラストロット"); // EN: "Rustrot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rustskull", "ラストスカル"); // EN: "Rustskull"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rusttooth", "ラストトゥース"); // EN: "Rusttooth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rustlung", "ラストラング"); // EN: "Rustlung"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rustspine", "ラストスパイン"); // EN: "Rustspine"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rustsocket", "ラストソケット"); // EN: "Rustsocket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rustgut", "ラストガット"); // EN: "Rustgut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rustvein", "ラストヴェイン"); // EN: "Rustvein"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nullbite", "ヌルバイト"); // EN: "Nullbite"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nulljaw", "ヌルジョー"); // EN: "Nulljaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nullrot", "ヌルロット"); // EN: "Nullrot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nullskull", "ヌルスカル"); // EN: "Nullskull"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nulltooth", "ヌルトゥース"); // EN: "Nulltooth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nulllung", "ヌルラング"); // EN: "Nulllung"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nullspine", "ヌルスパイン"); // EN: "Nullspine"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nullsocket", "ヌルソケット"); // EN: "Nullsocket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nullgut", "ヌルガット"); // EN: "Nullgut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nullvein", "ヌルヴェイン"); // EN: "Nullvein"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hexbite", "ヘックスバイト"); // EN: "Hexbite"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hexjaw", "ヘックスジョー"); // EN: "Hexjaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hexskull", "ヘックススカル"); // EN: "Hexskull"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hextooth", "ヘックストゥース"); // EN: "Hextooth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hexlung", "ヘックスラング"); // EN: "Hexlung"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hexspine", "ヘックススパイン"); // EN: "Hexspine"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hexsocket", "ヘックスソケット"); // EN: "Hexsocket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hexgut", "ヘックスガット"); // EN: "Hexgut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hexvein", "ヘックスヴェイン"); // EN: "Hexvein"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bitbite", "ビットバイト"); // EN: "Bitbite"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bitjaw", "ビットジョー"); // EN: "Bitjaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bitskull", "ビットスカル"); // EN: "Bitskull"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bittooth", "ビットトゥース"); // EN: "Bittooth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bitlung", "ビットラング"); // EN: "Bitlung"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bitspine", "ビットスパイン"); // EN: "Bitspine"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bitsocket", "ビットソケット"); // EN: "Bitsocket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bitgut", "ビットガット"); // EN: "Bitgut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bitvein", "ビットヴェイン"); // EN: "Bitvein"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Voidbite", "ヴォイドバイト"); // EN: "Voidbite"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Voidjaw", "ヴォイドジョー"); // EN: "Voidjaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Voidrot", "ヴォイドロット"); // EN: "Voidrot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Voidskull", "ヴォイドスカル"); // EN: "Voidskull"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Voidlung", "ヴォイドラング"); // EN: "Voidlung"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Voidspine", "ヴォイドスパイン"); // EN: "Voidspine"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Voidsocket", "ヴォイドソケット"); // EN: "Voidsocket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Voidgut", "ヴォイドガット"); // EN: "Voidgut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Voidvein", "ヴォイドヴェイン"); // EN: "Voidvein"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slagbite", "スラグバイト"); // EN: "Slagbite"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slagjaw", "スラグジョー"); // EN: "Slagjaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slagrot", "スラグロット"); // EN: "Slagrot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slagskull", "スラグスカル"); // EN: "Slagskull"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slagtooth", "スラグトゥース"); // EN: "Slagtooth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slaglung", "スラグラング"); // EN: "Slaglung"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slagspine", "スラグスパイン"); // EN: "Slagspine"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slagsocket", "スラグソケット"); // EN: "Slagsocket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slaggut", "スラグガット"); // EN: "Slaggut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slagvein", "スラグヴェイン"); // EN: "Slagvein"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wirebite", "ワイヤーバイト"); // EN: "Wirebite"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wirejaw", "ワイヤージョー"); // EN: "Wirejaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wirerot", "ワイヤーロット"); // EN: "Wirerot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wireskull", "ワイヤースカル"); // EN: "Wireskull"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wiretooth", "ワイヤートゥース"); // EN: "Wiretooth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wirelung", "ワイヤーラング"); // EN: "Wirelung"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wirespine", "ワイヤースパイン"); // EN: "Wirespine"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wiresocket", "ワイヤーソケット"); // EN: "Wiresocket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wiregut", "ワイヤーガット"); // EN: "Wiregut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wirevein", "ワイヤーヴェイン"); // EN: "Wirevein"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Glitchbite", "グリッチバイト"); // EN: "Glitchbite"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Glitchjaw", "グリッチジョー"); // EN: "Glitchjaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Glitchrot", "グリッチロット"); // EN: "Glitchrot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Glitchskull", "グリッチスカル"); // EN: "Glitchskull"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Glitchtooth", "グリッチトゥース"); // EN: "Glitchtooth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Glitchlung", "グリッチラング"); // EN: "Glitchlung"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Glitchspine", "グリッチスパイン"); // EN: "Glitchspine"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Glitchsocket", "グリッチソケット"); // EN: "Glitchsocket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Glitchgut", "グリッチガット"); // EN: "Glitchgut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Glitchvein", "グリッチヴェイン"); // EN: "Glitchvein"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scrapbite", "スクラップバイト"); // EN: "Scrapbite"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scrapjaw", "スクラップジョー"); // EN: "Scrapjaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scraprot", "スクラップロット"); // EN: "Scraprot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scrapskull", "スクラップスカル"); // EN: "Scrapskull"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scraptooth", "スクラップトゥース"); // EN: "Scraptooth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scraplung", "スクラップラング"); // EN: "Scraplung"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scrapspine", "スクラップスパイン"); // EN: "Scrapspine"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scrapsocket", "スクラップソケット"); // EN: "Scrapsocket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scrapgut", "スクラップガット"); // EN: "Scrapgut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scrapvein", "スクラップヴェイン"); // EN: "Scrapvein"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Arcbite", "アークバイト"); // EN: "Arcbite"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Arcjaw", "アークジョー"); // EN: "Arcjaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Arcrot", "アークロット"); // EN: "Arcrot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Arcskull", "アークスカル"); // EN: "Arcskull"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Arctooth", "アークトゥース"); // EN: "Arctooth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Arclung", "アークラング"); // EN: "Arclung"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Arcspine", "アークスパイン"); // EN: "Arcspine"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Arcsocket", "アークソケット"); // EN: "Arcsocket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Arcgut", "アークガット"); // EN: "Arcgut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Arcvein", "アークヴェイン"); // EN: "Arcvein"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Fusebite", "ヒューズバイト"); // EN: "Fusebite"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Fusejaw", "ヒューズジョー"); // EN: "Fusejaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Fuserot", "ヒューズロット"); // EN: "Fuserot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Fuseskull", "ヒューズスカル"); // EN: "Fuseskull"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Fusetooth", "ヒューズトゥース"); // EN: "Fusetooth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Fuselung", "ヒューズラング"); // EN: "Fuselung"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Fusespine", "ヒューズスパイン"); // EN: "Fusespine"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Fusesocket", "ヒューズソケット"); // EN: "Fusesocket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Fusegut", "ヒューズガット"); // EN: "Fusegut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Fusevein", "ヒューズヴェイン"); // EN: "Fusevein"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ironneck", "アイアンネック"); // EN: "Ironneck"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ironback", "アイアンバック"); // EN: "Ironback"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ironfist", "アイアンフィスト"); // EN: "Ironfist"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ironshoulder", "アイアンショルダー"); // EN: "Ironshoulder"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ironknee", "アイアンニー"); // EN: "Ironknee"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ironskull", "アイアンスカル"); // EN: "Ironskull"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ironhide", "アイアンハイド"); // EN: "Ironhide"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Irongut", "アイアンガット"); // EN: "Irongut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ironhorn", "アイアンホーン"); // EN: "Ironhorn"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bulljaw", "ブルジョー"); // EN: "Bulljaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bullback", "ブルバック"); // EN: "Bullback"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bullfist", "ブルフィスト"); // EN: "Bullfist"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bullshoulder", "ブルショルダー"); // EN: "Bullshoulder"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bullknee", "ブルニー"); // EN: "Bullknee"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bullskull", "ブルスカル"); // EN: "Bullskull"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bullhide", "ブルハイド"); // EN: "Bullhide"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bullgut", "ブルガット"); // EN: "Bullgut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bullhorn", "ブルホーン"); // EN: "Bullhorn"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Brickneck", "ブリックネック"); // EN: "Brickneck"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Brickjaw", "ブリックジョー"); // EN: "Brickjaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Brickback", "ブリックバック"); // EN: "Brickback"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Brickfist", "ブリックフィスト"); // EN: "Brickfist"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Brickshoulder", "ブリックショルダー"); // EN: "Brickshoulder"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Brickknee", "ブリックニー"); // EN: "Brickknee"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Brickskull", "ブリックスカル"); // EN: "Brickskull"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Brickhide", "ブリックハイド"); // EN: "Brickhide"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Brickgut", "ブリックガット"); // EN: "Brickgut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Brickhorn", "ブリックホーン"); // EN: "Brickhorn"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slabneck", "スラブネック"); // EN: "Slabneck"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slabjaw", "スラブジョー"); // EN: "Slabjaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slabback", "スラブバック"); // EN: "Slabback"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slabfist", "スラブフィスト"); // EN: "Slabfist"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slabshoulder", "スラブショルダー"); // EN: "Slabshoulder"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slabknee", "スラブニー"); // EN: "Slabknee"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slabskull", "スラブスカル"); // EN: "Slabskull"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slabhide", "スラブハイド"); // EN: "Slabhide"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slabgut", "スラブガット"); // EN: "Slabgut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slabhorn", "スラブホーン"); // EN: "Slabhorn"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hogneck", "ホグネック"); // EN: "Hogneck"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hogjaw", "ホグジョー"); // EN: "Hogjaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hogback", "ホグバック"); // EN: "Hogback"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hogfist", "ホグフィスト"); // EN: "Hogfist"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hogshoulder", "ホグショルダー"); // EN: "Hogshoulder"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hogknee", "ホグニー"); // EN: "Hogknee"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hogskull", "ホグスカル"); // EN: "Hogskull"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hoghide", "ホグハイド"); // EN: "Hoghide"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hoggut", "ホグガット"); // EN: "Hoggut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hoghorn", "ホグホーン"); // EN: "Hoghorn"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Oxneck", "オックスネック"); // EN: "Oxneck"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Oxjaw", "オックスジョー"); // EN: "Oxjaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Oxback", "オックスバック"); // EN: "Oxback"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Oxfist", "オックスフィスト"); // EN: "Oxfist"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Oxshoulder", "オックスショルダー"); // EN: "Oxshoulder"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Oxknee", "オックスニー"); // EN: "Oxknee"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Oxskull", "オックススカル"); // EN: "Oxskull"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Oxhide", "オックスハイド"); // EN: "Oxhide"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Oxgut", "オックスガット"); // EN: "Oxgut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Oxhorn", "オックスホーン"); // EN: "Oxhorn"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tuskneck", "タスクネック"); // EN: "Tuskneck"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tuskjaw", "タスクジョー"); // EN: "Tuskjaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tuskback", "タスクバック"); // EN: "Tuskback"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tuskfist", "タスクフィスト"); // EN: "Tuskfist"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tuskshoulder", "タスクショルダー"); // EN: "Tuskshoulder"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tuskknee", "タスクニー"); // EN: "Tuskknee"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tuskskull", "タスクスカル"); // EN: "Tuskskull"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tuskhide", "タスクハイド"); // EN: "Tuskhide"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tuskgut", "タスクガット"); // EN: "Tuskgut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tuskhorn", "タスクホーン"); // EN: "Tuskhorn"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Graniteneck", "グラナイトネック"); // EN: "Graniteneck"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Granitejaw", "グラナイトジョー"); // EN: "Granitejaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Graniteback", "グラナイトバック"); // EN: "Graniteback"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Granitefist", "グラナイトフィスト"); // EN: "Granitefist"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Graniteshoulder", "グラナイトショルダー"); // EN: "Graniteshoulder"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Graniteknee", "グラナイトニー"); // EN: "Graniteknee"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Graniteskull", "グラナイトスカル"); // EN: "Graniteskull"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Granitehide", "グラナイトハイド"); // EN: "Granitehide"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Granitegut", "グラナイトガット"); // EN: "Granitegut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Granitehorn", "グラナイトホーン"); // EN: "Granitehorn"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hammerneck", "ハンマーネック"); // EN: "Hammerneck"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hammerjaw", "ハンマージョー"); // EN: "Hammerjaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hammerback", "ハンマーバック"); // EN: "Hammerback"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hammerfist", "ハンマーフィスト"); // EN: "Hammerfist"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hammershoulder", "ハンマーショルダー"); // EN: "Hammershoulder"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hammerknee", "ハンマーニー"); // EN: "Hammerknee"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hammerskull", "ハンマースカル"); // EN: "Hammerskull"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hammerhide", "ハンマーハイド"); // EN: "Hammerhide"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hammergut", "ハンマーガット"); // EN: "Hammergut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hammerhorn", "ハンマーホーン"); // EN: "Hammerhorn"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Thickneck", "シックネック"); // EN: "Thickneck"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Thickjaw", "シックジョー"); // EN: "Thickjaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Thickback", "シックバック"); // EN: "Thickback"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Thickfist", "シックフィスト"); // EN: "Thickfist"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Thickshoulder", "シックショルダー"); // EN: "Thickshoulder"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Thickknee", "シックニー"); // EN: "Thickknee"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Thickskull", "シックスカル"); // EN: "Thickskull"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Thickhide", "シックハイド"); // EN: "Thickhide"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Thickgut", "シックガット"); // EN: "Thickgut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Thickhorn", "シックホーン"); // EN: "Thickhorn"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Muleneck", "ミュールネック"); // EN: "Muleneck"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Mulejaw", "ミュールジョー"); // EN: "Mulejaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Muleback", "ミュールバック"); // EN: "Muleback"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Mulefist", "ミュールフィスト"); // EN: "Mulefist"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Muleshoulder", "ミュールショルダー"); // EN: "Muleshoulder"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Muleknee", "ミュールニー"); // EN: "Muleknee"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Muleskull", "ミュールスカル"); // EN: "Muleskull"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Mulehide", "ミュールハイド"); // EN: "Mulehide"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Mulegut", "ミュールガット"); // EN: "Mulegut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Mulehorn", "ミュールホーン"); // EN: "Mulehorn"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rhinoneck", "ライノネック"); // EN: "Rhinoneck"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rhinojaw", "ライノジョー"); // EN: "Rhinojaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rhinoback", "ライノバック"); // EN: "Rhinoback"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rhinofist", "ライノフィスト"); // EN: "Rhinofist"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rhinoshoulder", "ライノショルダー"); // EN: "Rhinoshoulder"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rhinoknee", "ライノニー"); // EN: "Rhinoknee"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rhinoskull", "ライノスカル"); // EN: "Rhinoskull"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rhinohide", "ライノハイド"); // EN: "Rhinohide"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rhinogut", "ライノガット"); // EN: "Rhinogut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rhinohorn", "ライノホーン"); // EN: "Rhinohorn"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bonepicker", "ボーンピッカー"); // EN: "Bonepicker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bonehook", "ボーンフック"); // EN: "Bonehook"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bonecutter", "ボーンカッター"); // EN: "Bonecutter"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bonestitch", "ボーンスティッチ"); // EN: "Bonestitch"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Boneknife", "ボーンナイフ"); // EN: "Boneknife"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bonejar", "ボーンジャー"); // EN: "Bonejar"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bonethief", "ボーンシーフ"); // EN: "Bonethief"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bonetongs", "ボーントング"); // EN: "Bonetongs"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bonepeeler", "ボーンピーラー"); // EN: "Bonepeeler"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scrapsaw", "スクラップソー"); // EN: "Scrapsaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scrappicker", "スクラップピッカー"); // EN: "Scrappicker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scraphook", "スクラップフック"); // EN: "Scraphook"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scrapcutter", "スクラップカッター"); // EN: "Scrapcutter"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scrapstitch", "スクラップスティッチ"); // EN: "Scrapstitch"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scrapknife", "スクラップナイフ"); // EN: "Scrapknife"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scrapjar", "スクラップジャー"); // EN: "Scrapjar"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scrapthief", "スクラップシーフ"); // EN: "Scrapthief"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scraptongs", "スクラップトング"); // EN: "Scraptongs"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scrappeeler", "スクラップピーラー"); // EN: "Scrappeeler"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Gutsaw", "ガットソー"); // EN: "Gutsaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Gutpicker", "ガットピッカー"); // EN: "Gutpicker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Guthook", "ガットフック"); // EN: "Guthook"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Gutcutter", "ガットカッター"); // EN: "Gutcutter"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Gutstitch", "ガットスティッチ"); // EN: "Gutstitch"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Gutknife", "ガットナイフ"); // EN: "Gutknife"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Gutjar", "ガットジャー"); // EN: "Gutjar"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Gutthief", "ガットシーフ"); // EN: "Gutthief"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Guttongs", "ガットトング"); // EN: "Guttongs"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Gutpeeler", "ガットピーラー"); // EN: "Gutpeeler"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ragsaw", "ラグソー"); // EN: "Ragsaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Raghook", "ラグフック"); // EN: "Raghook"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ragcutter", "ラグカッター"); // EN: "Ragcutter"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ragstitch", "ラグスティッチ"); // EN: "Ragstitch"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ragknife", "ラグナイフ"); // EN: "Ragknife"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ragjar", "ラグジャー"); // EN: "Ragjar"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ragthief", "ラグシーフ"); // EN: "Ragthief"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ragtongs", "ラグトング"); // EN: "Ragtongs"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ragpeeler", "ラグピーラー"); // EN: "Ragpeeler"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tinsaw", "ティンソー"); // EN: "Tinsaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tinpicker", "ティンピッカー"); // EN: "Tinpicker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tinhook", "ティンフック"); // EN: "Tinhook"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tincutter", "ティンカッター"); // EN: "Tincutter"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tinstitch", "ティンスティッチ"); // EN: "Tinstitch"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tinknife", "ティンナイフ"); // EN: "Tinknife"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tinjar", "ティンジャー"); // EN: "Tinjar"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tinthief", "ティンシーフ"); // EN: "Tinthief"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tintongs", "ティントング"); // EN: "Tintongs"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tinpeeler", "ティンピーラー"); // EN: "Tinpeeler"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rustsaw", "ラストソー"); // EN: "Rustsaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rustpicker", "ラストピッカー"); // EN: "Rustpicker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rusthook", "ラストフック"); // EN: "Rusthook"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rustcutter", "ラストカッター"); // EN: "Rustcutter"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ruststitch", "ラストスティッチ"); // EN: "Ruststitch"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rustknife", "ラストナイフ"); // EN: "Rustknife"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rustjar", "ラストジャー"); // EN: "Rustjar"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rustthief", "ラストシーフ"); // EN: "Rustthief"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rusttongs", "ラストトング"); // EN: "Rusttongs"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rustpeeler", "ラストピーラー"); // EN: "Rustpeeler"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Skinsaw", "スキンソー"); // EN: "Skinsaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Skinpicker", "スキンピッカー"); // EN: "Skinpicker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Skinhook", "スキンフック"); // EN: "Skinhook"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Skincutter", "スキンカッター"); // EN: "Skincutter"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Skinstitch", "スキンスティッチ"); // EN: "Skinstitch"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Skinknife", "スキンナイフ"); // EN: "Skinknife"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Skinjar", "スキンジャー"); // EN: "Skinjar"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Skinthief", "スキンシーフ"); // EN: "Skinthief"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Skintongs", "スキントング"); // EN: "Skintongs"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Skinpeeler", "スキンピーラー"); // EN: "Skinpeeler"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Fleshsaw", "フレッシュソー"); // EN: "Fleshsaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Fleshpicker", "フレッシュピッカー"); // EN: "Fleshpicker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Fleshhook", "フレッシュフック"); // EN: "Fleshhook"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Fleshcutter", "フレッシュカッター"); // EN: "Fleshcutter"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Fleshstitch", "フレッシュスティッチ"); // EN: "Fleshstitch"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Fleshknife", "フレッシュナイフ"); // EN: "Fleshknife"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Fleshjar", "フレッシュジャー"); // EN: "Fleshjar"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Fleshthief", "フレッシュシーフ"); // EN: "Fleshthief"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Fleshtongs", "フレッシュトング"); // EN: "Fleshtongs"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Fleshpeeler", "フレッシュピーラー"); // EN: "Fleshpeeler"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Veinsaw", "ヴェインソー"); // EN: "Veinsaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Veinpicker", "ヴェインピッカー"); // EN: "Veinpicker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Veinhook", "ヴェインフック"); // EN: "Veinhook"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Veincutter", "ヴェインカッター"); // EN: "Veincutter"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Veinstitch", "ヴェインスティッチ"); // EN: "Veinstitch"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Veinknife", "ヴェインナイフ"); // EN: "Veinknife"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Veinjar", "ヴェインジャー"); // EN: "Veinjar"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Veinthief", "ヴェインシーフ"); // EN: "Veinthief"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Veintongs", "ヴェイントング"); // EN: "Veintongs"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Veinpeeler", "ヴェインピーラー"); // EN: "Veinpeeler"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Marrowsaw", "マロウソー"); // EN: "Marrowsaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Marrowpicker", "マロウピッカー"); // EN: "Marrowpicker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Marrowhook", "マロウフック"); // EN: "Marrowhook"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Marrowcutter", "マロウカッター"); // EN: "Marrowcutter"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Marrowstitch", "マロウスティッチ"); // EN: "Marrowstitch"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Marrowknife", "マロウナイフ"); // EN: "Marrowknife"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Marrowjar", "マロウジャー"); // EN: "Marrowjar"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Marrowthief", "マロウシーフ"); // EN: "Marrowthief"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Marrowtongs", "マロウトング"); // EN: "Marrowtongs"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Marrowpeeler", "マロウピーラー"); // EN: "Marrowpeeler"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Needlesaw", "ニードルソー"); // EN: "Needlesaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Needlepicker", "ニードルピッカー"); // EN: "Needlepicker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Needlehook", "ニードルフック"); // EN: "Needlehook"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Needlecutter", "ニードルカッター"); // EN: "Needlecutter"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Needlestitch", "ニードルスティッチ"); // EN: "Needlestitch"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Needleknife", "ニードルナイフ"); // EN: "Needleknife"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Needlejar", "ニードルジャー"); // EN: "Needlejar"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Needlethief", "ニードルシーフ"); // EN: "Needlethief"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Needletongs", "ニードルトング"); // EN: "Needletongs"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Needlepeeler", "ニードルピーラー"); // EN: "Needlepeeler"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sinewsaw", "シニューソー"); // EN: "Sinewsaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sinewpicker", "シニューピッカー"); // EN: "Sinewpicker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sinewhook", "シニューフック"); // EN: "Sinewhook"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sinewcutter", "シニューカッター"); // EN: "Sinewcutter"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sinewstitch", "シニュースティッチ"); // EN: "Sinewstitch"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sinewknife", "シニューナイフ"); // EN: "Sinewknife"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sinewjar", "シニュージャー"); // EN: "Sinewjar"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sinewthief", "シニューシーフ"); // EN: "Sinewthief"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sinewtongs", "シニュートング"); // EN: "Sinewtongs"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sinewpeeler", "シニューピーラー"); // EN: "Sinewpeeler"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dustwind", "ダストウィンド"); // EN: "Dustwind"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dustrunner", "ダストランナー"); // EN: "Dustrunner"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dustfang", "ダストファング"); // EN: "Dustfang"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dustsnake", "ダストスネーク"); // EN: "Dustsnake"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dustback", "ダストバック"); // EN: "Dustback"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dustclaw", "ダストクロー"); // EN: "Dustclaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dustmouth", "ダストマウス"); // EN: "Dustmouth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dustwalker", "ダストウォーカー"); // EN: "Dustwalker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dustcrow", "ダストクロウ"); // EN: "Dustcrow"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sanddevil", "サンドデビル"); // EN: "Sanddevil"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sandwind", "サンドウィンド"); // EN: "Sandwind"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sandrunner", "サンドランナー"); // EN: "Sandrunner"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sandfang", "サンドファング"); // EN: "Sandfang"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sandsnake", "サンドスネーク"); // EN: "Sandsnake"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sandback", "サンドバック"); // EN: "Sandback"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sandclaw", "サンドクロー"); // EN: "Sandclaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sandmouth", "サンドマウス"); // EN: "Sandmouth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sandwalker", "サンドウォーカー"); // EN: "Sandwalker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sandcrow", "サンドクロウ"); // EN: "Sandcrow"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Saltdevil", "ソルトデビル"); // EN: "Saltdevil"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Saltwind", "ソルトウィンド"); // EN: "Saltwind"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Saltrunner", "ソルトランナー"); // EN: "Saltrunner"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Saltfang", "ソルトファング"); // EN: "Saltfang"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Saltsnake", "ソルトスネーク"); // EN: "Saltsnake"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Saltback", "ソルトバック"); // EN: "Saltback"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Saltclaw", "ソルトクロー"); // EN: "Saltclaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Saltmouth", "ソルトマウス"); // EN: "Saltmouth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Saltwalker", "ソルトウォーカー"); // EN: "Saltwalker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Saltcrow", "ソルトクロウ"); // EN: "Saltcrow"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bonedevil", "ボーンデビル"); // EN: "Bonedevil"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bonewind", "ボーンウィンド"); // EN: "Bonewind"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bonerunner", "ボーンランナー"); // EN: "Bonerunner"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bonefang", "ボーンファング"); // EN: "Bonefang"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bonesnake", "ボーンスネーク"); // EN: "Bonesnake"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Boneback", "ボーンバック"); // EN: "Boneback"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Boneclaw", "ボーンクロー"); // EN: "Boneclaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bonemouth", "ボーンマウス"); // EN: "Bonemouth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bonewalker", "ボーンウォーカー"); // EN: "Bonewalker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bonecrow", "ボーンクロウ"); // EN: "Bonecrow"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sundevil", "サンデビル"); // EN: "Sundevil"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sunwind", "サンウィンド"); // EN: "Sunwind"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sunrunner", "サンランナー"); // EN: "Sunrunner"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sunfang", "サンファング"); // EN: "Sunfang"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sunsnake", "サンスネーク"); // EN: "Sunsnake"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sunback", "サンバック"); // EN: "Sunback"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sunclaw", "サンクロー"); // EN: "Sunclaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sunmouth", "サンマウス"); // EN: "Sunmouth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sunwalker", "サンウォーカー"); // EN: "Sunwalker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Suncrow", "サンクロウ"); // EN: "Suncrow"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Drydevil", "ドライデビル"); // EN: "Drydevil"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Drywind", "ドライウィンド"); // EN: "Drywind"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dryrunner", "ドライランナー"); // EN: "Dryrunner"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dryfang", "ドライファング"); // EN: "Dryfang"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Drysnake", "ドライスネーク"); // EN: "Drysnake"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dryback", "ドライバック"); // EN: "Dryback"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dryclaw", "ドライクロー"); // EN: "Dryclaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Drymouth", "ドライマウス"); // EN: "Drymouth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Drywalker", "ドライウォーカー"); // EN: "Drywalker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Drycrow", "ドライクロウ"); // EN: "Drycrow"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ashdevil", "アッシュデビル"); // EN: "Ashdevil"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ashwind", "アッシュウィンド"); // EN: "Ashwind"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ashrunner", "アッシュランナー"); // EN: "Ashrunner"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ashfang", "アッシュファング"); // EN: "Ashfang"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ashsnake", "アッシュスネーク"); // EN: "Ashsnake"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ashback", "アッシュバック"); // EN: "Ashback"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ashclaw", "アッシュクロー"); // EN: "Ashclaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ashmouth", "アッシュマウス"); // EN: "Ashmouth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ashwalker", "アッシュウォーカー"); // EN: "Ashwalker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ashcrow", "アッシュクロウ"); // EN: "Ashcrow"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Thorndevil", "ソーンデビル"); // EN: "Thorndevil"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Thornwind", "ソーンウィンド"); // EN: "Thornwind"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Thornrunner", "ソーンランナー"); // EN: "Thornrunner"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Thornfang", "ソーンファング"); // EN: "Thornfang"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Thornsnake", "ソーンスネーク"); // EN: "Thornsnake"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Thornback", "ソーンバック"); // EN: "Thornback"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Thornclaw", "ソーンクロー"); // EN: "Thornclaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Thornmouth", "ソーンマウス"); // EN: "Thornmouth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Thornwalker", "ソーンウォーカー"); // EN: "Thornwalker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Thorncrow", "ソーンクロウ"); // EN: "Thorncrow"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Flintdevil", "フリントデビル"); // EN: "Flintdevil"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Flintwind", "フリントウィンド"); // EN: "Flintwind"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Flintrunner", "フリントランナー"); // EN: "Flintrunner"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Flintfang", "フリントファング"); // EN: "Flintfang"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Flintsnake", "フリントスネーク"); // EN: "Flintsnake"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Flintback", "フリントバック"); // EN: "Flintback"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Flintclaw", "フリントクロー"); // EN: "Flintclaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Flintmouth", "フリントマウス"); // EN: "Flintmouth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Flintwalker", "フリントウォーカー"); // EN: "Flintwalker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Flintcrow", "フリントクロウ"); // EN: "Flintcrow"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rattledevil", "ラトルデビル"); // EN: "Rattledevil"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rattlewind", "ラトルウィンド"); // EN: "Rattlewind"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rattlerunner", "ラトルランナー"); // EN: "Rattlerunner"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rattlefang", "ラトルファング"); // EN: "Rattlefang"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rattlesnake", "ラトルスネーク"); // EN: "Rattlesnake"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rattleback", "ラトルバック"); // EN: "Rattleback"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rattleclaw", "ラトルクロー"); // EN: "Rattleclaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rattlemouth", "ラトルマウス"); // EN: "Rattlemouth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rattlewalker", "ラトルウォーカー"); // EN: "Rattlewalker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rattlecrow", "ラトルクロウ"); // EN: "Rattlecrow"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Burndevil", "バーンデビル"); // EN: "Burndevil"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Burnwind", "バーンウィンド"); // EN: "Burnwind"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Burnrunner", "バーンランナー"); // EN: "Burnrunner"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Burnfang", "バーンファング"); // EN: "Burnfang"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Burnsnake", "バーンスネーク"); // EN: "Burnsnake"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Burnback", "バーンバック"); // EN: "Burnback"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Burnclaw", "バーンクロー"); // EN: "Burnclaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Burnmouth", "バーンマウス"); // EN: "Burnmouth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Burnwalker", "バーンウォーカー"); // EN: "Burnwalker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Burncrow", "バーンクロウ"); // EN: "Burncrow"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scorchdevil", "スコーチデビル"); // EN: "Scorchdevil"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scorchwind", "スコーチウィンド"); // EN: "Scorchwind"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scorchrunner", "スコーチランナー"); // EN: "Scorchrunner"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scorchfang", "スコーチファング"); // EN: "Scorchfang"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scorchsnake", "スコーチスネーク"); // EN: "Scorchsnake"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scorchback", "スコーチバック"); // EN: "Scorchback"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scorchclaw", "スコーチクロー"); // EN: "Scorchclaw"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scorchmouth", "スコーチマウス"); // EN: "Scorchmouth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scorchwalker", "スコーチウォーカー"); // EN: "Scorchwalker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Scorchcrow", "スコーチクロウ"); // EN: "Scorchcrow"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Lugnut", "ラグナット"); // EN: "Lugnut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rebar", "リーバー"); // EN: "Rebar"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Crowbar", "クロウバー"); // EN: "Crowbar"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Gasket", "ガスケット"); // EN: "Gasket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Ratchet", "ラチェット"); // EN: "Ratchet"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Sprocket", "スプロケット"); // EN: "Sprocket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Copperwire", "カッパーワイヤー"); // EN: "Copperwire"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Pliers", "プライヤー"); // EN: "Pliers"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Rivet", "リベット"); // EN: "Rivet"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tinker", "ティンカー"); // EN: "Tinker"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Hubcap", "ハブキャップ"); // EN: "Hubcap"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Flux", "フラックス"); // EN: "Flux"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Axle", "アクスル"); // EN: "Axle"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slagheap", "スラグヒープ"); // EN: "Slagheap"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Spanner", "スパナー"); // EN: "Spanner"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bracket", "ブラケット"); // EN: "Bracket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Torque", "トルク"); // EN: "Torque"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dross", "ドロス"); // EN: "Dross"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Filament", "フィラメント"); // EN: "Filament"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Washer", "ワッシャー"); // EN: "Washer"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Coil", "コイル"); // EN: "Coil"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-BoltCutter", "ボルトカッター"); // EN: "Bolt Cutter"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Pry", "プライ"); // EN: "Pry"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Coppernut", "カッパーナット"); // EN: "Coppernut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Copperhand", "カッパーハンド"); // EN: "Copperhand"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Copperrat", "カッパーラット"); // EN: "Copperrat"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Copperhead", "カッパーヘッド"); // EN: "Copperhead"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Coppertooth", "カッパートゥース"); // EN: "Coppertooth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Copperknuckle", "カッパーナックル"); // EN: "Copperknuckle"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Coppereye", "カッパーアイ"); // EN: "Coppereye"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Copperpocket", "カッパーポケット"); // EN: "Copperpocket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Copperboot", "カッパーブーツ"); // EN: "Copperboot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Copperneck", "カッパーネック"); // EN: "Copperneck"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Lughand", "ラグハンド"); // EN: "Lughand"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Lugrat", "ラグラット"); // EN: "Lugrat"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Lughead", "ラグヘッド"); // EN: "Lughead"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Lugtooth", "ラグトゥース"); // EN: "Lugtooth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Lugknuckle", "ラグナックル"); // EN: "Lugknuckle"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Lugeye", "ラグアイ"); // EN: "Lugeye"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Lugpocket", "ラグポケット"); // EN: "Lugpocket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Lugboot", "ラグブーツ"); // EN: "Lugboot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Lugneck", "ラグネック"); // EN: "Lugneck"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Cranknut", "クランクナット"); // EN: "Cranknut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Crankhand", "クランクハンド"); // EN: "Crankhand"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Crankrat", "クランクラット"); // EN: "Crankrat"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Crankhead", "クランクヘッド"); // EN: "Crankhead"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Cranktooth", "クランクトゥース"); // EN: "Cranktooth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Crankknuckle", "クランクナックル"); // EN: "Crankknuckle"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Crankeye", "クランクアイ"); // EN: "Crankeye"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Crankpocket", "クランクポケット"); // EN: "Crankpocket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Crankboot", "クランクブーツ"); // EN: "Crankboot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Crankneck", "クランクネック"); // EN: "Crankneck"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Cognut", "コグナット"); // EN: "Cognut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Coghand", "コグハンド"); // EN: "Coghand"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Cograt", "コグラット"); // EN: "Cograt"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Coghead", "コグヘッド"); // EN: "Coghead"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Cogtooth", "コグトゥース"); // EN: "Cogtooth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Cogknuckle", "コグナックル"); // EN: "Cogknuckle"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Cogeye", "コグアイ"); // EN: "Cogeye"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Cogpocket", "コグポケット"); // EN: "Cogpocket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Cogboot", "コグブーツ"); // EN: "Cogboot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Cogneck", "コグネック"); // EN: "Cogneck"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Brassnut", "ブラスナット"); // EN: "Brassnut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Brasshand", "ブラスハンド"); // EN: "Brasshand"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Brassrat", "ブラスラット"); // EN: "Brassrat"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Brasshead", "ブラスヘッド"); // EN: "Brasshead"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Brasstooth", "ブラストゥース"); // EN: "Brasstooth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Brassknuckle", "ブラスナックル"); // EN: "Brassknuckle"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Brasseye", "ブラスアイ"); // EN: "Brasseye"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Brasspocket", "ブラスポケット"); // EN: "Brasspocket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Brassboot", "ブラスブーツ"); // EN: "Brassboot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Brassneck", "ブラスネック"); // EN: "Brassneck"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tarnut", "タールナット"); // EN: "Tarnut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tarhand", "タールハンド"); // EN: "Tarhand"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tarrat", "タールラット"); // EN: "Tarrat"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tarhead", "タールヘッド"); // EN: "Tarhead"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tartooth", "タールトゥース"); // EN: "Tartooth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tarknuckle", "タールナックル"); // EN: "Tarknuckle"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tareye", "タールアイ"); // EN: "Tareye"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tarpocket", "タールポケット"); // EN: "Tarpocket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tarboot", "タールブーツ"); // EN: "Tarboot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Tarneck", "タールネック"); // EN: "Tarneck"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Greasenut", "グリースナット"); // EN: "Greasenut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Greasehand", "グリースハンド"); // EN: "Greasehand"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Greaserat", "グリースラット"); // EN: "Greaserat"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Greasehead", "グリースヘッド"); // EN: "Greasehead"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Greasetooth", "グリーストゥース"); // EN: "Greasetooth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Greaseknuckle", "グリースナックル"); // EN: "Greaseknuckle"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Greaseeye", "グリースアイ"); // EN: "Greaseeye"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Greasepocket", "グリースポケット"); // EN: "Greasepocket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Greaseboot", "グリースブーツ"); // EN: "Greaseboot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Greaseneck", "グリースネック"); // EN: "Greaseneck"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Pipenut", "パイプナット"); // EN: "Pipenut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Pipehand", "パイプハンド"); // EN: "Pipehand"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Piperat", "パイプラット"); // EN: "Piperat"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Pipehead", "パイプヘッド"); // EN: "Pipehead"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Pipetooth", "パイプトゥース"); // EN: "Pipetooth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Pipeknuckle", "パイプナックル"); // EN: "Pipeknuckle"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Pipeeye", "パイプアイ"); // EN: "Pipeeye"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Pipepocket", "パイプポケット"); // EN: "Pipepocket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Pipeboot", "パイプブーツ"); // EN: "Pipeboot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Pipeneck", "パイプネック"); // EN: "Pipeneck"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slugnut", "スラッグナット"); // EN: "Slugnut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slughand", "スラッグハンド"); // EN: "Slughand"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slugrat", "スラッグラット"); // EN: "Slugrat"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slughead", "スラッグヘッド"); // EN: "Slughead"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slugtooth", "スラッグトゥース"); // EN: "Slugtooth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slugknuckle", "スラッグナックル"); // EN: "Slugknuckle"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slugeye", "スラッグアイ"); // EN: "Slugeye"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slugpocket", "スラッグポケット"); // EN: "Slugpocket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slugboot", "スラッグブーツ"); // EN: "Slugboot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Slugneck", "スラッグネック"); // EN: "Slugneck"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wrenchnut", "レンチナット"); // EN: "Wrenchnut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wrenchhand", "レンチハンド"); // EN: "Wrenchhand"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wrenchrat", "レンチラット"); // EN: "Wrenchrat"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wrenchhead", "レンチヘッド"); // EN: "Wrenchhead"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wrenchtooth", "レンチトゥース"); // EN: "Wrenchtooth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wrenchknuckle", "レンチナックル"); // EN: "Wrenchknuckle"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wrencheye", "レンチアイ"); // EN: "Wrencheye"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wrenchpocket", "レンチポケット"); // EN: "Wrenchpocket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wrenchboot", "レンチブーツ"); // EN: "Wrenchboot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Wrenchneck", "レンチネック"); // EN: "Wrenchneck"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nickelnut", "ニッケルナット"); // EN: "Nickelnut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nickelhand", "ニッケルハンド"); // EN: "Nickelhand"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nickelrat", "ニッケルラット"); // EN: "Nickelrat"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nickelhead", "ニッケルヘッド"); // EN: "Nickelhead"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nickeltooth", "ニッケルトゥース"); // EN: "Nickeltooth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nickelknuckle", "ニッケルナックル"); // EN: "Nickelknuckle"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nickeleye", "ニッケルアイ"); // EN: "Nickeleye"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nickelpocket", "ニッケルポケット"); // EN: "Nickelpocket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nickelboot", "ニッケルブーツ"); // EN: "Nickelboot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nickelneck", "ニッケルネック"); // EN: "Nickelneck"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dentnut", "デントナット"); // EN: "Dentnut"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Denthand", "デントハンド"); // EN: "Denthand"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dentrat", "デントラット"); // EN: "Dentrat"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Denthead", "デントヘッド"); // EN: "Denthead"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Denttooth", "デントトゥース"); // EN: "Denttooth"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dentknuckle", "デントナックル"); // EN: "Dentknuckle"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Denteye", "デントアイ"); // EN: "Denteye"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dentpocket", "デントポケット"); // EN: "Dentpocket"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dentboot", "デントブーツ"); // EN: "Dentboot"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Dentneck", "デントネック"); // EN: "Dentneck"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Nomad", "ノーマッド"); // EN: "Nomad"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Stray", "ストレイ"); // EN: "Stray"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Shade", "シェイド"); // EN: "Shade"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Quill", "クイル"); // EN: "Quill"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Bishop", "ビショップ"); // EN: "Bishop"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Crow", "クロウ"); // EN: "Crow"
-    // NEW: translate this line
     this.Text("Cyberbane-Name-Vance", "ヴァンス"); // EN: "Vance"
   }
 
@@ -8178,196 +7010,119 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
   protected func DefinePacts() -> Void {
     // The gang's boss offers it, by text. {0} the district, {1} the crew's share in percent, {2} one of the two sentences
     // under these
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-Offer1", "あんたのクルーも、取引できるくらいには大きくなったな。{0}を守るのを手伝えば、{1}%はあんたらの取り分だ。{2} 乗るか？"); // EN: "Your crew's big enough to talk business. Help us hold {0} and {1}% of it is yours. {2} In or out?"
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-Offer2", "{0}のことを考えてた。あんたのクルーとうちで手を組む。そっちの取り分は{1}%。{2} どうだ？"); // EN: "Been thinking about {0}. Your people and mine, side by side, {1}% for your crew. {2} What do you say?"
     // {0} who turns on V for it, a list
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-OfferWar", "{0}とは抗争になる。"); // EN: "It means war with {0}."
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-OfferQuiet", "文句を言う奴はもういない。"); // EN: "Nobody's left to argue about it."
     // V's two answers, and the boss to the second
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-SayYes", "乗った。"); // EN: "Deal."
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-SayNotNow", "今はやめとく。"); // EN: "Not now."
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-NotNowReply", "急かしはしない。気が向いたら話はいつでもできる。"); // EN: "No rush. The offer stands whenever you want it."
     // The boss once V has agreed. {0} who turns on V, a list
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-AgreedWar", "よし。こっちもつく。相手は{0}、一つずつ片づけよう。指示をくれりゃ駆けつける。"); // EN: "Good. That puts you against {0}, with us next to you. One at a time. Give the orders and we'll show up."
     // {0} the district
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-AgreedQuiet", "よし。今日から{0}は共同で仕切る。"); // EN: "Good. From today we run {0} together."
     // The boss when it cannot be done. {0} one of the reasons under this
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-NotLikeThis", "今は話を進められない。{0}。"); // EN: "Can't be done right now: {0}."
     // Why not, the end of a sentence: no capital, no full stop. {0} a gang
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-WhyTaken", "すでに{0}と手を組んでいる"); // EN: "you already have a deal on it with {0}"
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-WhyFixed", "{0}が全域を押さえている"); // EN: "{0} hold all of it"
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-WhyYours", "あんたのクルーがすでに押さえている"); // EN: "your crew already holds it"
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-WhyPlacideFirst", "先にプラシッドとの件を片づける必要がある"); // EN: "your business with Placide has to be settled first"
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-WhyNetWatch", "あんたとプラシッドの件がどう終わったか、奴らは忘れていない"); // EN: "they haven't forgotten how it ended between you and Placide"
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-WhyFriend", "{0}を裏切ることになる。あんたは奴らと取引している"); // EN: "it would mean turning on {0}, and you have a deal with them"
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-WhyPeace", "{0}はVに手を出さない設定なので、抗争相手がいない"); // EN: "{0} are set to leave you alone, so there is nobody to fight for it"
     // {0} how much the crew has to count for, {1} how much it does now, both out of 100
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-WhySmall", "クルーのストリートでの影響力が足りない。必要値は100中{0}、現在は{1}"); // EN: "your crew has to count for more on the street, {0} of 100, and it is at {1}"
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-WhyCold", "もう前ほど仲良くはないだろ"); // EN: "you and us aren't that close any more"
     // It is won. The boss: {0} the district, {1} the crew's share in percent
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-SharedBoss", "これで最後だ。{0}は共同で仕切る。取り分は{1}%。誰かが奪いに来たら連絡する。"); // EN: "That was the last of them. We hold {0} together now, and {1}% of it is yours. Somebody comes for it, I'll text you."
     // The crew: {0} the district, {1} the gang, {2} the crew's share in percent
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-SharedCrew", "今日から{0}は{1}と共同だ。うちの取り分{2}%は毎日クルーの資金に入る。"); // EN: "We share {0} with {1} from now on. Our cut's {2}%, and it goes into the crew fund every day."
     // The crew, once a day. {0} eddies, {1} the districts, a list
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-CutIsIn", "{1}から取り分が入った。{0}エディー、クルーの資金に入れといた。"); // EN: "Our cut is in: {0} eddies from {1}. It's in the crew fund."
     // It is over, the boss each time. {0} the district
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-OverByV", "あんたの約束はその程度か。{0}にあんたのクルーを近づけるな。"); // EN: "So that's what your word's worth. Keep your people out of {0}."
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-OverTurned", "あんな真似をしといて？ 取引はなしだ。{0}の件も、今後の話もな。"); // EN: "After what you did? There's no deal. Not on {0}, not on anything."
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-OverLost", "あんたのせいで両方とも失った。{0}の取引は終わりだ。"); // EN: "You lost it for both of us. The deal on {0} is off."
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-OverWalked", "こっちを抗争に巻き込んで途中で逃げるのか？ {0}のことは忘れろ。"); // EN: "You pull us into a war and walk off halfway? Forget about {0}."
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-OverLetDown", "何度もこっちだけに血を流させたな。今日から{0}はうちだけで仕切る。"); // EN: "You let us bleed alone once too often. From now on we keep {0} for ourselves."
     // And when it is nobody's doing, the crew. {0} the district, {1} the gang
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-OverQuiet", "{1}との{0}の取り決めは終わった。誰のせいでもない。もう続けられないんだ。"); // EN: "The deal on {0} with {1} is off. Nobody's fault, it just doesn't stand any more."
     // Somebody comes for it and the boss asks for help. {0} the gang that is coming, {1} the district, {2} the hour
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-Help1", "{0}が{2}頃に{1}を取りに来る。来てくれると助かる。"); // EN: "{0} are coming for {1} around {2}. We could use you there."
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-Help2", "{0}が{1}の取り分を欲しがってる。{2}頃に来るぞ。あんたも来るか？"); // EN: "{0} want their piece of {1}. They'll be here around {2}. You coming?"
     // V's three answers
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HelpGo", "今から行く。"); // EN: "I'm coming."
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HelpSend", "こっちのクルーを送る。"); // EN: "I'll send my people."
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HelpNo", "自分たちで何とかしろ。"); // EN: "You're on your own."
     // The boss to each of them. {0} the district, {1} the hour
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HelpGoReply", "よし、{0}で{1}頃だ。遅れるなよ。"); // EN: "Good. In {0}, around {1}. Don't be late."
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HelpSendReply", "それでいい。そっちの連中は任せとけ。"); // EN: "That'll do. We'll look after them."
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HelpNoReply", "そうか。覚えとくよ。"); // EN: "Right. We'll remember that."
     // The crew, when V sends them. {0} who goes, names, {1} the district
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HelpOnTheWay", "{0}が{1}へ向かっている。終わったら連絡する。"); // EN: "On the way to {1}: {0}. You'll hear from us when it's over."
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HelpNobodyFree", "送れる奴がいない。あんたが来るしかない。"); // EN: "There's nobody free to send. It's you or nobody."
     // The button that passes the time until then. {0} the gang that is coming, {1} the district
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-SkipHelp", "{0}が{1}を奪いに来る"); // EN: "{0} come for {1}"
     // On the map: {0} the gang that is coming, {1} the district
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HelpPin", "{1}に迫る{0}"); // EN: "{0} coming for {1}"
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HelpPinDesc", "ここは共同の縄張りだ。現地で守り抜け。"); // EN: "You share these streets. Be here to hold them."
     // Held. The crew, when they were sent: {0} the district, {1} the gang that came
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HeldCrew", "{0}は守った。{1}はしばらく戻ってこないだろう。"); // EN: "We held {0}. {1} won't be back for a while."
     // The boss: {0} the district
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-Held1", "守り切った。あんたがいる限り、{0}は誰にも渡さない。"); // EN: "We held. Nobody takes {0} off us while you're around."
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-Held2", "奴らは逃げた。{0}で力を貸してくれたこと、みんな見てたぞ。"); // EN: "They ran. You did right by us in {0}, and people saw it."
     // Lost. The crew, when they were sent: {0} the district, {1} the gang that came
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-LostCrew", "{0}で負けた。一部は今や{1}の手にある。全員生きて帰ってきた。"); // EN: "They broke us in {0}. {1} are standing on some of it now. Everybody made it home."
     // The boss: when V or the crew was there, when V said they would come and never did, and when nobody came. {0} the
     // district
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-LostTogether", "{0}の縄張りは削られたが、あんたは一緒に戦ってくれた。次は取り返す。"); // EN: "We lost ground in {0}, but you stood with us. We take it back next time."
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-LostPromised", "来るって言ったよな。あんたを待つ間に{0}の縄張りを奪われた。"); // EN: "You said you'd be there. We lost ground in {0} waiting for you."
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-LostAlone", "{0}でこっちだけで戦って、縄張りを奪われた。次は顔を出せ。"); // EN: "We stood alone in {0} and lost ground. Next time, show up."
     // The gang's page on the Hub. {0} the district, {1} one of the reasons above
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HubClosed", "{0}の共同統治はできない。{1}。"); // EN: "Sharing {0} is off the table: {1}."
     // {0} the district, {1} the crew's share in percent
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HubOpen", "相手は{0}をクルーと分ける気がある。こちらの取り分は{1}%。"); // EN: "They would share {0} with your crew, {1}% of it yours."
     // {0} another gang that keeps some of it, {1} how much in percent
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HubThird", "{0}の取り分は{1}%。"); // EN: "{0} keep {1}% of it."
     // {0} who turns on V for it, a list
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HubWar", "{0}とは抗争になる。"); // EN: "It means war with {0}."
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HubNoWar", "邪魔する者はいない。"); // EN: "Nobody stands in the way."
     // {0} the district, {1} the crew's share in percent, {2} the gangs still to beat, a list
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HubFighting", "{0}を共同で攻略中。クルーの取り分は{1}%。残る敵は{2}。"); // EN: "You are taking {0} together, {1}% of it for your crew. Still in the way: {2}."
     // {0} the district, {1} the crew's share in percent
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HubShared", "{0}を共同で支配中。クルーの取り分は{1}%で、毎日支払われる。"); // EN: "You share {0}: {1}% is your crew's, paid every day."
     // {0} percent
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HubSlipping", "防衛に成功するまで、縄張りの{0}%を失う。"); // EN: "{0}% of the ground is lost until you hold it again."
     // {0} the gang that is coming, {1} the hour
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HubHelp", "{0}が{1}頃に奪いに来る。自分で行くか、クルーを送れ。"); // EN: "{0} come for it around {1}: be there, or send your crew."
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HubHelpSent", "クルーが防衛に向かった。"); // EN: "Your crew went to hold it."
     // Its buttons, and what each does. {0} the district
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HubClaim", "{0}を共同で仕切る"); // EN: "Share {0}"
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HubClaimConfirm", "もう一度クリックして同意"); // EN: "Click again to agree"
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HubAsked", "同意を送信中（クリックで取り消し）"); // EN: "Agreeing (click to take it back)"
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HubHelpClaim", "両クルーで地区を取り、縄張りを分け合う。邪魔する勢力とは敵対する。"); // EN: "Your crew and theirs take the district together and split it. Whoever stands in the way turns on you."
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HubEnd", "{0}の取り決めを打ち切る"); // EN: "End the deal on {0}"
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HubEndConfirm", "もう一度クリックして打ち切る"); // EN: "Click again to end it"
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HubEnding", "打ち切り処理中（クリックで取り消し）"); // EN: "Ending it (click to take it back)"
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HubHelpEnd", "地区は相手が独占し、Vへの評価も大きく下がる。"); // EN: "They keep the district for themselves and think a lot less of you."
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HubSend", "クルーを{0}に送る"); // EN: "Send your crew to {0}"
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HubSending", "派遣中（クリックで取り消し）"); // EN: "Sending them (click to take it back)"
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-HubHelpSend", "手の空いている精鋭を防衛に送る。勝つことも、負けたり負傷して帰ることもある。"); // EN: "Your best free people go and hold it. They can win, lose or come back hurt."
     // A district on the Hub's map. {0} the gang V's crew is with, {1} the gangs still to beat, a list
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-MapFighting", "Vのクルーと{0}が共同で攻略中。残る敵は{1}。"); // EN: "Your crew and {0} are taking it together. Still in the way: {1}."
     // {0} the gang, {1} the crew's share in percent
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-MapShared", "{0}と共同統治。クルーの取り分は{1}%。"); // EN: "Shared with {0}: {1}% is your crew's."
     // What is going on right now, on the first page. {0} the gang asking for help, {1} the district, {2} the hour
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-NowHelp", "{0}が{2}頃に{1}で加勢を求めている。"); // EN: "{0} need you in {1} around {2}."
     // History, with the district and the time beside it. {0} the gang V's crew shares it with
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-LogAgreed", "{0}とVのクルーが地区の共同統治に合意した"); // EN: "{0} and your crew agreed to share the district"
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-LogShared", "{0}とVのクルーが地区を共同で支配し始めた"); // EN: "{0} share the district with your crew now"
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-LogOver", "{0}とVのクルーが地区の共同統治を解消した"); // EN: "{0} and your crew no longer share the district"
     // {0} the gang that came for it
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-LogHeld", "共同統治する地区を狙ってきた{0}を撃退した"); // EN: "{0} came for the district your crew shares and were beaten back"
-    // NEW: translate this line
     this.Text("Cyberbane-Pact-LogLost", "{0}が共同統治する地区の一部を奪った"); // EN: "{0} took ground in the district your crew shares"
   }
 
@@ -8498,15 +7253,13 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     // The setting
     this.Text("Cyberbane-Settings-CrewTurf", "クルーによる縄張りの獲得"); // EN: "Your crew takes streets"
     this.Text("Cyberbane-Settings-CrewTurf-Desc", "クルーの街での名声が上がるほど、Vは一目置かれる。抗争に勝つと敵ギャングの縄張りへの影響力が増し、十分な影響力を得ると勢力図で地区を占領する。敗れたギャングはそこで逃げやすくなり、人々はVのクルーが支配していると話す。毎日上納金が共有資金に入る。失ったギャングは奪い返しに来る。オフでは地区を獲得しない（抗争の報酬は得られる）。"); // EN: "Your crew counts for something on the street, and the more it counts for the more seriously people take you. Wars it wins give it a hold on that gang's streets; with enough of one it takes the district on the turf map, the beaten gang runs sooner there, people tell you your crew runs it, and the crew fund takes a street tax every day. The gang that lost it comes back at it. Off, and the crew never takes a district (wars still pay)."
-    // NEW: translate this line
     this.Text("Cyberbane-Settings-CrewWalksWithYou", "縄張りでクルーが合流"); // EN: "Crew joins you on its streets"
-    // NEW: translate this line
     this.Text("Cyberbane-Settings-CrewWalksWithYou-Desc", "クルーが支配する地区を歩いて通ると、街角にいる仲間が寄ってきて一緒に歩く。オフの場合は持ち場に残る。連れていくなら話しかけるか、いつもどおりクルーを呼び出せる。"); // EN: "In a district your crew holds, the ones hanging out on a corner come over and walk with you when you pass on foot. Off, they stay on their corner and leave you be: walk up and talk to one if you want them along, or call your crew as usual."
   }
 
   protected func DefineCrewJobs() -> Void {
     this.Text("Cyberbane-Settings-CrewJobs", "クルーの仕事と共有資金"); // EN: "Crew jobs and the crew fund"
-    this.Text("Cyberbane-Settings-CrewJobs-Desc", "仲間への指示から仕事に派遣できる。ライバルの襲撃（ベテラン以上）やギャングの集金袋の強奪（ソルジャー以上）。数時間不在となり、選択前に表示される成功率で結果が決まる。仕事や稼ぎで得た金は共有資金に入り、週ごとの取り分が自動で支払われる。自宅にいるときはハブから引き出せる。資金運搬を任された仲間は数日ごとに自宅に届ける。オフでは仕事が無効となり、以前のように稼ぎが直接Vに入る。"); // EN: "Send one of your crew on a job from their Orders: a hit on one of your Rivals (from Veteran up) or a gang's bag (from Soldier up). They are away a few hours and the odds decide how it goes, shown before you pick. What the crew brings in, from work and jobs, goes into the crew fund: it pays their weekly cut by itself, you can take it from the Hub when you are home, and a member running the money drops it at your place every couple of days. Off: no jobs, and earnings come straight to you as before."
+    this.Text("Cyberbane-Settings-CrewJobs-Desc", "仲間への指示から仕事に派遣できる。ライバルの襲撃（ベテラン以上）やギャングの集金袋の強奪（ソルジャー以上）。数時間不在となり、選択前に表示される成功率で結果が決まる。仕事や稼ぎで得た金は共有資金に入り、週ごとの取り分が自動で支払われる。自宅にいるときはハブから引き出せる。資金運搬を任された仲間は数日ごとにVに届ける。オフでは仕事が無効となり、以前のように稼ぎが直接Vに入る。"); // EN: "Send one of your crew on a job from their Orders: a hit on one of your Rivals (from Veteran up) or a gang's bag (from Soldier up). They are away a few hours and the odds decide how it goes, shown before you pick. What the crew brings in, from work and jobs, goes into the crew fund: it pays their weekly cut by itself, you can take it from the Hub when you are home, and a member running the money brings it to you every couple of days. Off: no jobs, and earnings come straight to you as before."
     this.Text("Cyberbane-Settings-CrewDuels", "クルーへの挑戦状"); // EN: "Challenges to your crew"
     this.Text("Cyberbane-Settings-CrewDuels-Desc", "タイガークロウズやヴァレンティーノズが時々、代表者同士の一騎打ちを申し込む。ハブ（抗争、資金、名前、戦死者）で代表者を選び、勝てば敬意と恐怖を得る。断れば面子を失う。"); // EN: "Now and then the Tyger Claws or the Valentinos send a challenge: one of theirs against one of yours. Pick somebody on the Hub's Crew view to win respect and fear, or turn it down and lose face with them."
     this.Text("Cyberbane-Settings-BagGoods", "強奪した集金袋の物資"); // EN: "Goods in stolen bags"
@@ -8530,15 +7283,14 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-CrewJobs-KittyEmpty", "空"); // EN: "empty"
     this.Text("Cyberbane-CrewKit-StyleNoBody", "いい感じだ、威力も上がったな。だが今さら戦い方は変えないぜ。"); // EN: "Feels good. Hits harder. But I'm not changing how I fight now."
     // Talking to your crew. {0} what they asked for: "a day off", "a cut of 500 eddies"
-    this.Text("Cyberbane-CrewHome-AskYes", "{0}を欲しがってたな。用意してやったぞ。"); // EN: "[Yes: {0}] You got it."
-    this.Text("Cyberbane-CrewHome-AskNo", "{0}の件だが、今は無理だ。"); // EN: "[No: {0}] Not now..."
+    this.Text("Cyberbane-CrewHome-AskYes", "[Yes: {0}] 用意してやったぞ。"); // EN: "[Yes: {0}] You got it."
+    this.Text("Cyberbane-CrewHome-AskNo", "[No: {0}] 今は無理だ…"); // EN: "[No: {0}] Not now..."
     this.Text("Cyberbane-CrewHome-AskAlreadySettled", "その件はもう話がついただろ。"); // EN: "We already settled that."
     this.Text("Cyberbane-CrewHome-AskThanks1", "ありがたいぜ。恩は忘れない。"); // EN: "Appreciate it. I won't forget."
     this.Text("Cyberbane-CrewHome-AskThanks2", "あんたならやってくれると思ってたよ。"); // EN: "Knew I could count on you."
     this.Text("Cyberbane-CrewHome-AskShrug1", "あんたの判断だ。納得はしてないがな。"); // EN: "Your call. Doesn't mean I like it."
     this.Text("Cyberbane-CrewHome-AskShrug2", "分かったよ。まあいいさ。"); // EN: "Fine. I'll live."
     this.Text("Cyberbane-CrewHome-AskWhatNext", "それで、次はどうする？"); // EN: "So what now?"
-    // NEW: translate this line
     this.Text("Cyberbane-CrewHome-AskWalkWithMe", "ちょっと付き合え。"); // EN: "Come walk with me."
     this.Text("Cyberbane-CrewHome-NextPayUs", "正直に言うぜ？ まずは俺たちへの取り分を払ってくれ。次の話はそのあとだ。"); // EN: "Honestly? Pay us what we're owed. Then we talk about what's next."
     // {0} the gang
@@ -8610,10 +7362,12 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     // {0} is eddies.
     this.Text("Cyberbane-CrewJobs-KittyPaidTheCut", "共有資金からクルーの取り分を支払った：{0}。全員の精算が完了した。"); // EN: "Paid the crew's cut out of the crew fund: {0}. Everybody's square."
     this.Text("Cyberbane-CrewJobs-WorkIntoTheKitty", "今日のクルーの仕事で{0}エディー入った。共有資金に入れてある。"); // EN: "The crew's work brought in {0} eddies today. It's in the crew fund."
-    this.Text("Cyberbane-CrewJobs-IllRunTheMoney", "数日ごとに共有資金をあんたの家に届けるよ。"); // EN: "I'll run the money to your place every couple of days."
+    this.Text("Cyberbane-CrewJobs-IllBringYouTheMoney", "数日ごとに共有資金をあんたに届けるよ。"); // EN: "I'll bring you the crew's money every couple of days."
     // {0} is the gang, {1} eddies.
-    this.Text("Cyberbane-CrewJobs-RunJumped", "家に向かう途中で{0}に襲われた。{1}を失った。残りは共有資金に入ってる。"); // EN: "{0} jumped me on the way to your place. Lost {1}. The rest is still in the crew fund."
-    this.Text("Cyberbane-CrewJobs-RunDelivered", "あんたの家に{0}を届けた。気になるなら数えてくれ。"); // EN: "Dropped {0} at your place. Count it if you like."
+    // {0} the gang that jumped them, {1} the money lost
+    this.Text("Cyberbane-CrewJobs-RunJumpedOnTheWay", "あんたのところへ向かう途中で{0}に襲われた。{1}を失った。残りは共有資金に入ってる。"); // EN: "{0} jumped me on the way to you. Lost {1}. The rest is still in the crew fund."
+    // {0} the money, already in V's account
+    this.Text("Cyberbane-CrewJobs-RunPaidYou", "共有資金から{0}を届けた。あんたの口座に入れといたから、気になるなら確認してくれ。"); // EN: "Brought you {0} from the crew fund. It's in your account, count it if you like."
     // A note. {0} is the gang's, possessive; {1} eddies.
     this.Text("Cyberbane-CrewJobs-BagWasGoods", "袋の中身は現金ではない。{0}の物資で、約{1}エディーの価値がある。他のギャングに売るか、持ち主に安く売り戻せる。"); // EN: "the bag isn't cash: it's {0} goods, worth about {1} eddies. Another gang will pay for them, or the owners will buy them back for less."
     this.Text("Cyberbane-CrewJobs-GoodsWentStale", "所持していた物資は売れなくなった。もう誰も買わない。"); // EN: "goods you were holding went stale. Nobody will touch them now."
@@ -8712,9 +7466,7 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-CrewLife-GainsLegend", "誰にも真似できない動きでガードを崩し、攻撃をかわす。"); // EN: "They break guards and dodge like nobody else."
     this.Text("Cyberbane-CrewDoor-JoinMyCrew", "俺のクルーに入れ"); // EN: "Join my crew"
     // {0} what holds them, in the words of the Cyberbane-SafeAreas- lines ("the NCPD are after you")
-    // NEW: translate this line
     this.Text("Cyberbane-Api-HeldHere", "ここにはまだ誰も現れない。{0}。"); // EN: "Nobody will show up here yet: {0}."
-    // NEW: translate this line
     this.Text("Cyberbane-Api-ConvoyEarly", "早すぎる。隠れてろ、じきに来る"); // EN: "you're early. Keep out of sight, they'll be along in a moment."
     this.Text("Cyberbane-Api-TopicShrug", "……"); // EN: "..."
     this.Text("Cyberbane-Settings-EsteemCounts", "ストリートは自ら判断する"); // EN: "The street makes up its own mind"
@@ -8827,7 +7579,6 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Hud-HelpSendOneHome", "{0}を帰還させる。残りのメンバーは同行し続ける。"); // EN: "{0} heads home. The rest stay with you."
     this.Text("Cyberbane-Hud-HelpTakeBack", "ゲームに戻る前にもう一度クリックすると取り消せる。"); // EN: "Click again to take it back before you are back in the game."
     this.Text("Cyberbane-Hud-HelpCallOne", "{0}だけを呼び出す。すでに同行しているメンバーに合流する。"); // EN: "Calls just {0}. They join whoever's already out."
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-HelpOrdersFor", "{0}に武器やクロームを渡す、訓練する、仕事に出す、またはクルーから外す。"); // EN: "Give {0} a weapon or chrome, train them, send them on a job, or let them go."
     this.Text("Cyberbane-Hud-HelpSendCrewHome", "同行中のメンバー全員を帰還させる。"); // EN: "Everybody out with you heads home."
     this.Text("Cyberbane-Hud-HelpCallCrew", "手が空いているメンバー全員を呼び出す。クルー呼び出しキーと同じ。"); // EN: "Calls everybody who's free, the same as the crew key."
@@ -8852,7 +7603,7 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Hud-HelpWork", "金稼ぎ、スカウト、拠点の見張り、資金運びなどの仕事につかせる。"); // EN: "Put them to work earning, recruiting, watching your place or running money."
     this.Text("Cyberbane-Hud-HelpJob", "お前抜きでライバルやギャングの資金を襲撃させる。"); // EN: "A hit on a Rival or a gang's bag, done without you."
     this.Text("Cyberbane-Hud-HelpLetGo", "クルーから外す。預けていたお前の装備はすべて戻ってくる。"); // EN: "They leave the crew, and whatever of yours they carried comes back."
-    this.Text("Cyberbane-Hud-HelpRename", "好きな名前で呼ぶように変更する。"); // EN: "Call them by a name of your own."
+    this.Text("Cyberbane-Hud-HelpRenameAndLook", "好きな名前や通り名をつけられる。外見はそのままでも、変更してもいい。"); // EN: "Give them a name and nickname of your own, then keep the look they have or get a new one."
     this.Text("Cyberbane-Hud-OrdersShort", "指示は選択した瞬間に実行され、メッセージはゲームに戻ってから届く。"); // EN: "Orders happen as you pick them; their texts come once you are back in the game."
     this.Text("Cyberbane-Hud-CrewHomeMove", "クルーの拠点をここに移す"); // EN: "Move the crew's home here"
     this.Text("Cyberbane-Hud-CrewHomeSet", "ここをクルーの拠点にする"); // EN: "Make this the crew's home"
@@ -9021,17 +7772,12 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     // {0} a loyalty word, in capitals
     this.Text("Cyberbane-Crew-ScanLoyalty", " / {0}"); // EN: " / {0}"
     // {0} first names
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-MapCrewLives", "クルーの住人：{0}。\n"); // EN: "Your crew who live here: {0}.\n"
     // {0} a gang
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-MapCrewWar", "クルーはここを支配する{0}と抗争中。\n"); // EN: "Your crew is at war with {0}, who hold it.\n"
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-MapCounter", "{0}が、この地区のクルーの縄張りに反撃している。\n"); // EN: "{0} are coming back at your crew's corners here.\n"
     // {0} eddies
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-MapTaxOwed", "この地区の店がクルーに払うみかじめ料は{0}エディー。回収に向かえ。\n"); // EN: "The shops here owe your crew {0} eddies: go and collect.\n"
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-MapCrewHome", "この地区にクルーの根城がある。\n"); // EN: "Your crew's home is here.\n"
     this.Text("Cyberbane-CrewLife-CounterPin", "{0}がクルーのシマを狙って進行中"); // EN: "{0} coming for your crew's corners"
     // {0} the items below, one after another
@@ -9051,7 +7797,6 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Hud-NowCard", "{0}が{1}に何かを残した。"); // EN: "{0} left you something in {1}."
     // {0} Hud-Log* below
     this.Text("Cyberbane-Hud-LogFilter", "表示中：{0}"); // EN: "Showing: {0}"
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-LogShowing", "{0}のみ表示中。\n"); // EN: "Showing {0} only.\n"
     this.Text("Cyberbane-Hud-LogAll", "すべて"); // EN: "everything"
     this.Text("Cyberbane-Hud-LogFights", "戦闘"); // EN: "fights"
@@ -9085,9 +7830,7 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-CrewLoiter-Walk3", "誰かが仕掛けてきても、すぐ後ろについてるからな。"); // EN: "Anybody starts something, I'm right behind you."
     this.Text("Cyberbane-CrewLoiter-Walk4", "静かでいいな。まあ、長続きはしないんだが。"); // EN: "Nice and quiet. Never lasts, does it."
     this.Text("Cyberbane-Hud-HelpCancelName", "元の名前のままにする。"); // EN: "Leave the name as it was."
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-HelpCancelNickname", "通り名はそのまま。さっきつけた名前は保存される。"); // EN: "Leave the nickname as it was. The name you just gave them stays."
-    // NEW: translate this line
     this.Text("Cyberbane-Hud-HelpSaveNickname", "入力した通り名を保存。空欄なら通り名を外す。"); // EN: "Save what you typed. Empty takes their nickname away."
     this.Text("Cyberbane-Hud-HelpSaveName", "入力した名前を保存する。空欄にすると元の名前に戻る。"); // EN: "Save what you typed. Empty gives back the name they came with."
     this.Text("Cyberbane-Hud-HelpPayBounty", "懸賞金を精算し、追ってくる賞金稼ぎを引かせる。確認が2回入る。"); // EN: "Pay off the price on your head, and the hunters after it stand down. Asks twice."
@@ -9177,7 +7920,6 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-GangWar-PlanLead", "{0}、{1}。{2}まで現地で待ってる。過ぎたらお前抜きで突入するぞ。同行は{3}だ。"); // EN: "{0}, {1}. We're waiting there for you until {2}, then we go in without you. {3} with us."
     this.Text("Cyberbane-GangWar-PlanSend", "{0}、{1}。{2}に突入する。向かうのは{3}だ。加わりたければ先に現地へ来い。"); // EN: "{0}, {1}. We go in at {2}. {3} going. Get there first if you want in."
     // {0} the order, {1} where, {2} the hour
-    // NEW: translate this line
     this.Text("Cyberbane-GangWar-PlaceFound", "決戦の場所がわかった。{0}、{1}、{2}のそばだ。"); // EN: "Found where it goes down. {0}, {1}, by {2}."
     this.Text("Cyberbane-GangWar-PlanLeadCall", "{0}、{1}。お前が指揮を執れ。{2}までに現地へ着けば、手が空いてる奴が呼び出しに応じる。"); // EN: "{0}, {1}. It's yours to lead: be there by {2}, and whoever's free comes when you call."
     // {0} a gang, {1} the hour
@@ -9271,7 +8013,6 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-GangWar-EndRouted", "{0}は終わった。{1}に敗れた。"); // EN: "{0} is over. {1} beat us."
     this.Text("Cyberbane-GangWar-EndCalledOff", "{0}を中止した。{1}はこれを忘れないだろう。"); // EN: "We called off {0}. {1} won't forget it."
     // {0} the war's name, {1} the gang: the war ends because V sided with that gang in Street Allegiance.
-    // NEW: translate this line
     this.Text("Cyberbane-GangWar-EndAllegiance", "{0}は終わりだ。あんたが{1}についたなら、こっちは引く。"); // EN: "{0} is over. You stand with {1} now, so we stand down."
     // {0} the winner, {1} the loser, {2} the war's name
     this.Text("Cyberbane-GangWar-StreetSaysWon", "{0}が{1}を破った。{2}は終結した。"); // EN: "{0} beat {1}. {2} is over."
@@ -9671,7 +8412,6 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-HubWar-PastTerms", "条件を受諾させた"); // EN: "they took terms"
     this.Text("Cyberbane-HubWar-PastBroken", "壊滅させた"); // EN: "they were broken"
     this.Text("Cyberbane-HubWar-PastCalledOff", "中止"); // EN: "called off"
-    // NEW: translate this line
     this.Text("Cyberbane-HubWar-PastAllegiance", "所属の変更で終結"); // EN: "ended by your allegiance"
     this.Text("Cyberbane-HubWar-PastLost", "敗北"); // EN: "lost"
     // {0} the order, {1} a gang, {2} the hour
@@ -9885,7 +8625,6 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-HubWar-LogEndBroken", "あんたのクルーが{0}を潰した"); // EN: "Your crew broke {0}"
     this.Text("Cyberbane-HubWar-LogEndCalledOff", "あんたのクルーが{0}との抗争を打ち切った"); // EN: "Your crew called off its war on {0}"
     // {0} a gang
-    // NEW: translate this line
     this.Text("Cyberbane-HubWar-LogEndAllegiance", "Vが{0}側についたため、クルーは抗争を終結させた"); // EN: "Your crew ended its war on {0} when you sided with them"
     this.Text("Cyberbane-HubWar-LogEndLost", "あんたのクルーが{0}との抗争に敗れた"); // EN: "Your crew lost its war with {0}"
     this.Text("Cyberbane-HubWar-LogTaken", "{0}があんたのクルーの1人を生け捕りにした"); // EN: "{0} took one of your crew alive"
@@ -10146,139 +8885,85 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-CrewHeart-ToastOldGang2", "ここぞという時に一緒に戦ってくれた仲間に乾杯。"); // EN: "To the ones who stood with us when it counted."
     this.Text("Cyberbane-CrewHeart-ToastMoney2", "満タンの資金と、空っぽのボトルに乾杯。"); // EN: "To a full fund and an empty bottle."
     // ---- Crew bonds (Reactions/CrewBonds.reds) ----
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-NotNow", "今はやめとく。"); // EN: "Not now."
     // A name with its nickname, for every crew member, Rival and hunter. {0} first name, {1} nickname, {2} last name.
     // Put the nickname wherever your language has it, in front of the name if you like; keep its straight quotes.
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-NameWithNick", "{0} \"{1}\" {2}"); // EN: "{0} \"{1}\" {2}"
     // The same with a first name only. {0} first name, {1} nickname.
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-NameWithNickShort", "{0} \"{1}\""); // EN: "{0} \"{1}\""
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-OutThere", " （外で）"); // EN: " out there"
     // {0} " in" and a district, or " out there"
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-RecallScar", "この傷か？ あのときのだ{0}。雨の日はまだうずく。まあ、安いもんだ。"); // EN: "This scar? Got it{0}. Still aches when it rains. Worth it, though."
     // {0} the Rival's name
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-RecallScarBy", "これをくれたのは{0}だ。忘れちゃいない。次はこっちが傷を残す番だ。"); // EN: "{0} gave me this one. I haven't forgotten. Next time it goes the other way."
     // {0} the rank they made
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-RecallPromoted", "{0}に上げてくれたとき、覚えてるか？ あそこまで生き残るとはな。あんたが見てたことにも驚いた。"); // EN: "Remember when you made me {0}? Didn't think I'd last that long. Didn't think you'd notice."
     // {0} the gang
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-RecallWarWon", "{0}との抗争を今でも思い出す。こっちが仕掛けたら連中は総崩れだ。いい日だった。"); // EN: "I still think about the war with {0}. We hit them and they folded. Good day."
     // {0} the gang
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-RecallWarLost", "あのときは{0}に押し返されたな。まだ借りがある。俺たち全員にな。"); // EN: "{0} pushed us back that time. I still owe them for it. We all do."
     // {0} how many
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-RecallKills", "あんたと組んで倒したのは{0}人。数えてるわけじゃ…いや、数えてる。"); // EN: "{0} put down with you now. Not that I'm counting. I'm counting."
     // {0} " in" and a district, or " out there"
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-RecallMourned", "あのとき埋葬した仲間{0}のことを考える。誰がああなってもおかしくなかった。"); // EN: "I think about the one we buried{0}. Could've been any of us."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-RecallTrained", "金を出してくれた訓練な、二度も命を救ってくれた。言ってなかったけど、伝えとくよ。"); // EN: "All that training you paid for? Saved my life twice. Didn't tell you. Telling you now."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-RecallChrome", "初めて入れたクローム、あんたが金を出してくれたんだ。まだ妙な感じだよ。悪くない。"); // EN: "First chrome I ever had put in was on your eddies. Still feels strange. Good strange."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-RecallNothing", "あんたとはまだ大したことしてないな。これからだ。"); // EN: "We haven't done much yet, you and me. Give it time."
     // {0} days
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-BonusInDays", "次は{0}日後"); // EN: "Another one in {0} days"
     // {0} first name
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-BonusFor", "{0}にボーナス"); // EN: "A bonus for {0}"
     // {0} first name
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-HelpBonusFor", "Vのポケットマネーから、{0}の週給を基準に支給する。好感度と忠誠心が上がる。短期間に繰り返すと効果は下がる。"); // EN: "Out of your own pocket, sized by {0}'s weekly cut. Warms them and earns loyalty. One soon after another counts for less."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-BonusRow0", "今週のご褒美"); // EN: "Something for the week"
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-BonusRow1", "感謝のしるし"); // EN: "A real thank-you"
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-BonusRow2", "忘れられない額"); // EN: "Something they won't forget"
     // {0} first name, {1} their weekly cut
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-BonusIntro", "Vのポケットマネーから{0}にボーナスを出す。取り分は週{1}エディーで、ボーナスはその1倍、2倍、4倍から選べる。額が大きいほど相手に響く。数日に一度までで、前回から間が短いと効果は薄れる。"); // EN: "A bonus for {0}, out of your own pocket. Their cut is {1} eddies a week, and a bonus is one, two or four of those. The bigger it is, the more it means to them. One every few days at most, and one soon after the last means less than the first."
     // {0} first name, {1} eddies
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-YouGaveBonus", "{0}に{1}エディーのボーナスを渡した。"); // EN: "you gave {0} a bonus of {1} eddies."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-Bonus0Hothead", "ハッ！ 今夜はおごるよ。ま、あんたのおごりってことか。"); // EN: "Ha! Drinks are on me tonight. Well. On you."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-Bonus0Careful", "ありがとよ。取られない所にしまっとく。"); // EN: "Thanks. I'll put it somewhere safe."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-Bonus0OldGang", "こんなことまでしなくてよかったのに。ありがとな。"); // EN: "Didn't have to. Appreciated all the same."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-Bonus0Money", "こういう礼なら話がわかる。"); // EN: "Now that's a thank-you I understand."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-Bonus1Hothead", "すげえ額だな。次に片づける奴は任せろ。"); // EN: "That's a lot of eddies. Whoever's next on the list, they're mine."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-Bonus1Careful", "気前がいいな。よすぎるくらいだ。ありがとう。"); // EN: "That's generous. Too generous, maybe. Thank you."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-Bonus1OldGang", "仲間を大事にするんだな。この街じゃ珍しい。"); // EN: "You look after your own. That's rare out here."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-Bonus1Money", "こうこなくちゃな。あんたにゃでっかい借りができた。"); // EN: "Now we're talking. You just bought yourself a lot of goodwill."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-Bonus2Hothead", "…チューマ、何て言ったらいいか。あんたのためなら火の中だって…いや、もう飛び込んでるな。"); // EN: "...Choom. I don't know what to say. I'd walk into fire for you. I mean, I already do."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-Bonus2Careful", "多すぎるって。マジで。…もらっとくけどさ。"); // EN: "This is too much. I mean it. ...I'm keeping it, though."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-Bonus2OldGang", "こんなことしてもらったの、初めてだ。絶対に忘れない。"); // EN: "Nobody's ever done that for me. Not once. I won't forget it."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-Bonus2Money", "わかった。何かあったらいつでも言ってくれ。力になる。"); // EN: "Okay. You've got me. Whatever you need, whenever."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-BonusAgainHothead", "またか？ 文句なんてないよ。これっぽっちも。"); // EN: "Again? Not complaining. Not complaining at all."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-BonusAgainCareful", "またくれるのか？ 本気か？ …ありがとな。"); // EN: "Another one? You sure? ...Thanks."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-BonusAgainOldGang", "いつももらってばかりだ。無理してないか？"); // EN: "You keep doing this. You know you don't have to."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-BonusAgainMoney", "断るわけないだろ。いつだって大歓迎さ。"); // EN: "Wouldn't say no. Never say no."
     // {0} percent
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-ShareRow", "{0}%をクルーに分配"); // EN: "Share {0}% of it with the crew"
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-HelpShare", "クルーの資金から全メンバーに分配し、全員の忠誠心を上げる。週に一度。"); // EN: "Out of the crew fund, to everybody on the roster. Earns loyalty from all of them. Once a week."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-HelpShareWin", "クルーの資金から全メンバーに分配する。今回のような勝利の直後は、忠誠心への効果が大きい。週に一度。"); // EN: "Out of the crew fund, to everybody on the roster. After a win like this one it means more. Once a week."
     // {0} days
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-ShareInDays", "分配済み。次は{0}日後"); // EN: "Shared lately: again in {0} days"
     // {0} eddies shared out
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-YouShared", "クルーの資金から{0}エディーをメンバーに分配した。"); // EN: "you shared {0} eddies of the crew fund with the crew."
     // {0} eddies each
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-Shared", "資金から一人{0}エディーずつ払った。みんな満足だ。"); // EN: "Fund paid out, {0} each. Nobody's complaining."
     // {0} eddies each
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-SharedAfterWin", "あんな勝ちの直後に一人{0}エディーだ。クルーは忘れないだろう。"); // EN: "{0} each, right after a win like that. The crew's not going to forget it."
     // {0} the district
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-PartyDistrict", "クルーは{0}の制圧を祝っている。今や自分たちの縄張りだ。誰のおかげかもわかっている。"); // EN: "Your crew is celebrating {0}. It's theirs now, and they know who to thank."
     // {0} the gang
-    // NEW: translate this line
     this.Text("Cyberbane-CrewBonds-PartyWar", "クルーは{0}との抗争の勝利を祝っている。爆音の音楽、安い合成酒。みんなまだ生きてる。"); // EN: "Your crew is celebrating the war with {0}. Loud music, cheap synth-booze, everybody still breathing."
 
     // ---- Netrunning (Reactions/Netrunning.reds) ----
-    // NEW: translate this line
     this.Text("Cyberbane-Netrunning-SayBreach", "[ブリーチ] どれだけ持ってるか見せてもらおう。"); // EN: "[Breach] Let's see what you got."
-    // NEW: translate this line
     this.Text("Cyberbane-Netrunning-Emptied1", "あれが全財産だったんだぞ！ 全部だ！"); // EN: "That was everything I had! Everything!"
-    // NEW: translate this line
     this.Text("Cyberbane-Netrunning-Emptied2", "全部持っていきやがって…これで満足か？"); // EN: "You cleaned me out... Happy now?"
-    // NEW: translate this line
     this.Text("Cyberbane-Netrunning-NothingLeft", "もう全部持っていっただろ。何も残っちゃいない。"); // EN: "You already took it all. There's nothing left."
-    // NEW: translate this line
     this.Text("Cyberbane-Netrunning-NoDeck", "どうやって？ デッキすら積んでないだろ。"); // EN: "With what? You don't even have a deck."
     // {0} the eddies
-    // NEW: translate this line
     this.Text("Cyberbane-Netrunning-YouTook", "相手の口座から{0}エディーを巻き上げた。"); // EN: "you emptied their account: {0} eddies."
     // {0} the place, {1} the gang, {2} the eddies
-    // NEW: translate this line
     this.Text("Cyberbane-Netrunning-StrongholdBreached", "{0}のネットワークに侵入した。{1}の取り分から{2}エディーを奪い、拠点内にいる奴らの位置もすべて見える。"); // EN: "you breached the network at {0}. {1} lost {2} eddies of their take, and you can see every one of them in there."
     this.Text("Cyberbane-CrewTitles-Kingpin", "キングピン"); // EN: "Kingpin"
     this.Text("Cyberbane-CrewTitles-Conqueror", "征服者"); // EN: "Conqueror"
@@ -10297,18 +8982,12 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-CrewTitles-HowIronHand", "クルーに対して何度も厳しく接する"); // EN: "Be hard on your crew, again and again"
     this.Text("Cyberbane-CrewTitles-HowOneRoof", "メンバーが3人以上いる状態で、自宅の1つをクルーの拠点にする。"); // EN: "Make one of your homes the crew's stronghold, with at least three of them on the roster."
     this.Text("Cyberbane-CrewTitles-PerkKingpin", "みかじめ料と上納金が20%増加し、敵を倒した際にギャングのシマ支配力を削る効果が10%上昇する。"); // EN: "Street tax and tribute pay 20% more, and your kills hurt a gang's hold on its streets 10% more."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewTitles-PerkConqueror2", "ギャング抗争でのクルーの戦力が15%増加し、敵は10%降伏しやすくなる。"); // EN: "Your crew counts for 15% more in a gang war, and enemies are 10% more likely to break."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewTitles-PerkFamilyHead2", "クルーの好感度が25%、ストリートでの名声が5%早く上がる。"); // EN: "Your crew warms to you 25% faster, and your name grows 5% faster."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewTitles-PerkKingmaker2", "ギャング抗争でのクルーの戦力が10%増加し、敵を倒したときに減る相手の縄張り支配率が15%増加する。"); // EN: "Your crew counts for 10% more in a gang war, and your kills hurt a gang's hold on its streets 15% more."
     this.Text("Cyberbane-CrewTitles-PerkTurncoat", "敵が戦意喪失する確率が15%上昇するが、全ギャングからの悪評が25%増大する。"); // EN: "Enemies are 15% more likely to break, but every gang thinks 25% worse of you for what you do to them."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewTitles-PerkBloodThicker2", "クルーの好感度が50%早く上がり、反感を25%買いにくくなる。"); // EN: "Your crew warms to you 50% faster and holds 25% less against you."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewTitles-PerkIronHand2", "厳しく当たったときにクルーが抱く反感が半減し、敵は10%降伏しやすくなる。ストリートで好かれるまでには10%長くかかる。"); // EN: "Your crew holds half as much against you when you're hard on them, and enemies are 10% more likely to break, but the street warms to you 10% slower."
-    // NEW: translate this line
     this.Text("Cyberbane-CrewTitles-PerkOneRoof2", "クルーの反感を25%買いにくくなり、ストリートの人々がより早く声をかけてくる。"); // EN: "Your crew holds 25% less against you, and people greet you on the street sooner."
   }
 
@@ -10391,364 +9070,171 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
   // over each part and the Point line around each point. Words in quotes are a button, screen or setting, so give them
   // the words you gave those. A page longer than the English is drawn a little smaller to fit.
   protected func DefineGuide() -> Void {
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Button", "ガイド"); // EN: "Guide"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Close", "ガイドを閉じる"); // EN: "Close the guide"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Help", "機能ごとの使い方を解説。"); // EN: "How everything here works, a page at a time."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Blurb", "左からページを選ぶ。上のタブを選ぶと各画面に戻れる。"); // EN: "How it all works. Pick a page on the left, or a screen above to go back."
     // {0} the name of a Hub screen, as on its tab
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-GoTo", "{0}画面へ"); // EN: "Go to the {0} screen"
     // {0} the title of an expansion's card, e.g. The Nations
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-GoToCard", "{0}を開く"); // EN: "Open {0}"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-GoHelp", "ガイドを閉じて選んだ画面を開く。"); // EN: "Closes the guide and takes you there."
     // The headings over a page's parts.
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Head-How", "仕組み"); // EN: "HOW IT WORKS"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Head-Do", "操作"); // EN: "WHAT TO DO"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Head-Tips", "覚えておくこと"); // EN: "GOOD TO KNOW"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Head-Settings", "MOD設定"); // EN: "IN MOD SETTINGS"
     // {0} one point of a part, as it is written in the page's text
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Point", "- {0}"); // EN: "- {0}"
     // A chapter, as a heading in the list, and its pages.
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-ChapterBasics", "基本"); // EN: "The basics"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Start", "はじめに"); // EN: "Start here"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Start-Text", "Cyberbaneでは、ナイトシティがVを覚える。ギャングも、ストリートの住人も、Vに倒された連中も、Vの行いに反応する。"); // EN: "Cyberbane makes Night City remember you. The gangs, the street and the people you beat all react to what you do."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Start-How", "機能をオンにする必要はない。依頼を受け、街を歩き、戦っていれば、向こうからVを見つける。\nギャングに損をさせると刺客を送り込まれる。貸しを作れば、いずれ力を貸してくる。\n逃げ延びた奴は、傷と恨みを抱えたライバルとして後で戻ってくることがある。\n名が売れれば、クルーを雇ってギャングの縄張りを奪える。\n序盤は動きが少ない。クレド20未満ではギャングやライバルに狙われにくく、精鋭部隊と賞金稼ぎはクレド15から動く。"); // EN: "There's nothing to switch on. Do your gigs, walk around and get into fights, and it finds you.\nHurt a gang and it sends people after you. Help one and it starts to help you.\nSomebody who gets away from you may come back later as a Rival, with a scar and a grudge.\nOnce people know your name, you can hire a crew and take streets from the gangs.\nIt starts slow. Below Street Cred 20 gangs and Rivals come less often, and apex squads and bounty hunters wait until 15."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Start-Do", "武器をしまい、相手を見てFキーを押すと話しかけられる。\n状況はハブで確認できる。機能の使い方を知りたいときは「ガイド」を開く。"); // EN: "Talk to people. Put your gun away, look at somebody and press F.\nOpen the Hub to see where you stand, and press \"Guide\" when you want to know how something works."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Hub", "ハブの見方"); // EN: "Reading the Hub"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Hub-Text", "ゲームメニューの「ジャーナル」の隣にCyberbaneのハブがある。上部のタブから7つの画面を切り替えられる。"); // EN: "The Hub is Cyberbane's tab in the game menu, after the Journal. Its seven screens run along the top."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Hub-How", "「評判」には4つの指標、Vに迫る相手、Vにかかった賞金が表示される。\n「ギャング」では各ギャングや企業がVをどう見ているかわかる。\n「ストリート」では地区の支配勢力や、Vの名がどこまで届いているかを確認できる。\n「ライバル」は個人的な恨みを抱く連中の一覧。\n「クルー」にはVの仲間、抗争、部隊が並ぶ。\n「称号」にはストリートでの呼び名、「履歴」にはVの行いが記録される。"); // EN: "Standing shows your four scores, who is on their way and any price on your head.\nGangs lists every gang and corporation and how each one sees you.\nStreets shows who holds each district, or how far your name carries there.\nRivals are the people with a personal reason to find you.\nCrew has your own people, your wars and your squads.\nTitles lists what the street calls you, and History everything you've done."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Hub-Do", "行をクリックして選ぶ。右下のボタンが選択対象に作用する。カーソルを合わせると説明が出る。\n取り消せない操作には確認のクリックが必要。\n左上の「一覧で表示」で画像表示から一覧に切り替わる。\n「ポーズメニューにハブを表示」をオンにするとEscキーからも開ける。"); // EN: "Click a row to pick it. The buttons at the bottom right act on what you picked, and pointing at one tells you what it does.\nAnything you can't take back asks you to click twice.\nPress \"Show as a list\" at the top left to swap a picture for a list.\nTurn on \"Hub in the pause menu\" to open it from Escape as well."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Name", "Vの評判と指標"); // EN: "Your name and your scores"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Name-Text", "ナイトシティがVをどう見ているかは「評判」の4つの指標でわかる。地区ごとの評価もある。"); // EN: "Four scores on the Standing screen say what the city thinks of you. Every district keeps its own opinion as well."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Name-How", "名声は、Vの名がどれだけ広まっているか。クレドが土台になる。\n恐怖度は、Vがどれほど恐れられているか。高いと相手はひるみ、逃げ、降伏する。\n露出しているクロームは、すれ違った住人から見えるサイバーウェア。\n行状は、命を見逃せば上がり、一般人や降伏した相手を殺すと下がる。"); // EN: "Renown is how far your name has travelled. Your Street Cred gives you a start.\nDread is how frightening you are. It makes people step back, run or give up.\nVisible chrome is what people see when you walk past.\nConduct goes up when you spare people and down when you kill bystanders or somebody who gave up."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Name-Do", "人目につく場所でギャングを倒す、敵を見逃す、サイバーサイコを生かして引き渡すと、地区での評判が上がる。\n一般人を殺すと、地区の住人は1週間Vに背を向ける。\nマスクを着ければ、Vだと見抜かれにくい。"); // EN: "Win a district over by putting gangers down where people can see it, sparing people and bringing cyberpsychos in alive.\nKill a civilian and that district turns its back on you for a week.\nWear a mask and people can't be sure it's you."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Talk", "住人との会話"); // EN: "Talking to people"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Talk-Text", "ストリートではほとんどの相手に話しかけられる。相手は自分の声で応じ、Vも返事をする。"); // EN: "You can talk to almost anybody on the street. People answer in their own voice, and V talks back."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Talk-Do", "武器をしまって近づき、相手を見ながらFキー、またはコントローラーのAを押す。\n何が起きているか、誰がこの縄張りを仕切っているかを聞ける。\nギャングからライバルの隠れ家や安全な通行を買ったり、金を払って追っ手を引き上げさせたりできる。\n挨拶する、圧をかける、銃が抜かれる前に説得する。\n口を割らせたいなら、背後からつかむ、倒れた相手のそばにしゃがむ、またはスキャンする。"); // EN: "Put your gun away, walk up and look at them, then press F, or A on a controller.\nAsk what's going on, or who runs these streets.\nBuy a Rival's hiding place or safe passage from a ganger, or pay them to call off a crew.\nGreet them, lean on them, or talk one down before anybody draws.\nTo make somebody talk, grab a ganger from behind, crouch over one you've put down, or scan one."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Talk-Tips", "ギャングの一人と話している間、仲間は撃ってこない。武器を抜けば会話は終わる。\n話せない相手には灰色の表示と理由が出る。\nフィクサー、店員、リパードク、ジョイトイとの会話はゲーム標準のまま。"); // EN: "While you talk to one of a gang, the others hold their fire. Reach for a weapon and the talk is over.\nWhen somebody won't talk, the prompt goes grey and says why.\nFixers, vendors, ripperdocs and joytoys keep the game's own conversations."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Phone", "メッセージとマップマーカー"); // EN: "Texts and map pins"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Phone-Text", "ギャング、ライバル、情報屋、クルーからメッセージが届く。場所と時刻がある出来事はマップに表示される。"); // EN: "Gangs, Rivals, brokers and your crew text you. Anything with a place and a time goes on your map."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Phone-How", "返答を求めるメッセージには、スレッドで選択肢から返信する。\n明け方に情報屋から、夜の間に起きたことと今後の動きが届く。\n大きな出来事が起きた場所には1日間マーカーが残る。カーソルを合わせると詳細が出る。\nファストトラベル地点と重なるマーカーは、拡大するかマップのフィルターでファストトラベルを非表示にすると見える。"); // EN: "Some texts ask you something. Answer in the thread with the replies it offers.\nAt dawn a broker texts you what happened overnight and what is coming.\nAfter something big a pin marks the spot for a day. Point at a pin to see what it is.\nA pin under a fast travel point shows when you zoom in, or when you hide Fast Travel in the map's filters."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Phone-Settings", "「メッセージの表示先」で、携帯、画面上の通知、非表示を選べる。\n「街の噂の通知量」で雑談の間隔を調整する。警告、提案、クルーからの連絡は必ず届く。\n「画面に表示する時間」を延ばすと読む時間が増える。"); // EN: "\"Where messages go\" sends them to the phone, to cards on screen, or nowhere.\n\"How much you hear\" spaces out the chatter. Warnings, offers and your crew always come through.\n\"How long messages stay on screen\" gives you longer to read."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Peace", "追っ手をかわす"); // EN: "Staying out of trouble"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Peace-Text", "襲撃が起きない場所がある。刺客を出したギャングをまくこともできる。"); // EN: "Some places are always quiet, and a gang that has sent people after you can still lose you."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Peace-How", "自宅では狙われない。アパートのロビーと駐車場も含む。\n安全エリア、依頼、ストーリーの進行中も襲撃はない。警察に追われている間も新手は来ない。\n戦闘後はしばらく誰も寄ってこない。自宅のベッドで一晩寝れば、さらに数時間稼げる。"); // EN: "Nobody comes for you at home, which takes in your apartment's lobby and car park.\nSafe areas, jobs and story scenes are quiet too, and nobody new is sent while the police are after you.\nAfter a fight everybody backs off for a while, and a night in your own bed buys a few hours more."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Peace-Do", "外見を変える、マスクを着ける、地区を離れる、NCARTに乗る、自宅に戻る。どれか一つで追っ手を惑わせ、二つ重ねればまけることがある。\n別のMODで追加した家に住むなら、家の中で「現在地を自宅として登録する」をオンにする。"); // EN: "Change how you look, wear a mask, leave the district, ride the metro or go home. One sends them the wrong way, two may lose them.\nIf you live in a house from another mod, stand inside it and turn on \"Make where I stand a home\"."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Peace-Tips", "報復があるギャング、Vにトラッカーを仕掛けたギャング、その縄張りにVがいるギャングは、これではまけない。"); // EN: "None of that shakes a gang in a vendetta with you, one with a tracker on you, or one whose streets you're on."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-ChapterGangs", "ギャングとライバル"); // EN: "Gangs and Rivals"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Gangs", "味方と敵"); // EN: "Friends and enemies"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Gangs-Text", "ギャングや企業との関係は、同盟、友好、中立、敵対、報復のいずれか。"); // EN: "Every gang and corporation sees you as Allied, Friendly, Neutral, Hostile or Vendetta."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Gangs-How", "構成員を殺せば関係は悪化する。頼みを聞く、一緒に戦う、相手の敵を痛めつけると改善する。\n敵対すれば刺客が来る。報復に発展すれば、構成員は見つけ次第撃ってくる。\n友好的なギャングは手を貸し、料金もまけてくれる。時には見返りを求められる。"); // EN: "Kill their people and you slide down. Do them favours, fight beside them or hurt their enemies and you climb.\nHostile gangs send crews after you, and in a vendetta their people shoot on sight.\nFriendly gangs help you and charge you less, and now and then they ask for something back."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Gangs-Do", "「ギャング」で勢力を選ぶと、現在の関係とその理由がわかる。\n敵に金を払って手打ちにできる。数日ごとに安い金額で見逃してもらうこともできるが、相手は潤い、Vは弱く見られる。"); // EN: "Pick a gang on the Gangs screen to see where you stand with them and why.\nPay an enemy off for real peace, or pay less every few days to be left alone, which makes them richer and you look weaker."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Gangs-Settings", "「ギャングから見たV」で任意の関係に設定できる。「勢力」では個別に無効にできる。"); // EN: "\"How gangs and corps see you\" puts any of them where you want them, and \"Factions\" switches one off."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Hunted", "ギャングの襲撃"); // EN: "When they come for you"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Hunted-Text", "Vを憎むギャングは頃合いを見て刺客を送る。次に動く勢力は「評判」で確認できる。"); // EN: "A gang that hates you sends people after you in its own time. The Standing screen shows whose turn is next."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Hunted-How", "痛手を与えた直後、相手の縄張り、夜間には襲撃が早まる。\n先に偵察役が来ることが多い。止めるか金を握らせれば、部隊に見つからずに済む。\n走行中の道路で部隊が待ち伏せすることもある。\n部隊の大半を倒すと残りは逃げ、増援を連れて戻ってくることがある。\n同じギャングの構成員を大勢殺すと、Vのレベルとクロームに合わせて精鋭部隊が送り込まれる。"); // EN: "They come sooner if you've just hurt them, if you're on their streets, and at night.\nA scout often comes first. Stop the scout or pay them off and the crew never finds you.\nSometimes a crew waits for you on a road you're driving.\nWhen most of a crew is down the rest run, and they may come back with more.\nKill enough of one gang and it sends its apex squad, its best fighters, ready for your level and your chrome."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Hunted-Settings", "「ギャングの報復速度」と「精鋭部隊」で頻度を下げるか無効化できる。\n敵はVから25m以内には現れない。「敵の出現距離の下限（m）」で最大100mまで広げられる。"); // EN: "\"How eager gangs are\" and \"Apex squads\" turn it down or off.\nNobody appears within 25 metres of you. \"Nearest an enemy appears (metres)\" moves that out to 100."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Price", "Vの首にかかった賞金"); // EN: "A price on your head"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Price-Text", "相手をひどく怒らせると、Vの首に賞金がかかる。懸賞が続く限り、賞金稼ぎは一人か二人ずつやって来る。"); // EN: "Make somebody angry enough and they put money on you. Hunters come, one or two at a time, for as long as the price stands."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Price-How", "血を求めるギャング、Vを憎む企業、上位のライバルが賞金をかける。\nVの命を狙う企業は、自前の暗殺部隊も差し向ける。\n一部の賞金稼ぎはトラッカーを仕掛ける。半日は追っ手に居場所を把握される。\n仲間を大勢葬られたギャングはオープンシーズンを宣言することがある。1日中、1時間おきに新手が来る。"); // EN: "It can be a gang that wants blood, a corporation that hates you, or a top Rival.\nA corporation that wants you dead sends its own kill teams as well.\nSome hunters leave a tracker on you, and for half a day the people after you know where you are.\nA gang that has buried a lot of people because of you can call open season, with a fresh crew every hour for a day."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Price-Do", "「評判」で懸賞主と金額を確認し、賞金を取り下げさせるために支払える。\n安全な場所に1分間いれば、トラッカーを見つけて取り除ける。"); // EN: "The Standing screen shows who is paying and how much, and you can pay it off there.\nSpend a minute somewhere safe and you find a tracker and dig it out."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Price-Settings", "「Vに懸けられる賞金」「トラッカー」「オープンシーズン」「企業が殺し屋を雇う」で個別に無効化できる。"); // EN: "\"A price on your head\", \"Trackers\", \"Open season\" and \"The corporations hire killers\" each switch one off."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Losing", "戦闘で敗れたら"); // EN: "Losing a fight"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Losing-Text", "ギャングに倒されても、生きて帰れる場合がある。"); // EN: "Going down to a gang doesn't have to be the end."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Losing-How", "Vを心底憎むギャングはとどめを刺す。\nほかの連中はエディー、車1台、または地区から数日間出ていくことを要求する。返事が遅いと現金を奪われる。\n仲間を見逃してもらったギャングは、勝ち誇って去るだけのこともある。\n同じギャングにまた負けたり、そのライバルから逃げ続けたりすると、あだ名をつけられる。その名が残る間は相手を脅しにくい。"); // EN: "A gang that hates you most finishes it.\nThe rest name a price: eddies, one of your cars, or a few days out of the district. Answer fast or they take your cash.\nA gang whose people you've spared may just gloat and leave.\nLose to one gang again, or keep running from its Rivals, and it gives you a name. Its people are harder to scare while the name sticks."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Losing-Do", "「降伏（キー）」を設定すると戦闘中に降伏できる。\n地区に近づかないと約束したら守ること。警告は一度だけだ。\nそのギャングの部隊を倒すかライバルを殺せば、あだ名が消え、約束は解消され、車も戻る。"); // EN: "Set \"Give up (key)\" to give up in the middle of a fight.\nIf you promised to stay out of a district, stay out. You get one warning.\nBeat one of the gang's crews or kill one of its Rivals and the name goes, the promise is off and your cars come home."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Losing-Settings", "「敗北時の見逃し・要求」でこの機能をまとめて無効化できる。"); // EN: "\"At their mercy\" turns all of this off."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Rivals", "ライバル"); // EN: "Rivals"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Rivals-Text", "一度Vから逃れた相手が、ライバルになる。名前と顔があり、されたことを覚えていて、強くなって帰ってくる。"); // EN: "A Rival is somebody who walked away from you. They have a name, a face and a memory, and they come back tougher."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Rivals-How", "戦闘から逃れた相手、見逃した相手、Vを殺した相手がライバルになることがある。\nVが別件にかかっている間に、ギャング内でのし上がる。頂点に達すると上等なクロームを積み、護衛を連れて、ボス並みの戦いを仕掛けてくる。\n弱点がある奴もいる。ストリートの誰かがそれを知っている。\n殺せば大抵は終わりだが、家族が跡を継ぐことも、死んだはずの奴が戻ってくることもある。"); // EN: "You make one when somebody escapes a fight, when you let somebody live, or when somebody kills you.\nThey climb in their gang while you're busy. At the top they carry chrome worth taking, bring bodyguards and fight like a boss.\nSome have a weak spot, and somebody on the street knows it.\nKilling one usually ends it, though family may take their place and some people don't stay dead."
-    // NEW: translate this line
-    this.Text("Cyberbane-Guide-Rivals-Do", "殺さずに倒し、視線を合わせて話しかける。見逃す、別のライバルの情報を吐かせる、街から追い出す、恥をかかせる、クルーに誘う、といった選択ができる。"); // EN: "Put one down without killing them, look at them and talk. Let them go, make them give up another Rival, run them out of the city, shame them, or ask them to work for you."
-    // NEW: translate this line
-    this.Text("Cyberbane-Guide-Rivals-Settings", "「活動中のライバル最大数」と「ライバルの強さ」で人数と手強さを調整できる。"); // EN: "\"Max active Rivals\" and \"Rival strength\" set how many there are and how hard they hit."
-    // NEW: translate this line
+    this.Text("Cyberbane-Guide-Rivals-Do", "殺さずに倒して話しかける。見逃す、別のライバルの名を吐かせる、街から追い出す、恥をかかせる、クルーに誘うといった選択ができる。\n手打ちにすれば因縁を終わらせられる。相手のギャングとの関係が良ければ、「取引」で金を払って手を引かせることもできる。"); // EN: "Put one down alive and talk. Let them go, make them name another Rival, run them out of town, shame them or hire them.\nCall it even, or pay their gang in [Deal] if it likes you, to end it."
+    this.Text("Cyberbane-Guide-Rivals-Settings", "「活動中のライバル最大数」と「ライバルの強さ」で人数と手強さを調整できる。"); // EN: "\"Max active Rivals\" and \"Rival strength\" set how many and how hard."
     this.Text("Cyberbane-Guide-RivalDeal", "ライバルへの対処"); // EN: "Dealing with a Rival"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-RivalDeal-Text", "ライバルが来るのを待たずに動ける。"); // EN: "You don't have to wait for a Rival to find you."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-RivalDeal-How", "強いライバルは、以前の依頼で制圧した場所を根城にすることがある。マップに表示され、中には部下と持ち物がそろっている。\n相手が近づき、まだ誰も撃っていなければ話せる。にらみ返す、先に抜く、立ち去る、一対一を申し出る、といった選択ができる。"); // EN: "A strong Rival may move into a place you cleared on an old gig. It goes on your map, with their crew and everything they own inside.\nWhen one gets close and nobody has fired yet, you can talk. Stare them down, draw first, walk away, or make it just the two of you."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-RivalDeal-Do", "「ライバル」で相手を選ぶと、Vとの因縁や相手の出世ぶりを確認できる。\n金を払って潜伏先を突き止め、都合のいいときに踏み込める。\n「呼び出す」を押すと、指定場所に仲間を連れて来る。\nギャングに潜伏先を尋ね、金で買うか脅して聞き出せる。\n「このライバルの記録を削除」を押すと、以後その相手は現れない。"); // EN: "Pick one on the Rivals screen and read their file: what you did to them, what they did to you and how high they've climbed.\nPay to learn where they're lying low and catch them on your terms.\nPress \"Call them out\" and they come to a place you name, with their people.\nAsk a ganger where a Rival is hiding, and pay for it or frighten it out of them.\nPress \"Forget this rival\" to take one off the board for good."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-ChapterStreets", "ストリート"); // EN: "The streets"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Events", "近くのギャングイベント"); // EN: "Gang events near you"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Events-Text", "ギャングは葬儀、パーティー、武器取引、ゆすり、会談を行う。噂が入り、場所と時刻がマップに載る。"); // EN: "Gangs hold funerals, parties, arms deals, shakedowns and sit-downs. You hear about them, and they go on your map with a time."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Events-Do", "開始時刻に現場へ。早く着いたら姿を隠して待つか、「評判」から時刻を進める。\n銃撃が始まる前に片方に近づいて味方だと伝えると、一緒に戦える。\n友好的なギャングから会談に誘われることがある。決着の場にいれば、そのギャングの代わりに口を利くことになる。\n銃で会談をぶち壊せば取引の品を奪えるが、ライバルを作ることもある。"); // EN: "Be there when it starts. If you're early, wait out of sight or skip to the hour from the Standing screen.\nWalk up to one side before the shooting starts and say you're with them, and they fight beside you.\nA gang that likes you may invite you to its sit-down. Stand close when it's settled and you speak for them.\nBreak one up with a gun and you take what was on the table, and maybe make a Rival."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Events-Tips", "多少の遅刻なら相手は待つ。相手の到着が遅れる場合はメッセージが届く。"); // EN: "They wait a while if you're late, and if something holds them up a message tells you."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Events-Settings", "「時間スキップ（キー）」ならハブを開かず時刻を進められる。\n「ギャングが集まる頻度」でペースを調整できる。"); // EN: "\"Skip time (key)\" skips to the hour without opening the Hub.\n\"How often gangs get together\" sets the pace."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Money", "運び屋、頼み事、取り立て"); // EN: "Bagmen, favours and debts"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Money-Text", "ストリートでは常に金が動いている。その一部をVの懐に入れる手はある。"); // EN: "There's money moving on every street, and some of it can end up yours."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Money-How", "運び屋は地区を横切ってギャングの金を運ぶ。危険を察すると逃げる。\nバッグの中身はエディーか品物。持ち主の敵に売ればいい値がつき、持ち主に売り返すと半額になる。\n友好的な構成員から頼み事をされる。よくあるのは取り立てだ。Vの名を聞いて払う奴もいれば、一戦交える奴もいる。"); // EN: "Bagmen carry a gang's money across the district, and one who sees trouble coming runs.\nA bag holds eddies or goods. Sell the goods to the owners' enemies for a good price, or back to the owners for half.\nFriendly gangers sometimes need a hand, often with a debt. Some debtors pay because they've heard of you and others would rather fight."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Money-Do", "武器をしまって運び屋に近づく。\n友好的なギャングに力が必要か聞く。\n構成員のたまり場を聞くと、根城がマップに載る。"); // EN: "Walk up to a bagman with your gun put away.\nAsk a friendly ganger if they need a hand.\nAsk where a gang's people hang out, and its home goes on your map."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Money-Tips", "Vを恐れるギャングが金を納めることがある。友好的な縄張りでは店の値段も安くなる。"); // EN: "A gang that fears you may start paying you, and shops on friendly streets charge you less."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Bianca", "ビアンカVの契約"); // EN: "Bianca V's contracts"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Bianca-Text", "ビアンカVは企業の仲介役。Vを敵視していない企業の仕事を、ときどきメッセージで回してくる。"); // EN: "Bianca V is the corporations' middleman. Now and then she texts you work from one that doesn't hate you."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Bianca-How", "標的は競合企業の人間。場所はマップに出る。護衛は二人。\n猶予はおよそ1時間。標的を倒せば報酬は弾み、依頼主からの評価も上がる。\n人員を失った企業からの評価は下がる。\n企業の伝言や、企業がVに敵対した際の警告も彼女が伝える。"); // EN: "The job is one of a competitor's people, at a place on your map, with two bodyguards.\nYou have about an hour. Put the target down and you're paid well, and the client thinks better of you.\nThe corporation that lost somebody thinks worse of you.\nShe also passes on what the corporations have to say, and warns you when one of them turns on you."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Bianca-Tips", "Corpo Expansionを導入すると仕事が大幅に増える。詳細はこのガイドの拡張ページへ。"); // EN: "With the Corpo Expansion she has a lot more work, and it has its own pages in this guide."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Bianca-Settings", "「企業の仕事を受ける」で彼女からの契約を無効化できる。"); // EN: "\"Work for the corporations\" turns her contracts off."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-ChapterCrew", "クルー"); // EN: "Your crew"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewFind", "仲間を探す"); // EN: "Finding your people"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewFind-Text", "Vのために戦うクルーは最大5人。ほとんどがルーキーから始まり、それぞれ気性と過去があり、Vの連絡先も知っている。"); // EN: "Your crew is up to five people who fight for you. Most start as Rookies, and every one has a temper, a past and your number."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewFind-Do", "敵対していないギャングの構成員に話しかけて勧誘する。その地区でVの名が売れているほど応じやすい。\nライバルを見逃した後、再び倒したときか連絡が来たときに誘える。\nギャングを徹底的に脅せば、その場で加入することがある。\n情報屋は雇えるソロを紹介してくれる。クルーが少ないほど連絡が多い。「クルー」画面で雇える。\n友好的なギャングが構成員を推薦することもある。"); // EN: "Talk to a ganger whose gang isn't against you and ask them to join. The bigger your name there, the likelier a yes.\nSpare a Rival, then ask them the next time you put them down or when they text you.\nFrighten a ganger badly enough and they join on the spot.\nBrokers text you about solos for hire, more often while your crew is small. Hire one on the Crew screen.\nA gang that likes you may put forward one of its own."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewFind-Tips", "構成員に勧誘の返事をもらえるのは一人につき一度。"); // EN: "Each ganger answers you once."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewFind-Settings", "「自分のクルー」で機能全体を無効化できる。「威圧による加入」で脅した相手が加わる頻度を設定する。"); // EN: "\"Your crew\" turns the whole crew off, and \"Frightened into joining\" sets how often a scared ganger joins."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewCall", "クルーを呼ぶ"); // EN: "Calling them"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewCall-Text", "呼び出すまではクルーは各自の持ち場にいる。"); // EN: "Your crew stays out of the way until you call."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewCall-How", "戦闘では3人が来て、終われば帰る。戦闘がなければ2人が同行する。\n依頼やサイドジョブにも同行し、Vの車に乗る。席に座れなかった者は自分の車でついてくる。\nメインストーリーや安全な場所には来ない。来られない場合は理由を告げる。"); // EN: "Three come to a fight and go home when it's over. With nothing to fight, two walk with you.\nThey come to gigs and side jobs and ride in your car, and whoever has no seat follows in their own.\nThey stay out of the main story and safe places, and say why when they can't come."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewCall-Do", "携帯で「自分のクルー」を開き、「手を貸してくれ。今すぐだ。」を送る。\nハブの「クルー」で「クルーを呼ぶ」を押すか、呼び出しキーを設定する。\n一人だけ呼ぶなら「クルー」でそのメンバーを選んで最初のボタンを押すか、本人にメッセージを送る。"); // EN: "On the phone, open My crew and send \"Need you. Now.\"\nIn the Hub, press \"Call your crew\" on the Crew screen, or set \"Call your crew (key)\".\nFor just one of them, pick them on the Crew screen and use the first button, or write to them in their own thread."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewCall-Settings", "「仕事中のクルー同行」で来られる場所を、「縄張りでクルーが合流」で街角から同行するかを設定する。"); // EN: "\"Your crew on jobs\" sets where they may come, and \"Crew joins you on its streets\" whether they walk over to you."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewLoyalty", "忠誠心を保つ"); // EN: "Keeping them loyal"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewLoyalty-Text", "仲間がVについてくるかは忠誠心で決まる。忠誠心が下がるとハブに警告が出る。"); // EN: "Loyalty decides whether your people stand by you. The Hub warns you when somebody's is running low."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewLoyalty-How", "きつく当たれば根に持つ。忠誠心が下がりすぎると、Vを売ったり敵に回ったりする。\n負傷すれば数時間離脱し、命を落とすこともある。クルーは翌晩に仲間を埋葬し、Vが来たかどうかも覚えている。\n本来なら致命傷になる攻撃を受けたとき、仲間に助け起こされることがある。"); // EN: "Be hard on them and they remember it. Let loyalty run low and somebody sells you out or turns on you.\nThey can be hurt and be out for a few hours, or die. The crew buries its own the next evening and remembers whether you came.\nNow and then, when a hit would have killed you, one of them gets you back on your feet."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewLoyalty-Do", "一緒に座る、自宅で酒を飲む、礼を言う、メッセージで様子を聞く。効果はそれぞれ1日1回。\n休み、取り分、いい銃、リパードクを求められたら返事をする。\n取り分の支払い期限が来たら「クルー」画面で支払う。"); // EN: "Sit with them, share a drink at home, thank them or write to ask how they are. Each counts once a day.\nWhen they ask for a day off, their cut, a better gun or a ripperdoc, give them an answer.\nWhen their cut is owed, pay it on the Crew view."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewLoyalty-Settings", "「クルーの死亡」と「裏切り」は「自分のクルー」の設定にある。"); // EN: "\"Your crew can die\" and \"Betrayal\" are under Your crew."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewWork", "装備と階級"); // EN: "Gear and ranks"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewWork-Text", "仲間は戦いに勝ち、Vから装備を受け取ることで強くなる。"); // EN: "Your people get better by winning fights, and by what you give them."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewWork-How", "勝利を重ねるとルーキーからレジェンドまで昇格する。レジェンドならVに近いレベルで戦う。\nソルジャーはギャングのバッグを狙え、ベテランはライバルを追える。副官になると部隊を率いる。"); // EN: "They climb from Rookie to Legend by winning fights, and a Legend fights close to your own level.\nA Soldier can go after a gang's bag, a Veteran after one of your Rivals, and a Lieutenant brings a squad."
-    // NEW: translate this line
-    this.Text("Cyberbane-Guide-CrewWork-Do", "「クルー」で仲間を選び、そのメンバーへの指示を開く。\n所持品から武器を渡すと、その武器に合った戦い方をする。\n余ったクロームを装着させられる。選ぶ前に一覧で効果を確認できる。\n訓練に送るか、V自身がスパーリングに付き合う。"); // EN: "Pick somebody on the Crew screen and press \"Orders for\" and their name.\nGive them a weapon from your bag, and they fight the way it does.\nPut your spare chrome in them. The list shows what a piece changes before you choose.\nSend them to train, or spar with them yourself."
-    // NEW: translate this line
+    this.Text("Cyberbane-Guide-CrewWork-Do", "「クルー」で仲間を選び、そのメンバーへの指示を開く。\n所持品から武器を渡すと、その武器に合った戦い方をする。\n余ったクロームを装着させられる。選ぶ前に一覧で効果を確認できる。\n訓練に送るか、V自身がスパーリングに付き合う。\n「名前・通り名・外見」で名前や外見を変更できる。"); // EN: "Pick somebody on the Crew screen and press \"Orders for\" and their name.\nGive them a weapon from your bag, and they fight the way it does.\nPut your spare chrome in them. The list shows what a piece changes before you choose.\nSend them to train, or spar with them yourself.\n\"Name, nickname and look\" renames them or changes their look."
     this.Text("Cyberbane-Guide-CrewWork-Settings", "「クルーの育成・抗争難易度」で昇格のペースと抗争の難易度を調整する。"); // EN: "\"How hard your crew has it\" sets how fast they climb and how hard their wars are."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewJobs", "仕事とクルーの資金"); // EN: "Jobs and the crew fund"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewJobs-Text", "同行が不要な間は、仲間を仕事に回せる。"); // EN: "When you don't need them beside you, your people can work."
-    // NEW: translate this line
-    this.Text("Cyberbane-Guide-CrewJobs-How", "収益はクルーの資金に入る。仲間の週ごとの取り分もそこから払う。\n資金で訓練室、武器庫、2台目の車、要塞を買える。\n会計係は数日おきにVの家へ金を届ける。途中で襲われることもある。"); // EN: "What they bring in goes to the crew fund, which pays their cut every week.\nThe fund buys a training room, an armoury, a second car and a stronghold.\nWhoever runs the money drops it at your place every couple of days, and can get jumped on the way."
-    // NEW: translate this line
+    this.Text("Cyberbane-Guide-CrewJobs-How", "収益はクルーの資金に入る。仲間の週ごとの取り分もそこから払う。\n資金で訓練室、武器庫、2台目の車、要塞を買える。\n会計係は数日おきにVに金を届ける。途中で襲われることもある。"); // EN: "What they bring in goes to the crew fund, which pays their cut every week.\nThe fund buys a training room, an armoury, a second car and a stronghold.\nWhoever runs the money brings it to you every couple of days, and can get jumped on the way."
     this.Text("Cyberbane-Guide-CrewJobs-Do", "指示画面で金稼ぎ、人探し、自宅の見張り、資金管理を割り当てる。\n「仕事に派遣する」で、ギャングのバッグを狙うか、ライバルを追わせられる。事前に成功率を確認できる。\n「クルー」画面では、自分の金をクルーの資金に入れられる。"); // EN: "In their orders, set them to earn, look for people, watch your house or run the crew's money.\nPress \"Send them on a job\" to send one after a gang's bag or one of your Rivals. You see the odds first.\nPut money of your own into the crew fund on the Crew view."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewJobs-Settings", "「クルーの仕事と資金」で無効化し、「週ごとの取り分」で報酬を調整できる。"); // EN: "\"Crew jobs and the crew fund\" turns this off, and \"The weekly cut\" sets their pay."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewHome", "自宅と要塞"); // EN: "Home and stronghold"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewHome-Text", "クルーに根城を用意すると、Vを迎えてくれる。"); // EN: "Give your crew a home and they're there when you walk in."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewHome-How", "戻ると何人かがくつろいでいる。雑談したりコーヒーに文句を言ったりし、最初に気づいた仲間が声をかける。\nVが誰かを泊めに連れてきたら、仲間は席を外す。\n抗争中のギャングはVの住まいを知っている。襲撃の連絡が届いたら、外で迎え撃つ。"); // EN: "A few of them are there when you walk in, talking or arguing about the coffee, and the first one to see you says hello.\nBring somebody home for the night and they clear out.\nA gang at war with your crew knows where you live. If they come for the house you hear about it, and you meet them outside."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewHome-Do", "自宅に立ち、「クルー」画面でその場所を根城に指定する。負傷者の回復も早まる。\nクルーの資金で要塞を購入し、自宅を一つ選ぶとクルーが移り住む。武器庫もあれば、毎週武器やクロームの木箱が保管庫に届く。\n見張りに任命した仲間は、Vが家にいる間、玄関や駐車場を守る。"); // EN: "Stand in one of your apartments, open the Crew view and make it the crew's home. The hurt heal faster there.\nBuy the stronghold from the crew fund and pick which home it is, and they move in. With the armoury too, crates of guns and chrome land in its stash every week.\nSet somebody to watch the house and they stand at your door and in the car park while you're in."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewHome-Settings", "「自宅の警備員」で人数を0～3人に設定する。"); // EN: "\"Guards at home\" sets how many stand guard, from 0 to 3."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewSquads", "部隊"); // EN: "Squads"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewSquads-Text", "副官に昇格した仲間は、子分を集めて部隊を率いるようになる。"); // EN: "Once somebody makes Lieutenant they start bringing people of their own, a squad."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewSquads-How", "部隊は4人から始まり、レジェンドで12人になる。支配する縄張りやVの名声を頼りに人が集まるので時間がかかる。\n部隊ごとに役割が一つある。戦闘員、見張り、襲撃役、稼ぎ役、護衛、衛生兵だ。\n全員が抗争の戦力になる。Vが攻撃を指揮すると何人かが同行し、抗争の合間には別の仕事をする。\n稼ぎ役は自力で稼ぐ。ほかの部隊はクルーの資金から給料が出る。"); // EN: "A squad starts at four and grows to twelve at Legend. Its people come from the streets your crew holds and from your name, so it takes time.\nEach squad does one thing. There are fighters, lookouts, hitters, hustlers, guards and medics.\nAll of them count in a war, a few stand beside you when you lead an attack, and between wars they have quieter work.\nSquads are paid from the crew fund, except hustlers, who pay their own way."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewSquads-Do", "「部隊」画面で対象をクリックする。\n名前を変える、規模が小さいうちに役割を変える、隊長がいなくなったら別の仲間に引き継がせることができる。"); // EN: "Click a squad on the Squads view to pick it.\nRename it, change what it does while it's still small, or hand it to somebody else when its leader is gone."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewLeave", "帰還と解雇"); // EN: "Sending home, letting go"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewLeave-Text", "クルーをひとまず帰すことも、完全に脱退させることもできる。"); // EN: "Your people can go home for now, or leave the crew for good."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewLeave-How", "脱退するメンバーはVから預かった装備を返す。\nベテラン以上は「引退させる」で円満に送り出せる。ストリートでの仲間として、引退後も連絡をくれる。\n不満が積もれば自分から出ていく者もいる。"); // EN: "Whoever leaves gives back anything of yours they carried.\nA Veteran or better retires instead, with \"Let them retire\", and stays a friend on the street who still sends word.\nPeople also leave on their own if you give them enough reasons."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-CrewLeave-Do", "「クルー」画面の帰還ボタン、携帯のメッセージ、設定したキーで帰らせる。この場合はクルーに在籍したまま。\n脱退させるにはメンバー一覧から本人を選んで指示を開き、「解雇する」を2回押す。\n同行中は、先に帰らせておく。"); // EN: "Press \"Send your crew home\" on the Crew screen, tell them on the phone, or use your key. They're still yours.\nTo let somebody go, pick them in the Roster on the Crew screen and press \"Orders for\" and their name, then \"Let them go\" twice.\nIf they're out with you, send them home first."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-ChapterWar", "抗争と縄張り"); // EN: "War and territory"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-WarStart", "抗争を始める"); // EN: "Starting a war"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-WarStart-Text", "クルーを率いれば、ギャングと抗争を起こして縄張りを奪える。"); // EN: "With a crew behind you, you can go to war with a gang and take its streets."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-WarStart-How", "Vが指揮する場合、クルーはマーカーで最長3時間待つ。Vが現場にいる効果は大きい。戦闘から離れれば敗北となる。\nクルーだけで送ると1時間以内に突入する。\n先に偵察する。状況を知らずに入れば待ち伏せに遭うこともある。\n友好勢力に抗争を仕掛けると裏切りと見なされ、ほかの友好勢力も覚えている。"); // EN: "Lead it and the crew waits at the pin up to three hours. Being there counts for a lot, and walking away loses it.\nSent alone, they go in within the hour.\nScout first. A fight you go into blind may be an ambush.\nWar on a friend is a betrayal that your other friends remember."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-WarStart-Do", "「クルー」の「抗争」で「抗争を仕掛ける」を押し、相手のギャングを選ぶ。\n街角を襲う、隠し倉庫を荒らす、副官を狙う、偵察する、縄張りを守る、のいずれかを指示する。\n参加者を選び、「自分で指揮する」か「部隊を送り込む」を押す。"); // EN: "On the Crew screen, open the War view, press \"Go to war\" and pick a gang.\nOrder them to hit the gang's corners, raid a stash, go after a lieutenant, scout, or hold what you have.\nChoose who goes, then press \"Lead it yourself\" or \"Send them\"."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-WarStart-Settings", "数時間指示がなければ、右腕が指示を出す。「副官に抗争を任せる」をオフにすればVの指示を待つ。"); // EN: "Give no order for a few hours and your second gives one. \"Your second runs the wars\" off makes the crew wait for you."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-WarEnd", "抗争の勝敗"); // EN: "Winning and losing a war"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-WarEnd-Text", "条件をのむ、ギャングを壊滅させる、Vが打ち切る、のいずれかで抗争は終わる。"); // EN: "A war ends with terms, a broken gang, or you calling it off."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-WarEnd-How", "敵は数時間ごとに街角、仕事に出た仲間、自宅のいずれかを襲う。見張りの知らせを受けて間に合えば、仲間と一緒に戦える。\n疲弊したギャングは、金、縄張り、副官、Vの配下になることなどを提示する。Vが劣勢なら、相手から条件を突きつけられる。\n壊滅させたギャングは何週間も立ち直れない。"); // EN: "They hit back every few hours at your corners, your people out on jobs, or your home. Lookouts warn you, and if you get there in time you fight beside your people.\nA worn-out gang asks for terms: money, its streets, a lieutenant, or working for you. When you're the one losing, they name the terms.\nA gang you break stays broken for weeks."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-WarEnd-Do", "条件への返答は「抗争」画面から。断れば最後は相手のボスのところに乗り込む。\n仲間が捕まったら、金を払う、捕虜を交換する、3日以内に救出する、といった手がある。\n捕らえた敵は売り返すか、寝返らせることができる。\n抗争はいつでも打ち切れる。相手はそれを覚えている。"); // EN: "Answer terms on the War view. Refuse them and the last move is their boss, with you at the door.\nIf one of yours is taken, pay for them, trade one of theirs, or go and get them within three days.\nSell back somebody of theirs you're holding, or turn them.\nYou can call a war off at any time, and they remember it."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-WarEnd-Tips", "抗争には一つずつ名前がつき、「履歴」に記録される。"); // EN: "Every war gets a name and a page in History."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Territory", "支配下のストリート"); // EN: "Streets you hold"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Territory-Text", "地区で勝つとクルーの足掛かりができる。勝ちを重ねれば地区を支配できる。"); // EN: "Win fights in a district and your crew gets a foothold there. Get enough and the district is yours."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Territory-How", "仲間が街角に立つ。収入の半分はクルーの資金へ入り、残りは店がVのために預かる。\n奪われた側は取り返しに来る。数時間前に警告が届き、場所がマップに載る。顔を出さなければ縄張りを削られる。\nVが関わらなくてもギャング同士で縄張りを奪い合う。"); // EN: "Your people stand on its corners. Half of what it makes goes to the crew fund and the shops keep the other half for you.\nWhoever lost it wants it back. You get a few hours' warning and a place on your map, and staying away loses you ground.\nGangs take streets from each other too, with or without you."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Territory-Do", "地区の店主に話しかけると回収できる。\n「クルー」で地区ごとに副官を任命する。責任者のいない地区では収入が半減する。\n地区ごとの支配勢力は「ストリート」で確認できる。"); // EN: "Walk up to a shopkeeper there to collect.\nPut a Lieutenant in charge of each district on the Crew view. A district with nobody in charge brings in half.\nSee who holds what on the Streets screen."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Territory-Settings", "「縄張り抗争」をオフにすると、各ギャングは自分の縄張りから出ない。"); // EN: "\"Turf wars\" off keeps every gang on its own streets."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Share", "地区の共同統治"); // EN: "Sharing a district"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Share-Text", "Vを仲間と見なすギャングが、クルーに地区の共同統治を提案することがある。"); // EN: "A gang that counts you as a friend may offer to run a district together with your crew."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Share-How", "クルーがストリートで一目置かれるようになると連絡が来る。提案はその後も「ギャング」画面の相手のページで確認できる。\n同意すれば邪魔になるギャングが敵に回る。味方と共に、1日ほどの間隔を置いて一勢力ずつ戦う。\n制圧後は縄張りを分け、クルーの取り分が毎日資金に入る。"); // EN: "They text you once your crew means something on the streets, and after that the offer waits on their page on the Gangs screen.\nSay yes and the gangs in the way turn on you. You fight them one at a time, about a day apart, with your friends beside you.\nThen the streets are split, and your share goes to the crew fund every day."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Share-Do", "数日おきに誰かが奪いに来る。Vが出向く、仲間を送る、断る、のいずれかを選ぶ。\n負ければ縄張りを失う。味方を3回続けて見捨てると取り決めは破棄される。"); // EN: "Every few days somebody tries to take it back. Go yourself, send some of your people, or say no.\nLose and you lose ground. Let your friends down three times in a row and the deal is off."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Share-Tips", "ドッグタウンとシティ・センターは共同統治できない。"); // EN: "Nobody shares Dogtown or City Center."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-ChapterYou", "V自身"); // EN: "You"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Titles", "称号と戦闘スタイル"); // EN: "Titles and fighting styles"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Titles-Text", "同じことを繰り返せば、ストリートで呼び名がつく。戦い方にも名前がつく。"); // EN: "Do enough of one thing and the street finds a word for you. How you fight gets a name as well."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Titles-How", "名乗っている間、称号ごとに効果がある。「称号」で条件と効果を確認できる。\n戦闘スタイルは、Vが何を多用するかで決まる。虐殺者、ゴースト、工作員、喧嘩屋、ネットランナー、クロームまみれのいずれか。\nVの戦いぶりは噂になり、ギャングが対策を立てる。しばらく戦い方を変えれば評価も変わる。"); // EN: "Each title does something while you go by it. The Titles screen shows what earns each one and what it does.\nYour fighting style comes from what you do most. You can be a Butcher, a Ghost, an Operator, a Brawler, a Netrunner or Chromed.\nPeople talk about how you fight and gangs prepare for it. Fight another way for a while and it changes."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Titles-Do", "獲得した称号をクリックして名乗るか、「自動」を選ぶ。\n各スタイルの強さは「履歴」で確認できる。"); // EN: "Click a title you've earned to wear it, or leave it on \"Automatic\".\nThe History screen shows how strong each style is."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Titles-Settings", "「称号の特殊効果」と「ギャングがVの戦法に適応」でそれぞれ無効化できる。"); // EN: "\"Title effects\" and \"Gangs adapt to how you fight\" turn those off."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Story", "これまでのVの物語"); // EN: "Your story so far"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Story-Text", "「履歴」はストリートの帳簿だ。Vが誰に、どこで、何をしたかが載っている。"); // EN: "History is the street's ledger of what you did, where, and who it was done to."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Story-Do", "左上のボタンで表示する種類を絞れる。\n「自分の物語を見る」を押すと、バーで誰かが話すような調子で語られる。\n「最初からやり直す」を押すと、この周回のCyberbaneの記録を消去する。依頼、装備などセーブデータの残りは維持される。\n取り消すには「直前のやり直しを取り消す」を押し、操作前のセーブを読み込む。"); // EN: "The button at the top left shows one kind of thing at a time.\nPress \"Tell my story\" and it's told the way somebody in a bar would tell it.\n\"Start over\" wipes everything Cyberbane knows about this playthrough. Your gigs, gear and the rest of your save stay.\nIf you change your mind, press \"Undo the last Start over\" and load a save from before it."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Story-Tips", "周回ごとに別の記録を持つ。二人のキャラクターの記録が混ざったら、片方で「このセーブは別キャラクター」をオンにする。"); // EN: "Each playthrough keeps its own record. If two of your characters got theirs mixed up, turn on \"This save is another character\" in one of them."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Settings", "好みに合わせる"); // EN: "Making it yours"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Settings-Text", "MOD設定の「Cyberbane」で、すべての機能の強さを調整したり無効化したりできる。よく使う設定は最初のページにある。"); // EN: "Everything can be turned up, down or off in Mod Settings, under Cyberbane. The first page has what most people change."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Settings-How", "「プリセット」で一括調整できる。「控えめ」「標準」「ドラマチック」は順に激しくなる。「血の抗争」はライバル、「縄張り抗争」はギャングが中心。「静かな生活」ではほとんど追われない。\n「襲撃の頻度」でギャングやライバルの執念、戦闘後の猶予を調整する。\n「自分のクルー」でクルーの育成・抗争難易度や行動を調整する。\n「評判と報酬」で名声の伸びやCyberbaneの報酬を変更する。\n「メッセージとHUD」で画面に出る内容と表示時間を設定する。"); // EN: "\"Preset\" sets the mood in one go. Subtle, Default and Dramatic go from quiet to loud, Blood feud puts Rivals first, Turf war the gangs, and Quiet life leaves hardly anybody after you.\nHow often they come has how eager gangs and Rivals are, and the break after each fight.\nYour crew has how hard your crew has it and what they may do.\nReputation and money has how fast your name grows and how much Cyberbane pays.\nMessages and HUD has what you see on screen and for how long."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Settings-Tips", "設定にカーソルを合わせると説明が表示される。\n「勢力」で関わりたくないギャングを無効化できる。"); // EN: "Point at a setting to read what it does.\n\"Factions\" switches off any gang you'd rather not deal with."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Trouble", "うまく動かないとき"); // EN: "If something seems wrong"
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Trouble-Text", "イベントが起きない理由は、たいていCyberbaneの画面で確認できる。"); // EN: "Cyberbane usually tells you why something isn't happening, and these are the places to look."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Trouble-Do", "誰も襲ってこないなら「評判」を見る。自宅、依頼、安全エリア、警察の追跡中、または襲撃の間隔中かもしれない。\nマーカーに誰もいなければ時刻を確認する。遅れがあれば理由がメッセージで届く。\n話せないときは武器をしまう。灰色の表示に理由が出る。\nクルーが来ないときはボタンにカーソルを合わせて理由を確認する。\nMOD設定に Cyberbane-Settings-Enabled などのキーが出る場合、ゲームのバージョンに合ったCodewareとRED4extに更新する。"); // EN: "If nobody ever comes, the Standing screen says why. You may be at home, on a job or in a safe area, or the police are after you, or everybody is resting.\nIf nobody is at a pin, check its time. A message says what is holding them up.\nIf somebody won't talk, put your weapon away. The grey prompt says why.\nIf your crew won't come, point at the button and it says why.\nIf Mod Settings shows codes like Cyberbane-Settings-Enabled, update Codeware and RED4ext for your game version."
-    // NEW: translate this line
     this.Text("Cyberbane-Guide-Trouble-Tips", "序盤はゆっくり進むように調整されている。\n不具合はゲームのバージョンを添えてMODのNexusページへ報告する。"); // EN: "Early on it's slow on purpose.\nReport a bug on the mod's Nexus page, with your game version."
   }
-
-  // Cyberbane no longer has these lines (or their keys are misspelt). Kept here, switched off,
-  // in case you want the words back; delete them when you are done.
-  // this.Text("Cyberbane-Settings-ClaimHelp", "俺以外には殺させない（実験的）");
-  // this.Text("Cyberbane-Settings-ClaimHelp-Desc", "ひとつのギャングに数で圧倒されると、Vに因縁のあるライバルが現れて共闘し、「次は決着をつける」と告げて去る場合がある。最大1日1回。");
-  // this.Text("Cyberbane-Name", "Cyberbane");
-  // this.Text("Cyberbane-Titles-EnemiesAre15MoreLikelyTo", "敵の戦意喪失率が15％増す。");
-  // this.Text("Cyberbane-Titles-EnemiesAre10MoreLikelyTo", "敵の戦意喪失率が10％増す。");
-  // this.Text("Cyberbane-Titles-RewardsForKillsPay10More", "撃破報酬が10％増加する。");
-  // this.Text("Cyberbane-Titles-RewardsForKillsPay15More", "撃破報酬が15％増加する。");
-  // this.Text("Cyberbane-Titles-PeopleReadYouAs10More", "周囲からの恐怖度が10％増す。");
-  // this.Text("Cyberbane-Titles-RewardsForKillsPay40More", "撃破報酬が40％増加する。");
-  // this.Text("Cyberbane-Titles-CrewsRivalsAndApexSquadsLeave", "部隊、ライバル、精鋭部隊からの戦利品が25％増す。");
-  // this.Text("Cyberbane-TitleEngine-FinishTheHeistOrDoBoth", "「強奪」を完了するか、以下の両方を達成する：\n{0}\n{1}。");
-  // this.Text("Cyberbane-StreetTalk-VReachedForAWeaponA", "少し前にVが武器に手を伸ばした");
-  // this.Text("Cyberbane-FactionApex-NoReasonRecorded", "理由の記録なし");
-  // this.Text("Cyberbane-StreetEvents-HaveNoStreetsHere", "{0}はここに縄張りを持たない");
-  // this.Text("Cyberbane-StreetEvents-NoGangThatFieldsPeopleHolds", "{0}を支配する活動中のギャングがいない");
-  // this.Text("Cyberbane-StreetEvents-HaveNoRivalGangThatFields", "{0}に活動中の敵対ギャングがいない");
-  // this.Text("Cyberbane-StreetEvents-AndAreInATruce", "{0}と{1}は休戦中");
-  // this.Text("Cyberbane-StreetEvents-NobodyToDealWith", "{0}と取引する相手がいない");
-  // this.Text("Cyberbane-StreetEvents-NoPlaceForItInThis", "この地区にジョブや安全地帯から離れた適切な場所がない");
-  // this.Text("Cyberbane-PhoneMessages-Ripperdoc", "リパードク");
-  // this.Text("Cyberbane-PhoneMessages-NoCallerID", "発信者番号非通知");
-  // this.Text("Cyberbane-CrewKit-WeaponWhereTheyFell", "{0}はお前の武器を手にしたまま倒れた。倒れた場所の地面に落ちている。");
-  // this.Text("Cyberbane-Hud-HelpOrders", "{0}に武器やクロームを与えたり、訓練したり、抗争や仕事に送り出したりする。");
-  // this.Text("Cyberbane-CrewTitles-PerkConqueror", "敵が戦意喪失して逃走する確率が20%上昇し、追っ手が捜索を諦めるのが10%早くなる。");
-  // this.Text("Cyberbane-CrewTitles-PerkFamilyHead", "評判の伸びが10%早くなり、周囲に与える威圧感が5%上昇する。");
-  // this.Text("Cyberbane-CrewTitles-PerkKingmaker", "敵を倒した際にギャングのシマ支配力を削る効果が15%上昇する。");
-  // this.Text("Cyberbane-CrewTitles-PerkBloodThicker", "ストリートでの好感度が15%早く上がり、購入価格が5%安くなる。");
-  // this.Text("Cyberbane-CrewTitles-PerkIronHand", "敵が戦意喪失する確率が10%上昇するが、ストリートが打ち解ける速度が10%遅くなる。");
-  // this.Text("Cyberbane-CrewTitles-PerkOneRoof", "ストリートで人々があんたに挨拶してくるのが早くなる。");
 }
