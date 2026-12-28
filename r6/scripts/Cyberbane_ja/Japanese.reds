@@ -248,7 +248,7 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Settings-RivalFeuds", "ライバル同士の抗争と絆"); // EN: "Rivals at war, and their bonds"
     this.Text("Cyberbane-Settings-RivalFeuds-Desc", "抗争中のギャングに属するライバルはVとの戦闘以外でも互いを狙い、画面外で殺し合うことがある。見逃す代わりに別のライバルを狙わせることも可能。同じ勢力の2人が師弟・恋人・相棒なら、片方を殺すともう片方が報復する。オフではライバルはVしか狙わない。"); // EN: "Rivals of gangs at war hunt each other between your fights, and one can kill the other off screen; you can set one on another when you spare them. Two Rivals of a gang can be bound as mentor and protégé, lovers or partners: kill one and the other answers it. Off, and Rivals only ever go after you, never each other."
     this.Text("Cyberbane-Settings-Trophies", "戦利品"); // EN: "Trophies"
-    this.Text("Cyberbane-Settings-Trophies-Desc", "ランク2以上の名付きライバルを殺すと、その武器を一度だけインベントリに入手できる。オフでは通常の戦利品のみ。"); // EN: "Kill a named Rival of rank two or more and the weapon they carried goes into your inventory, once each. Off, and only the usual loot."
+    this.Text("Cyberbane-Settings-Trophies-Desc", "ランク2以上の名付きライバルを倒すと、相手が使っていた武器を一人につき一度だけ入手できる。ギャング専用の腕部サイバーウェアは、Vが使える同系統のものに置き換わる。オフにすると通常の戦利品だけになる。"); // EN: "Kill a named Rival of rank two or more and the weapon they carried goes into your inventory, once each. Chrome arms only gangers wear come as your own kind of them. Off, and only the usual loot."
     this.Text("Cyberbane-Settings-Category-SafeAreas", "安全地帯とクエスト"); // EN: "Safe areas and jobs"
     this.Text("Cyberbane-Settings-Preset-Desc", "控えめ／標準／派手のプリセットは演出と頻度を一括設定し、個別設定を上書きする。『ネメシス』はライバル、『縄張り抗争』はギャング、『平穏な生活』は会話や日常を中心に追跡者を減らす。『カスタム』は現在の個別設定を維持する。"); // EN: "Subtle, Default or Dramatic sets how loud and how often everything is, in one go, overwriting what is there. Blood feud puts your Rivals first, Turf war the gangs and their streets, and Quiet life keeps the street and talk with hardly anybody hunting you. Custom leaves your own numbers as they are."
     this.Text("Cyberbane-Settings-RenownGain-Desc", "Vの名が広まる速さ。"); // EN: "How fast your name spreads."
@@ -284,7 +284,9 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Settings-MaxRivals-Desc", "同時に活動するライバルの最大数。上限に達すると新しいライバルは生まれず、既存のライバルがより素早く接近する。"); // EN: "How many Rivals you carry at once. At the limit nobody new takes against you, and the ones you have close in faster."
     this.Text("Cyberbane-Settings-DeathsRemembered-Desc", "Vを殺した相手がライバルとして再登場する。"); // EN: "Whether whoever kills you can come back as a Rival."
     this.Text("Cyberbane-Settings-RivalHideouts-Desc", "ギャングや街の住民が、ライバルの最終目撃地点をメッセージで教えることがある。徒歩で向かうと、不意を突ける場合がある。"); // EN: "Gangs and the street sometimes text you where a Rival was last seen. Go there on foot and they may be waiting, not expecting you."
-    this.Text("Cyberbane-Settings-RivalSurprise-Desc", "「ライバルが事前に警告する」がオンのとき、ライバルが予告なしで来る確率。襲撃のたびに判定する。"); // EN: "With Rivals warn you first on: the chance that a Rival comes without a word anyway, rolled each time one comes for you."
+    this.Text("Cyberbane-Settings-RivalSurprise-Desc", "「ライバルが事前に警告する」がオンのとき、ライバルが予告なしで来る確率。襲撃のたびに判定する。予告なしの場合、にらみ合いを挟まず撃ってくる。"); // EN: "With Rivals warn you first on: the chance that a Rival comes without a word anyway, rolled each time one comes for you. They come in shooting, with no facedown."
+    this.Text("Cyberbane-Settings-RivalEntranceSlow", "ライバルが近づいたときに時間を遅くする"); // EN: "Slow time as a Rival walks up"
+    this.Text("Cyberbane-Settings-RivalEntranceSlow-Desc", "Vを狙いに来たライバルが歩み寄ると、約1秒だけ時間の流れが遅くなる。戦闘中、イベントシーン中、乗車中、V自身の時間減速中は発動しない。オフにすると通常の速度のまま。"); // EN: "About a second of slow time when a Rival who came for you walks up. Never in a fight, a scene, a car or on top of your own slow time. Off, and time runs on."
     this.Text("Cyberbane-Settings-RivalGrudgeHours-Desc", "見逃した相手や逃げ切った相手がライバルとして戻るまでの時間。0なら戦闘の直後。実際の時間は設定値の0.5～1.5倍。そもそも戻ってくる頻度はライバルの出現頻度で決まる。"); // EN: "Hours before somebody you spared, or who got away, comes back as a Rival. 0: soon after the fight. Each takes between half and one and a half times this. Rival frequency sets how often it happens at all."
     this.Text("Cyberbane-Settings-BrokersWait-Desc", "オンにすると、地元の情報屋はVから連絡があるまで噂を取っておく。初めて情報をつかんだときは一報だけ届くので、同じスレッドで「何かネタは？」と返信する。携帯のメッセージ機能が必要。"); // EN: "On: the local brokers keep what they hear about you until you text them. The first time one has word, they only text to say so; answer \"Anything for me?\" in their thread. Needs texts in the phone."
     this.Text("Cyberbane-Settings-RivalsWarnFirst-Desc", "オン：ライバルが襲撃してくる前にメッセージで警告が入り、画面上部にカウントダウンが表示されます。オフ：前触れなく現れます。雇った見張りやクルーの見張りがいれば、接近を察知することは可能です。"); // EN: "On: a Rival texts you before they come for you, and the line at the top of the screen counts down to them. Off: they turn up without a word. A lookout you paid, or your crew's lookouts, can still see them coming."
@@ -719,6 +721,9 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-SafeAreas-YouAreInsideSomebodyElseS", "他勢力の縄張り内にいる"); // EN: "you are inside somebody else's turf"
     this.Text("Cyberbane-SafeAreas-TheStoryHasTheStage", "ストーリー進行中"); // EN: "the story has the stage"
     this.Text("Cyberbane-SafeAreas-YouAreSomewhereSafe", "安全な場所にいる"); // EN: "you are somewhere safe"
+    this.Text("Cyberbane-SafeAreas-YouAreTalkingToSomeone", "会話中"); // EN: "you are talking to someone"
+    this.Text("Cyberbane-SafeAreas-YouHaveAMomentToYourself", "手が空いている"); // EN: "you have a moment to yourself"
+    this.Text("Cyberbane-SafeAreas-YouAreInSomebodySFight", "加勢した抗争の最中"); // EN: "you are in a fight you took a side in"
     this.Text("Cyberbane-SafeAreas-YouAreInAScene", "シーン進行中"); // EN: "you are in a scene"
     this.Text("Cyberbane-SafeAreas-YouAreOnSomebodyElseS", "他勢力の縄張りにいる"); // EN: "you are on somebody else's turf"
     this.Text("Cyberbane-SafeAreas-TheNCPDAreAfterYou", "NCPDに追われている"); // EN: "the NCPD are after you"
@@ -1836,7 +1841,7 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Whispers-HowMuchOfThemIsEven", "あのクロームの下に生身がどれだけ残ってるんだ？"); // EN: "How much of 'em is even left under all that? That's how psychos start, y'know."
     this.Text("Cyberbane-Whispers-RipperdocsMustLoveThatOne", "リパードクもあいつは上客だろうな"); // EN: "Some ripper in Kabuki retired off that merc's chrome bills."
     this.Text("Cyberbane-Whispers-NetrunnerFriesYouFromAcrossThe", "ネットランナーだ。通りの向こうから脳を焼かれるぞ。ICEを固めとけ"); // EN: "Netrunner. Fry you from across the street. Keep your ICE up, I'm serious."
-    this.Text("Cyberbane-Whispers-ThatOneCooksBrainsForA", "脳を焼くのがあいつの商売だ"); // EN: "Cooks brains for a living. Watched a Tyger's optics pop like cheap fireworks."
+    this.Text("Cyberbane-Whispers-ThatOneCooksBrainsForA", "人の脳を焼くのがあいつの商売だ。安物の花火みたいに目のインプラントが弾けるのを見たよ。"); // EN: "Cooks brains for a living. Watched a guy's optics pop like cheap fireworks."
     this.Text("Cyberbane-Whispers-DonTJackInNearThat", "あいつの近くではジャックインするな。マジでな"); // EN: "Don't jack in anywhere near them. Last runner who tried is still drooling in a hospital bed."
     this.Text("Cyberbane-Whispers-SawThatOnePutAGuy", "あいつが素手で男を倒すのを見た。一撃だった"); // EN: "Saw 'em drop a guy with one punch. Guy had a chrome jaw. Had."
     this.Text("Cyberbane-Whispers-DoesnTEvenNeedAGun", "銃すら必要ない。そこが恐ろしい"); // EN: "Doesn't even bother with a gun. Just hands. Scarier, honestly."
@@ -1931,9 +1936,9 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Whispers-HurtAndStillWalkingAroundBrave", "傷だらけで歩いてる。勇敢なのか、バカなのか。"); // EN: "Hurt and still out walking. Brave or dumb, can't tell."
     this.Text("Cyberbane-Whispers-DonTHelpDonTLook", "助けるな。見るな。そのまま歩け。"); // EN: "Don't help. Don't look. Walk."
     this.Text("Cyberbane-Whispers-ThatSALotOfBlood", "あんなに出血してるのにまだ立ってるのか。"); // EN: "That's a lot of blood for someone still standing."
-    this.Text("Cyberbane-Whispers-SmellThatCorditeSomethingJustWent", "火薬の臭いがするだろ？ さっき何かあったな。"); // EN: "Smell that? Gunpowder. Something just happened."
+    this.Text("Cyberbane-Whispers-SmellThatCorditeSomethingJustWent", "急に静かになっただろ？ 何かあったな。"); // EN: "Hear how quiet it got? Something just happened."
     this.Text("Cyberbane-Whispers-StillShakingOffAFightThat", "まだ戦いの興奮が冷めてないな。次の相手になるなよ。"); // EN: "Still coming down off a fight. Don't be next."
-    this.Text("Cyberbane-Whispers-HeardTheShotsAMinuteAgo", "さっき銃声がしたと思ったら、あいつが通ってる。"); // EN: "Heard shots a minute ago. And now look who's walking by."
+    this.Text("Cyberbane-Whispers-HeardTheShotsAMinuteAgo", "さっき悲鳴が聞こえたと思ったら、ほら、あいつが通ってる。"); // EN: "Heard the screaming a minute ago. And now look who's walking by."
     this.Text("Cyberbane-Whispers-WhateverThatWasItJustHappened", "今さっき何かあったんだ。歩き続けろ。"); // EN: "Whatever it was, it just happened. Keep moving."
     this.Text("Cyberbane-Whispers-OutWalkingAtThisHourCourse", "こんな時間に歩き回ってる。まあ、あいつならな。"); // EN: "Out at this hour. 'Course they are."
     this.Text("Cyberbane-Whispers-NightBelongsToPeopleLikeThat", "夜はああいう連中のものだ。"); // EN: "Nights are for people like that. Rest of us should be inside."
@@ -1942,7 +1947,7 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Whispers-PouringDownAndThatOneDoesn", "土砂降りなのに、あいつは眉一つ動かさない。"); // EN: "Pouring down and they don't even notice."
     this.Text("Cyberbane-Whispers-WetNightAndTheyReStill", "雨の夜でも仕事か。"); // EN: "Acid rain and they're still out working. Jeez."
     this.Text("Cyberbane-Whispers-RainWashesTheBloodOffThe", "雨が路上の血を洗い流してくれる。今夜は忙しくなりそうだ。"); // EN: "Good night for rain. Washes the blood off."
-    this.Text("Cyberbane-Whispers-CanTSeeAFaceIn", "この雨じゃ顔は見えない。でも誰か分かる。"); // EN: "Can't see a face in this rain. Don't need to."
+    this.Text("Cyberbane-Whispers-CanTSeeAFaceIn", "この雨じゃ顔は見えない。見たいとも思わないね。"); // EN: "Can't see a face in this rain. Wouldn't want to."
     this.Text("Cyberbane-Whispers-ThisIsWhereYouDidIt", "ここで俺たちの仲間をやったんだろ。それでまた戻ってきたのか？"); // EN: "This is where you did it. To our people. And you come back?"
     this.Text("Cyberbane-Whispers-YouVeGotSomeNerveStanding", "よりによってこの角に立つとは、いい度胸だ。"); // EN: "This corner. Of all the corners. You've got nerve."
     this.Text("Cyberbane-Whispers-WeStillHavenTWashedThis", "まだ路上の血も流しきってないのに、戻ってきやがった。"); // EN: "Street's not even clean yet. And here you are."
@@ -1970,27 +1975,27 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Whispers-KnowThatPieceAnywhereOnlyOne", "あの銃は一目で分かる。あんな持ち方をする傭兵は一人だけだ。"); // EN: "I'd know that piece anywhere."
     this.Text("Cyberbane-Whispers-TheMaskSNewTheGun", "マスクは新しいが、銃は昔から同じだ。"); // EN: "New mask. Same gun."
     this.Text("Cyberbane-Whispers-EverybodyOnTheBlockHasSeen", "あの銃はこの区画の全員がスクリーンで見てる。全員だ。"); // EN: "That gun's been all over the feeds. Everybody's seen it."
-    this.Text("Cyberbane-Whispers-KabukiSGoingToBeBuzzing", "今夜にはカブキ中がこの話題で持ちきりだ。"); // EN: "Kabuki's gonna be buzzing about this by tonight."
+    this.Text("Cyberbane-Whispers-KabukiSGoingToBeBuzzing", "向こう一週間、カブキはこの話題で持ちきりだな。"); // EN: "Kabuki's gonna be buzzing about this for a week."
     this.Text("Cyberbane-Whispers-InWatsonYouReOldNews", "ワトソンじゃ噂なんて朝には古くなる。でもあいつは別だ。"); // EN: "Watson forgets everybody by morning. Not that one."
     this.Text("Cyberbane-Whispers-SomebodyLlBeSellingTheStory", "一時間もしないうちに、市場でこの話が売られてるぞ。"); // EN: "Give it an hour, somebody at the market'll be selling the story."
-    this.Text("Cyberbane-Whispers-KeepItDownThisIsJapantown", "静かにしろ。ここはジャパンタウンだ、ワトソンじゃない。"); // EN: "Keep it down. This is Japantown, not Watson."
+    this.Text("Cyberbane-Whispers-KeepItDownThisIsJapantown", "静かにしろ。ここはウェストブルックだ、ワトソンじゃない。"); // EN: "Keep it down. This is Westbrook, not Watson."
     this.Text("Cyberbane-Whispers-FolksRoundHerePayGoodMoney", "騒ぐな。ここはジャパンタウンだ。ワトソンじゃない。"); // EN: "People pay good money to live where they don't see this."
-    this.Text("Cyberbane-Whispers-CharterHillDoesnTNeedThis", "ここの住民は、ああいうものを見ずに済むよう大金を払ってるんだ。"); // EN: "Charter Hill doesn't need this."
+    this.Text("Cyberbane-Whispers-CharterHillDoesnTNeedThis", "ウェストブルックでそういうのはごめんだ。よそでやってくれ。"); // EN: "Westbrook doesn't need this. Take it somewhere else."
     this.Text("Cyberbane-Whispers-DonTLookCorpoRuleNumber", "見るな。コーポの鉄則その1、何も見なかったことにしろ。"); // EN: "Don't look. You didn't see anything. That's how it works up here."
     this.Text("Cyberbane-Whispers-SomebodyCallBuildingSecurityActuallyDon", "誰かビルの警備を呼べ。……いや、やめとけ。"); // EN: "Somebody call security. Actually... don't."
-    this.Text("Cyberbane-Whispers-NotInFrontOfTheArasaka", "アラサカ・タワーの前だぞ。もう少し品よくしろ。"); // EN: "Not in front of the tower, please. People are watching."
+    this.Text("Cyberbane-Whispers-NotInFrontOfTheArasaka", "ビルの前ではやめてくれ。人が見てるだろ。"); // EN: "Not in front of the towers, please. People are watching."
     this.Text("Cyberbane-Whispers-MyAbuelaWarnedMeAboutPeople", "アブエラがああいう奴には気をつけろって言ってたよ。"); // EN: "My abuela warned me about people like that."
     this.Text("Cyberbane-Whispers-InHeywoodWeRememberFacesThat", "おばあちゃんがああいう奴には近づくなって言ってた。"); // EN: "Heywood remembers faces. Hard to forget that one."
     this.Text("Cyberbane-Whispers-TheValentinosHearEverythingThatHappens", "ヘイウッドじゃ顔を忘れない。あいつは特にな。"); // EN: "Valentinos hear everything on this street. Everything."
     this.Text("Cyberbane-Whispers-WorkingFolksDonTNeedThis", "真面目に働いてる連中に、こんな面倒は要らない。"); // EN: "We work for a living round here. We don't need this."
-    this.Text("Cyberbane-Whispers-ArroyoSSeenWorseNotMuch", "アロヨじゃもっとひどい光景も見てきた。そう多くはないが。"); // EN: "Arroyo's seen worse. Not a lot worse."
+    this.Text("Cyberbane-Whispers-ArroyoSSeenWorseNotMuch", "サントドミンゴじゃもっとひどい光景も見てきた。そう多くはないけどな。"); // EN: "Santo Domingo's seen worse. Not a lot worse."
     this.Text("Cyberbane-Whispers-KeepWalkingWeVeGotShifts", "歩け。仕事の時間だ。"); // EN: "Keep it moving. Some of us got shifts."
     this.Text("Cyberbane-Whispers-PacificaSSeenItAllStill", "パシフィカじゃ何だって見てきた。でもあいつは初めてだ。"); // EN: "Pacifica's seen everything. Never seen that one before."
     this.Text("Cyberbane-Whispers-NobodyCallsTheCopsInPacifica", "パシフィカには何でもある。だがあいつは珍しいな。"); // EN: "No point calling the cops in Pacifica. They don't come."
     this.Text("Cyberbane-Whispers-VoodooBoysLlKnowAboutThis", "パシフィカじゃ誰も警察を呼ばない。呼んでも来ないからな。"); // EN: "Voodoo Boys'll know about this before it's even over."
     this.Text("Cyberbane-Whispers-BarghestWillKnowAboutThisBefore", "瞬きする間にバーゲストの耳に入る。"); // EN: "Barghest'll hear about this before you can blink."
     this.Text("Cyberbane-Whispers-InDogtownYouDonTStare", "ドッグタウンじゃ見物してる暇はない。生き残るのが先だ。"); // EN: "Dogtown rule: don't stare."
-    this.Text("Cyberbane-Whispers-HansenSPeopleAreAlwaysWatching", "ハンセンの連中は常に見張ってる。いつでもな。"); // EN: "Hansen's got eyes everywhere. Everywhere."
+    this.Text("Cyberbane-Whispers-HansenSPeopleAreAlwaysWatching", "ドッグタウンじゃ必ず誰かが見てる。必ずだ。"); // EN: "Somebody in Dogtown is always watching. Always."
     this.Text("Cyberbane-Whispers-ScrappersLlHaveThatStrippedAnd", "明日の朝にはスクラッパーが分解して売り払ってる。"); // EN: "Scrappers'll have that stripped and sold by morning."
     this.Text("Cyberbane-Whispers-LongWayFromTheCityTo", "街からこんなに離れたところであいつに会うとはな。"); // EN: "Long way out to run into somebody like that."
     this.Text("Cyberbane-Whispers-OutHereYouHearAName", "街からこんなに離れて、あいつと出くわすとは。"); // EN: "Out here you hear a name once, you don't forget it."
@@ -2213,6 +2218,74 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Allies-AnybodyBotheringYouRoundHereYou", "この辺で面倒があったら俺たちに言ってくれ。"); // EN: "Anybody bothering you round here, you tell us."
     // {0} you
     this.Text("Cyberbane-Allies-LookingSharp", "キマってるな、{0}。"); // EN: "Looking sharp, {0}."
+
+    // ---- In the gang (Reactions/GangRank.reds) ----
+    // The ranks, in lower case: used inside sentences, and in capitals on the Hub's cards.
+    this.Text("Cyberbane-GangRank-Prospect", "見習い"); // EN: "prospect"
+    this.Text("Cyberbane-GangRank-Soldier", "構成員"); // EN: "soldier"
+    this.Text("Cyberbane-GangRank-Lieutenant", "副官"); // EN: "lieutenant"
+    this.Text("Cyberbane-GangRank-RightHand", "右腕"); // EN: "right hand"
+    // Each gang's one rule, as they say it: a whole sentence. {0} a district's name
+    this.Text("Cyberbane-GangRank-RuleGuards", "{0}の住民には手を出すな。"); // EN: "Nobody hurts the people of {0}."
+    this.Text("Cyberbane-GangRank-RuleSurrender", "両手を上げた奴は撃つな。"); // EN: "Nobody shoots someone with their hands up."
+    this.Text("Cyberbane-GangRank-RuleDeals", "敵と取引するな。"); // EN: "Nobody makes deals with our enemies."
+    // A text just after V joins. {0} the rule, a whole sentence
+    this.Text("Cyberbane-GangRank-RuleTold", "まずは見習いだ。上に行きたきゃ働きで示せ。掟は一つ。{0}一度破れば警告、二度目は追放だ。"); // EN: "You start as a prospect. Earn the rest. One rule: {0} Break it once and you get a warning. Twice and you're out."
+    // {0} the rule, a whole sentence
+    this.Text("Cyberbane-GangRank-RuleWarn", "{0}知ってたはずだ。警告はこれ一度きりだぞ。"); // EN: "{0} You knew that. This is your one warning."
+    this.Text("Cyberbane-GangRank-RuleOut", "一度は警告した。もうお前は俺たちの仲間じゃない。"); // EN: "We warned you once. You're not one of us anymore."
+    this.Text("Cyberbane-GangRank-OwnKilledWarn", "身内を一人殺したな。目撃者がいる。一度は過ちで済むが、二度目は自分で選んだことだ。"); // EN: "You put down one of ours, and people saw it. Once is a mistake. Twice is a choice."
+    this.Text("Cyberbane-GangRank-Betrayed", "仲間だったのに、俺たちを裏切ったな。もう全員がお前の顔を知ってるぞ。"); // EN: "You were one of us, and you turned on us. Every one of ours knows your face now."
+    // {0} eddies
+    this.Text("Cyberbane-GangRank-DuesPaid", "今週の上納金は{0}エディー。受け取った。ファミリーの一員なら自分の分は払うもんだ。"); // EN: "Dues for the week: {0} eddies. Taken. Family pays its way."
+    // {0} eddies
+    this.Text("Cyberbane-GangRank-DuesWarn", "上納金は{0}エディーだ。手持ちが足りなかったな。二度目はないぞ。"); // EN: "Dues were {0} eddies, and you came up short. Don't let it happen twice."
+    this.Text("Cyberbane-GangRank-DuesOut", "また上納金が足りないな。もう面倒は見きれない。"); // EN: "Short on dues again. We're done carrying you."
+    // Promotions: texts from the gang.
+    this.Text("Cyberbane-GangRank-UpSoldier", "よくやってくれた。見習いは卒業だ。今日から正式な構成員だぞ。"); // EN: "You've done right by us. You're a soldier now, not a prospect."
+    this.Text("Cyberbane-GangRank-UpLieutenant", "副官に昇格だ。これからはお前の指示で人が動く。任せたことを後悔させるなよ。"); // EN: "Lieutenant. People answer to you now. Don't make us regret it."
+    // The same, when a gathering is thrown for it (that comes as its own message, with the place)
+    this.Text("Cyberbane-GangRank-UpLieutenantParty", "副官に昇格だ。これからはお前の指示で人が動く。仲間も祝杯を上げたがるだろうな。"); // EN: "Lieutenant. People answer to you now. The family will want to drink to that."
+    this.Text("Cyberbane-GangRank-UpRightHand", "今日からボスの右腕だ。お前より上に近い奴はいない。ボスの座を巡って揉めたら、お前の一言で決まる。"); // EN: "Right hand. Nobody stands closer to the top than you. If the chair is ever fought over, your word settles it."
+    // Added after a promotion text when some of V's crew came from that gang
+    this.Text("Cyberbane-GangRank-UpCrew", "お前と組んでるうちの連中も、一緒に昇格だ。"); // EN: "The ones of ours who ride with you move up too."
+    // History rows. {0} the gang {1} a rank
+    this.Text("Cyberbane-GangRank-LogRankUp", "{0}がVを「{1}」に昇格させた。"); // EN: "{0} made you their {1}."
+    // {0} the gang
+    this.Text("Cyberbane-GangRank-LogWarned", "{0}から掟について警告を受けた。"); // EN: "{0} warned you about their rule."
+    // {0} the gang
+    this.Text("Cyberbane-GangRank-LogBetrayed", "Vは{0}を裏切った。"); // EN: "You turned on {0}."
+    // {0} eddies {1} the gang
+    this.Text("Cyberbane-GangRank-LogDues", "{1}に上納金{0}エディーを支払った。"); // EN: "You paid {0} eddies in dues to {1}."
+    // The Hub's gang cards. {0} a rank, in capitals
+    this.Text("Cyberbane-GangRank-WebMember", "所属ランク：{0}"); // EN: "ONE OF THEM: {0}"
+    this.Text("Cyberbane-GangRank-WebTraitor", "裏切り者"); // EN: "TRAITOR"
+    // A crew member's file: one of V's crew who came from V's gang. {0} the gang {1} a rank (prospect, soldier or lieutenant)
+    this.Text("Cyberbane-GangRank-CrewStands", "{0}でVと一緒に昇格し、現在は{1}。\n"); // EN: "{0} count them a {1}, rising with you.\n"
+    // The Telling. Starts with a space. {0} the gang {1} a rank
+    this.Text("Cyberbane-GangRank-TellingRank", " {0}では「{1}」と呼ばれてる。"); // EN: " {0} call you their {1}."
+    // Street talk: V, their right hand, names who takes the gang's chair while two fight over it. {0} a Rival's name
+    this.Text("Cyberbane-GangRank-BackClaimant", "[リーダーを指名] {0}だ。それで決まりだと伝えろ。"); // EN: "[Name who leads] {0}. Tell them it's settled."
+    // {0} a Rival's name
+    this.Text("Cyberbane-GangRank-BackSaid", "じゃあ{0}で決まりだ。あんたが言うなら誰も文句は言わない。"); // EN: "{0} it is, then. Coming from you, nobody argues."
+    this.Text("Cyberbane-GangRank-BackTooLate", "もう話はついた。遅かったな。"); // EN: "That's already settled. You're late."
+    // The law (Model/Law.reds): NCPD officers, once NCPD counts V Friendly or better.
+    // An officer's hello.
+    this.Text("Cyberbane-Law-GreetOweYou", "傭兵。署としてあんたに借りがある。こんなこと言ったのを後悔させるなよ。"); // EN: "Merc. The precinct owes you one. Don't make me regret saying it."
+    this.Text("Cyberbane-Law-GreetHeardAboutYou", "あそこでの働きは聞いたよ。書類仕事がだいぶ減った。"); // EN: "Heard what you did out there. Saved us a lot of paperwork."
+    this.Text("Cyberbane-Law-GreetKeepItUp", "これからも仕事を肩代わりしてくれるなら、署の誰も文句は言わないさ。"); // EN: "Keep doing our job for us, nobody at the precinct's going to complain."
+    // V asks an officer about a Rival. {0} a Rival's name (twice)
+    this.Text("Cyberbane-Law-AskRival", "[{0}について尋ねる] {0}のことで何か聞いてないか？ オフレコで頼む。"); // EN: "[Ask about {0}] You hear anything on {0}? Off the record."
+    // Said before where the Rival is lying low (Cyberbane-TalkTopics-SHoledUp and the like).
+    this.Text("Cyberbane-Law-TipOffTheRecord", "オフレコだぞ。何度か世話になった借りがあるからな。"); // EN: "Off the record, since you've done us a few favours."
+    this.Text("Cyberbane-Law-TipNothing", "今日は教えられるような話はない。また今度な。"); // EN: "Nothing worth passing on today. Ask me another time."
+    // On screen, a few seconds after V brings a Rival down. {0} eddies {1} the Rival's name
+    this.Text("Cyberbane-Law-BountyPaid", "NCPDから{1}の懸賞金を受領：{0}エディー。"); // EN: "NCPD paid the bounty on {1}: {0} eddies."
+    // History. {0} eddies
+    this.Text("Cyberbane-Law-LogBounty", "倒したライバルの懸賞金として、NCPDから{0}エディーを受け取った。"); // EN: "NCPD paid you a {0}-eddie bounty on a Rival you brought down."
+    // {0} a Rival's name; LogTipNoName when that Rival is long gone
+    this.Text("Cyberbane-Law-LogTip", "Vに借りのある警官から、{0}の潜伏先を聞いた。"); // EN: "An officer who owes you said where {0} was lying low."
+    this.Text("Cyberbane-Law-LogTipNoName", "Vに借りのある警官から、ライバルの潜伏先を聞いた。"); // EN: "An officer who owes you said where a Rival was lying low."
   }
 
   // ---- CombatFlee ------------------------------------------------------------------------------------------
@@ -3496,6 +3569,52 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-RivalMoments-IStillHaveTheScarsYou", "お前につけられた傷はまだ残ってる"); // EN: "I still have the scars you gave me."
     // {0} name
     this.Text("Cyberbane-RivalMoments-WantsALookAtYouFirst", "{0}がまずお前の顔を見たがっている。対話で対峙するか、武器を抜け"); // EN: "{0} wants a look at you first. Talk to them to face them down, or draw."
+    // The approach (Rivals/Approach.reds): how far a Rival on their way to V has come, for the Hub's line below.
+    this.Text("Cyberbane-Approach-AskingAround", "Vのことを聞き回っている"); // EN: "asking around about you"
+    this.Text("Cyberbane-Approach-OnYourTrail", "Vの足取りを追っている"); // EN: "on your trail"
+    this.Text("Cyberbane-Approach-Close", "近くで機をうかがっている"); // EN: "close, waiting for their moment"
+    // The Hub's Rival line. {0} the line's name ("RIVAL"), {1} the Rival's name, {2} how far they have come (one of the
+    // three above), {3} the time to the next stage (LaneClock only); the last slot is the day's tally, with its own
+    // spacing in front, often empty.
+    this.Text("Cyberbane-Approach-Lane", "{0}   {1}  {2}{3}"); // EN: "{0}   {1}  {2}{3}"
+    this.Text("Cyberbane-Approach-LaneClock", "{0}   {1}  {2}  {3}{4}"); // EN: "{0}   {1}  {2}  {3}{4}"
+    // The Rival's file in the Hub while they come, one for each stage.
+    this.Text("Cyberbane-Approach-ComingWord", "接近中：Vのことを聞き回っている。"); // EN: "Coming for you: asking around about you."
+    this.Text("Cyberbane-Approach-ComingTrail", "接近中：Vの足取りを追っている。"); // EN: "Coming for you: on your trail."
+    this.Text("Cyberbane-Approach-ComingClose", "接近中：近くで機をうかがっている。"); // EN: "Coming for you: close, waiting for their moment."
+    // What they text when they have a plan of their own. {0} where V is, as "Watson".
+    this.Text("Cyberbane-Approach-PlanPeopleFirst", "{0}にいるそうだな。まず手下を向かわせる。そのあと私が行く。"); // EN: "Heard you're in {0}. My people will find you first. Then me."
+    // The note as they walk up. {0} their name, {1} their gang, {2} their rank (1 to 4), {3} one of the History lines
+    // below. TitleNoGang for a Rival of no gang: {0} name, {1} rank, {2} history.
+    this.Text("Cyberbane-Approach-Title", "{0}。{1}、ランク{2}。{3}"); // EN: "{0}. {1}, rank {2}. {3}"
+    this.Text("Cyberbane-Approach-TitleNoGang", "{0}、ランク{1}。{2}"); // EN: "{0}, rank {1}. {2}"
+    this.Text("Cyberbane-Approach-HistoryFirstTime", "初対面。"); // EN: "First time you meet."
+    // The other three: {0} a number, 1 or more.
+    this.Text("Cyberbane-Approach-HistoryMet", "これまでの遭遇：{0}回。"); // EN: "Meetings before this one: {0}."
+    this.Text("Cyberbane-Approach-HistoryGotAway", "逃げられた回数：{0}回。"); // EN: "Times they got away from you: {0}."
+    this.Text("Cyberbane-Approach-HistoryPutYouDown", "倒された回数：{0}回。"); // EN: "Times they put you down: {0}."
+    // V slipped them by car. {0} their name.
+    this.Text("Cyberbane-Approach-Slipped", "いったん{0}をまいたが、またVを追い始めた。"); // EN: "You lost {0}, for now. They're back on your trail."
+    // Sentences after the Coming line on the Rival's file. LaidLowCost: {0} 1 or 2. StakeWin: {0} an amount of eddies.
+    // StakeLose: {0} the rank they would reach (2 to 4).
+    this.Text("Cyberbane-Approach-LaidLowCost", "潜伏している間に、相手は仲間を{0}人増やした。"); // EN: "You laid low on them: {0} more of their people come along."
+    this.Text("Cyberbane-Approach-StakeWin", "倒せば、噂が広まったあとに{0}エディーが手に入る。"); // EN: "Kill them: {0} eddies once word gets round."
+    this.Text("Cyberbane-Approach-StakeLose", "相手が逃げ切るかVを倒すと、ランク{0}に上がる。"); // EN: "If they get away or put you down, they climb to rank {0}."
+    // What the meeting came to, once the fight is over: one of the first six, then the sentences below it that are
+    // true. {0} their name.
+    this.Text("Cyberbane-Approach-AfterRan", "{0}に逃げられた。"); // EN: "{0} got away."
+    this.Text("Cyberbane-Approach-AfterLost", "{0}をまいた。"); // EN: "You lost {0}."
+    this.Text("Cyberbane-Approach-AfterSpared", "{0}を見逃した。"); // EN: "You let {0} live."
+    this.Text("Cyberbane-Approach-AfterKilledV", "{0}に倒された。"); // EN: "{0} put you down."
+    this.Text("Cyberbane-Approach-AfterSlain", "{0}は死んだ。"); // EN: "{0} is dead."
+    this.Text("Cyberbane-Approach-AfterSlainByV", "Vは{0}を倒した。"); // EN: "{0} is dead, by your hand."
+    // {0} their new rank.
+    this.Text("Cyberbane-Approach-AfterRank", "現在ランク{0}。"); // EN: "Rank {0} now."
+    // {0} trait names (the Cyberbane-Traits- lines), joined by commas.
+    this.Text("Cyberbane-Approach-AfterTraits", "残った因縁：{0}。"); // EN: "What it left them: {0}."
+    this.Text("Cyberbane-Approach-AfterBack", "また来るだろう。"); // EN: "They'll be back."
+    this.Text("Cyberbane-Approach-AfterNotToday", "今日はもうVを探しに来ない。"); // EN: "They won't come looking for you again today."
+    this.Text("Cyberbane-Approach-AfterOwes", "相手はVに借りができた。"); // EN: "They owe you now."
     this.Text("Cyberbane-RivalMoments-MyFamily", "俺の家族"); // EN: "my family"
     // {0} who
     this.Text("Cyberbane-RivalMoments-EverybodyStopIWantToLook", "全員止まれ。{0}を殺した奴の顔を確かめたい"); // EN: "Everybody stop. I want to look at the one who killed {0} before I do this."
@@ -3510,6 +3629,22 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-RivalMoments-YouAndMeHandsWhereI", "{0}で、お前と俺だ。両手を見える場所に置け"); // EN: "{0}, you and me. Hands where I can see them."
     this.Text("Cyberbane-RivalMoments-DonTReachForItYet", "まだ武器には触るな。まず俺を見ろ"); // EN: "Don't reach for it yet. Look at me first."
     this.Text("Cyberbane-RivalMoments-EverybodyStopIWantToSee", "全員止まれ。こいつの顔を見たい"); // EN: "Everybody stop. I want to see this one's face."
+    // A Rival opening a facedown with what they did to one of V's crew. {0} the crew member's first name
+    this.Text("Cyberbane-RivalMoments-OpenCrewDowned", "{0}はどうしてる？ やられたところはまだ痛むか？ 気にかけてたって伝えといてくれ。"); // EN: "How's {0}? Still feel where I put them down? Tell them I asked."
+    // A Rival opening a facedown with a scar V gave them last time: a bullet, a blade, fire, a fried head.
+    this.Text("Cyberbane-RivalMoments-OpenScarShot", "お前に撃ち込まれた弾がまだ体に残ってる。返しに来たんだ。全員、まだ動くな。"); // EN: "I still carry your bullet. Came to give it back. Nobody move yet."
+    this.Text("Cyberbane-RivalMoments-OpenScarCut", "この傷が見えるか？ お前の刃がつけた傷だ。毎朝眺めてる。お前もよく見ろ。"); // EN: "See this scar? Your blade. I look at it every morning. Look at it with me."
+    this.Text("Cyberbane-RivalMoments-OpenScarBurned", "お前に焼かれたときの臭いが、寝てても鼻につく。じっとしてろ。よく見せてやる。"); // EN: "You set me on fire. I still smell it when I sleep. Hold still, I want you to see it."
+    this.Text("Cyberbane-RivalMoments-OpenScarFried", "前にお前に頭を焼かれた。リパーには運がよかったと言われたが、そんな気はしないね。"); // EN: "You cooked my head last time. Ripper says I'm lucky. I don't feel lucky."
+    // A Rival opening a facedown with where V got away from them. {0} the district
+    // A Rival badly hurt mid-fight, shouted at V: defiant, or losing their nerve.
+    this.Text("Cyberbane-RivalMoments-HurtDefiant1", "その程度か？ 酒場のケンカでも、もっと血は流したぞ。"); // EN: "That all you've got? I've bled worse in a bar fight."
+    this.Text("Cyberbane-RivalMoments-HurtDefiant2", "よく見ろ。まだ立ってる。覚えとけ。"); // EN: "Look at me. Still standing. Remember that."
+    this.Text("Cyberbane-RivalMoments-HurtDefiant3", "先に血を流したのはこっちだ。最後はお前の番だ。"); // EN: "First blood's yours. Last one's mine."
+    this.Text("Cyberbane-RivalMoments-HurtShaken1", "わかった、わかったよ。こんなことするんじゃなかった。"); // EN: "Okay. Okay, this was a mistake."
+    this.Text("Cyberbane-RivalMoments-HurtShaken2", "誰か助けてくれ！ 誰でもいい！"); // EN: "Somebody get me out of here! Anybody!"
+    this.Text("Cyberbane-RivalMoments-HurtShaken3", "こんな終わり方かよ。お前にやられるなんて。"); // EN: "Not like this. Not by you."
+    this.Text("Cyberbane-RivalMoments-OpenLostThem", "{0}ではまかれたな。見つけ直すのに手間取ったが、探した甲斐はあった。"); // EN: "You lost me in {0}. Took me a while to find you again. Worth it."
     this.Text("Cyberbane-RivalMoments-BossIsGoingDownForgetThe", "ボスがやられる！ 約束はなしだ、奴をやれ！"); // EN: "Boss is going down! Forget the deal, take them!"
     // {0} name
     this.Text("Cyberbane-RivalMoments-NobodyPutsInTheGroundLight", "{0}を殺させるわけにはいかねえ。撃て！"); // EN: "Nobody puts {0} in the ground. Light them up!"
@@ -3569,6 +3704,8 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-RivalMoments-TheirGun", "相手の銃"); // EN: "their gun"
     // {0} StrLen(what) > 0 ? what: "their gun", {1} CBRivalDisplayName(sys.GetContent, r)
     this.Text("Cyberbane-RivalMoments-YouTookOffSomethingToRemember", "{1}から{0}を奪った。思い出の品だ。"); // EN: "you took {0} off {1}. Something to remember them by."
+    // {0} CBRivalDisplayName(sys.GetContent, r)
+    this.Text("Cyberbane-RivalMoments-NothingWorthTaking", "{0}は持っていくほどの物を何も持っていなかった。"); // EN: "{0} had nothing on them worth taking."
     // {0} name, {1} deadName, {2} name
     this.Text("Cyberbane-RivalMoments-BuriedWhoeverDidItItWasn", "{0}が{1}を埋葬した。誰の仕業にせよVではない。{2}もそれを知っている。"); // EN: "{0} buried {1}. Whoever did it, it wasn't you, and {2} knows it."
     // {0} name, {1} deadName
@@ -3859,6 +3996,8 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Hunt-SOMEBODY", "何者か"); // EN: "SOMEBODY"
     // {0} what, {1} StrUpper(CBTimeText(eta))
     this.Text("Cyberbane-Hunt-HUNTEDONTHEIRWAY", "襲撃対象：{0}   -   接近中 {1}"); // EN: "HUNTED: {0}   -   ON THEIR WAY {1}"
+    this.Text("Cyberbane-Hunt-HUNTEDONYOURTRAIL", "追跡中：{0}   -   足取りを追っている {1}"); // EN: "HUNTED: {0}   -   ON YOUR TRAIL {1}"
+    this.Text("Cyberbane-Hunt-HUNTEDCLOSE", "追跡中：{0}   -   近くにいる"); // EN: "HUNTED: {0}   -   CLOSE"
     // {0} CBClip(tracker, CBConfig.HudNameMaxChars)
     this.Text("Cyberbane-Hunt-TRACKED", "追跡中：{0}"); // EN: "TRACKED: {0}"
     // {0} head
@@ -4341,6 +4480,8 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-StreetEvents-YouStoodWithAndTheyLost", "{0}に加勢したが、縄張りを失った。{1}はVの所属陣営を覚えている。"); // EN: "You stood with {0}, and they lost the street. {1} will remember whose side you were on."
     // {0} CBCapFirst(CBFactionLabel(winner)), {1} CBFactionLabel(loser)
     this.Text("Cyberbane-StreetEvents-WonTheStreetFightAgainstThe", "{0}が{1}に勝利。縄張りを確保した。"); // EN: "{0} won the street fight against {1}. The ground is theirs."
+    // A street fight one side lost by breaking and running. {0} the gang that ran, {1} the gang that won
+    this.Text("Cyberbane-StreetEvents-RoutWon", "{0}は総崩れになって逃げ、{1}が通りを押さえた。"); // EN: "{0} broke and ran, and {1} hold the street."
     this.Text("Cyberbane-StreetEvents-IOweYouIOweYou", "借りができたな。命の恩人だ、傭兵。"); // EN: "I owe you. I owe you my life, merc."
     this.Text("Cyberbane-StreetEvents-DonTKnowWhyYouDid", "なぜ助けたか分からないけど、ありがとう。"); // EN: "Don't know why you did that. Thanks."
     this.Text("Cyberbane-StreetEvents-IWonTForgetThisMy", "この恩は忘れない。仲間も同じだ。"); // EN: "I won't forget this. My people won't either."
@@ -4428,6 +4569,11 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-HubWeb-SAFEPASSAGE", "安全通行"); // EN: "SAFE PASSAGE"
     this.Text("Cyberbane-HubWeb-PEACEPAID", "手打ち済み"); // EN: "PEACE PAID"
     this.Text("Cyberbane-HubWeb-PAIDOFF", "みかじめ料支払い中"); // EN: "YOU PAY THEM"
+    this.Text("Cyberbane-HubWeb-TRUCE", "休戦"); // EN: "TRUCE"
+    // {0} CBCapFirst(CBFactionLabel(gang))
+    this.Text("Cyberbane-Truce-Begins", "Vが{0}に加勢したため、相手は1日間Vを追わない。"); // EN: "{0} won't come after you for a day. You stood with them."
+    // {0} CBCapFirst(CBFactionLabel(gang))
+    this.Text("Cyberbane-Truce-Broken", "Vが構成員を殺したため、{0}は休戦を打ち切った。"); // EN: "You killed one of theirs. {0} are done with the truce."
     this.Text("Cyberbane-HubWeb-OFF", "オフ"); // EN: "OFF"
     // {0} name
     this.Text("Cyberbane-HubWeb-FoughtInTheStreetToday", "今日、路上で{0}と交戦した"); // EN: "Fought {0} in the street today."
@@ -4918,6 +5064,10 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Hud-TheirPeopleMayKnowAFatal", "所属ギャングなら弱点を知っているかもしれない。尋問、スキャン、聞き込みを試そう。\n"); // EN: "Their people may know a fatal flaw. Squeeze one, scan one, or ask around.\n"
     // {0} CBRivalStreetStatus(sys, game, r)
     this.Text("Cyberbane-Hud-OnTheStreet", "街での評判：{0}\n"); // EN: "On the street: {0}\n"
+    // A Rival's file in the Hub. {0} the district they come from
+    this.Text("Cyberbane-Hud-RivalHomeGround", "根城：{0}。\n"); // EN: "Home ground: {0}.\n"
+    // {0} how long ago, short as the Hub writes it elsewhere ("2d", "5h", "40m": Cyberbane-Hud-D, -H, -M)
+    this.Text("Cyberbane-Hud-RivalLastCrossed", "前回の遭遇：{0}前。\n"); // EN: "Last crossed paths with you {0} ago.\n"
     // {0} CBRivalCatchphrase(r)
     this.Text("Cyberbane-Hud-Says", "発言：\"{0}\"\n"); // EN: "Says: \"{0}\"\n"
     // {0} CBRivalStory(sys, game, r)
@@ -4952,12 +5102,14 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Hud-TurnOnTipsOnWhereRivals", "潜伏先を購入するにはMOD設定の『ライバル→潜伏先情報』をオンにする。"); // EN: "Turn on Tips on where Rivals are (under Rivals in Mod Settings) to buy where they are hiding."
     this.Text("Cyberbane-Hud-TheirFactionIsSwitchedOffUnder", "この勢力はMOD設定の『勢力』で無効。追手も現れず、居場所の情報も得られない。"); // EN: "Switched off under Factions in Mod Settings: nobody of theirs is sent after you."
     this.Text("Cyberbane-Hud-NobodySellsWhereTheyAreWhile", "相手が追跡中は居場所の情報が売られない。"); // EN: "Nobody sells where they are while they are out after you."
-    // {0} out
+    // {0} the heading: Cyberbane-Hud-Automatic-2 in capitals, then a line break
     this.Text("Cyberbane-Hud-YouGoByTheBestTitle", "{0}獲得した中で最高の称号が使われる。まだ称号を獲得していない。称号をクリックすると条件と効果を確認できる。"); // EN: "{0}You go by the best title you earn, and have not earned one yet. Click a title for what it takes."
     // {0} CBTitleDisplayById(sys, content, worn)
     this.Text("Cyberbane-Hud-YouGoByTheBestTitle-2", "獲得した中で最高の称号が使われる。現在は{0}。\n"); // EN: "You go by the best title you have earned, which is {0}.\n"
     this.Text("Cyberbane-Hud-YouGoByThis", "現在この称号を名乗っている。\n"); // EN: "You go by this.\n"
     this.Text("Cyberbane-Hud-NotEarnedYet", "まだ条件を満たしていない。\n"); // EN: "Not earned yet.\n"
+    // A title V has earned but does not go by, under its name on the Titles page.
+    this.Text("Cyberbane-Hud-TitleEarned", "獲得済み。\n"); // EN: "Earned.\n"
     // {0} need
     this.Text("Cyberbane-Hud-WHATITTAKES", "\n獲得条件\n{0}\n"); // EN: "\nWHAT IT TAKES\n{0}\n"
     // {0} def.effect
@@ -7236,12 +7388,35 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     // One more for each district
     this.Text("Cyberbane-Whispers-WatsonSeenWorse", "ワトソンじゃもっとひどいこともあった。大差ないけどな。"); // EN: "Watson's seen worse. Not much worse, but worse."
     this.Text("Cyberbane-Whispers-WestbrookNicerClothes", "チャーターヒルにこんな騒ぎは要らない。"); // EN: "Trouble dresses nicer up here. Still trouble."
-    this.Text("Cyberbane-Whispers-CorpoPlazaCorpoRules", "コーポ・プラザじゃコーポのルールだ。カメラは瞬きもしない。"); // EN: "Corpo Plaza. Cameras on every corner. Smile."
+    this.Text("Cyberbane-Whispers-CorpoPlazaCorpoRules", "シティ・センターだ。どの角にもカメラがある。笑っとけ。"); // EN: "City Center. Cameras on every corner. Smile."
     this.Text("Cyberbane-Whispers-HeywoodLooksAfterItsOwn", "この通りのことは全部ヴァレンティーノズの耳に入る。全部だ。"); // EN: "Heywood looks after its own. You're not ours."
     this.Text("Cyberbane-Whispers-SantoDomingoDoubleShifts", "この辺の連中はダブルシフトで働いてる。あんたみたいな残業はいらないよ。"); // EN: "People down here pull double shifts. We don't need your trouble on top."
     this.Text("Cyberbane-Whispers-PacificaDisappear", "終わる前にヴードゥー・ボーイズの耳に入るぞ。"); // EN: "People come to Pacifica to disappear. Some get help."
     this.Text("Cyberbane-Whispers-DogtownWhoOwnsYou", "ドッグタウンじゃ誰もが誰かの持ち物だ。あんたの持ち主は誰だ？"); // EN: "Everybody in Dogtown belongs to somebody. Who do you belong to?"
     this.Text("Cyberbane-Whispers-BadlandsSunCooks", "今夜はどのクランの焚き火でもこの話が出るだろうな。"); // EN: "Nobody out here cares who you are. Sun cooks everybody the same."
+    this.Text("Cyberbane-Whispers-WestbrookWrongSide", "この辺の連中は他人を二度見なんかしない。あいつだけは別だけどな。"); // EN: "Folks up here don't look twice at anybody. They're looking twice at that one."
+    this.Text("Cyberbane-Whispers-CityCenterSuits", "あいつが通るとスーツの連中が向かい側に渡る。あんなの初めて見たよ。"); // EN: "Suits cross the street when that one walks by. Never seen 'em do that."
+    this.Text("Cyberbane-Whispers-BusyDayForThatOne", "あいつも大変な一日だな。こっちに飛び火しなくてよかった。"); // EN: "Busy day for that one. Glad it wasn't us."
+    // A Rival on V's trail, said to V by one of the Rival's own gang. {0} the Rival's name
+    this.Text("Cyberbane-Whispers-ComingTrailTheirs1", "{0}がお前の寝床を聞き回ってたぞ。耳に入れとこうと思ってな。"); // EN: "{0}'s been asking where you sleep. Thought you should know."
+    // {0} the Rival's name
+    this.Text("Cyberbane-Whispers-ComingTrailTheirs2", "全員がお前の写真を持ってる。{0}の命令だ。"); // EN: "We've all got your picture. {0}'s orders."
+    // {0} the Rival's name
+    this.Text("Cyberbane-Whispers-ComingTrailTheirs3", "{0}が自分でお前をやりたいってさ。ほかは見物だ。"); // EN: "{0} wants you for themselves. The rest of us just watch."
+    // The Rival is close now, said by one of their gang. {0} the Rival's name
+    this.Text("Cyberbane-Whispers-ComingCloseTheirs1", "{0}がすぐそこまで来てる。近いぞ。足を止めないほうがいい。"); // EN: "{0}'s close. Real close. I wouldn't stop walking."
+    // {0} the Rival's name
+    this.Text("Cyberbane-Whispers-ComingCloseTheirs2", "今しがた連絡が来た。{0}はお前の居場所を知ってる。"); // EN: "Word just came down. {0} knows where you are."
+    // {0} the Rival's name
+    this.Text("Cyberbane-Whispers-ComingCloseTheirs3", "ほら、後ろを見てみろ。もう{0}がいるぞ。"); // EN: "Go on, look over your shoulder. {0}'s already back there."
+    // A gang at peace with V warns them. {0} the Rival's name
+    this.Text("Cyberbane-Whispers-ComingFriendly1", "気をつけな。{0}がお前を探してる。話し合いに来る顔じゃなかった。"); // EN: "Heads up. {0}'s out looking for you, and not to talk."
+    // {0} the Rival's name
+    this.Text("Cyberbane-Whispers-ComingFriendly2", "用心しろよ。{0}の連中がお前のことを聞いて回ってたぞ。"); // EN: "Watch yourself. {0}'s people were asking about you."
+    // A passer-by who saw the Rival's people asking about V, the Rival close now.
+    this.Text("Cyberbane-Whispers-ComingStreet1", "あいつがどっちへ行ったか聞いてる奴がいた。友達には見えなかったな。"); // EN: "Somebody was asking which way that one went. Wasn't a friend."
+    this.Text("Cyberbane-Whispers-ComingStreet2", "さっきギャングがあいつの写真を見せて回ってた。じきに見つかるだろうな。"); // EN: "Gangers were showing that face around earlier. Somebody's getting found."
+    this.Text("Cyberbane-Whispers-ComingStreet3", "同じ車がこの区画を三周してる。誰か探してるな。"); // EN: "Same car's been round this block three times. Looking for somebody."
     // Whispers on streets V's crew holds. {0} the crew
     this.Text("Cyberbane-Whispers-CrewRunsTheseCorners", "今は{0}がこの通りを仕切ってる。あれがボスだ。"); // EN: "{0} run these corners now. That's the boss right there."
     this.Text("Cyberbane-Whispers-PayTheirPeopleOnTime", "あいつらに期日通り金を払えば誰も傷つかない。今はそういう取り決めだ。"); // EN: "Pay their people on time, nobody gets hurt. That's how it is now."
@@ -7468,6 +7643,18 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     // {0} what holds them, in the words of the Cyberbane-SafeAreas- lines ("the NCPD are after you")
     this.Text("Cyberbane-Api-HeldHere", "ここにはまだ誰も現れない。{0}。"); // EN: "Nobody will show up here yet: {0}."
     this.Text("Cyberbane-Api-ConvoyEarly", "早すぎる。隠れてろ、じきに来る"); // EN: "you're early. Keep out of sight, they'll be along in a moment."
+    // Each finishes "Nobody will show up here yet: {0}." (Cyberbane-Api-HeldHere)
+    this.Text("Cyberbane-Api-ConvoyNoRoom", "すでに人が多すぎる"); // EN: "there are too many people about already"
+    this.Text("Cyberbane-Api-ConvoyNoRoad", "近くに車両が通れる道路がない"); // EN: "there is no road near here their cars can use"
+    this.Text("Cyberbane-Api-ConvoyInSight", "見られている場所には車両を出さない。通りから離れて待て"); // EN: "they won't drive up where you can watch them come, so wait off the street"
+    // An add-on's convoy on the Hub, after the add-on's own line for the job (a courier, a haul).
+    // {0} one of the three reasons above
+    this.Text("Cyberbane-Api-ConvoyLineHeld", "出発地点で足止め：{0}。"); // EN: "Held up at its start: {0}."
+    this.Text("Cyberbane-Api-ConvoyLineSettingOff", "まもなく出発。"); // EN: "About to set off."
+    this.Text("Cyberbane-Api-ConvoyLineOnItsWay", "予定ルートを移動中。"); // EN: "On its way along its route."
+    this.Text("Cyberbane-Api-ConvoyLineBoarding", "一行は乗車中。"); // EN: "Its people are getting in."
+    this.Text("Cyberbane-Api-ConvoyLineDriving", "走行中。"); // EN: "On the road now."
+    this.Text("Cyberbane-Api-ConvoyLineFight", "交戦中。"); // EN: "In a fight."
     this.Text("Cyberbane-Api-TopicShrug", "……"); // EN: "..."
     this.Text("Cyberbane-Settings-EsteemCounts", "ストリートは自ら判断する"); // EN: "The street makes up its own mind"
     this.Text("Cyberbane-Settings-EsteemCounts-Desc", "各地区がお前に対する独自の評価を持つ。住民を傷つけず、彼らを食い物にする連中を叩きのめして生かしておけば、人々は怯えて身を引くのをやめ、挨拶してくるようになる。住民に手を出せば、奴らは忘れない。オフにすると、ストリートはお前を恐れるだけになる。"); // EN: "Each district keeps its own opinion of you. Never hurt the people there, put down the ones who prey on them and leave the beaten alive, and they stop backing away from you and start greeting you. Hurt them and they remember. Off, the street only ever fears you."
@@ -7707,6 +7894,8 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-RivalTimeline-CardFound", "{0}がここに印を残していた。{1}エディーとメモが添えられている：\"花代にでもしろ\"。"); // EN: "{0} left their mark here, and {1} eddies with a note: \"for the flowers\"."
     // {0} a gang
     this.Text("Cyberbane-RivalTimeline-TurnText", "お前にやられた後、{0}に追い出された。あいつらに借りはない。今借りがあるとしたらお前かもな。"); // EN: "{0} threw me out after what you did to me. I owe them nothing now. Maybe I owe you."
+    // The same, when they will text V tips on their old gang. {0} a gang
+    this.Text("Cyberbane-RivalTimeline-TurnTextTips", "お前にやられたあと、{0}に追い出された。もう奴らに義理はない。情報はまだ耳に入る。これからはお前にも流してやる。"); // EN: "{0} threw me out after what you did to me. I owe them nothing now. I still hear things. Now you will too."
     // {0} a Rival
     this.Text("Cyberbane-RivalTimeline-HuntsCrew", "仕事中に{0}が待ち伏せしてた。前に俺をやった奴と同じだ。俺を狙ってる。"); // EN: "{0} was waiting for me on the job. Same one who put me down last time. They're after me."
     this.Text("Cyberbane-TalkMore-AskWhatAmIWorth", "[質問] 今の俺の首にはいくら懸かってる？"); // EN: "[The price on my head] So how bad we talkin'?"
@@ -7718,8 +7907,8 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-TalkMore-Worth1", "最後に聞いた時は{0}エディーだった。{1}が出してる。"); // EN: "{0} eddies, last I heard. {1} put it up."
     // {0} who pays, {1} eddies
     this.Text("Cyberbane-TalkMore-Worth2", "{0}がお前を消したがってる。やった奴に{1}エディーだ。"); // EN: "{0} want you gone. {1} eddies to whoever does it."
-    // {0} a History line, small first letter
-    this.Text("Cyberbane-TalkMore-Heard", "お前の噂は聞いたぞ。{0}"); // EN: "Heard about you. {0}"
+    // {0} a History line, a whole sentence of its own (capital first letter, full stop)
+    this.Text("Cyberbane-TalkMore-Heard", "お前の噂は聞いたぞ。{0}"); // EN: "I heard about you. {0}"
     // {0} a first name
     this.Text("Cyberbane-TalkMore-AskAbout", "[質問] {0}のことをどう思う？"); // EN: "[Ask] What do you make of {0}?"
     this.Text("Cyberbane-TalkMore-OtherSame", "{0}か？ 俺と同じタイプだ。気が合うよ。"); // EN: "{0}? Same as me. We get each other."
@@ -9100,6 +9289,7 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Guide-Name-Text", "ナイトシティがVをどう見ているかは「評判」の4つの指標でわかる。地区ごとの評価もある。"); // EN: "Four scores on the Standing screen say what the city thinks of you. Every district keeps its own opinion as well."
     this.Text("Cyberbane-Guide-Name-How", "名声は、Vの名がどれだけ広まっているか。クレドが土台になる。\n恐怖度は、Vがどれほど恐れられているか。高いと相手はひるみ、逃げ、降伏する。\n露出しているクロームは、すれ違った住人から見えるサイバーウェア。\n行状は、命を見逃せば上がり、一般人や降伏した相手を殺すと下がる。"); // EN: "Renown is how far your name has travelled. Your Street Cred gives you a start.\nDread is how frightening you are. It makes people step back, run or give up.\nVisible chrome is what people see when you walk past.\nConduct goes up when you spare people and down when you kill bystanders or somebody who gave up."
     this.Text("Cyberbane-Guide-Name-Do", "人目につく場所でギャングを倒す、敵を見逃す、サイバーサイコを生かして引き渡すと、地区での評判が上がる。\n一般人を殺すと、地区の住人は1週間Vに背を向ける。\nマスクを着ければ、Vだと見抜かれにくい。"); // EN: "Win a district over by putting gangers down where people can see it, sparing people and bringing cyberpsychos in alive.\nKill a civilian and that district turns its back on you for a week.\nWear a mask and people can't be sure it's you."
+    this.Text("Cyberbane-Guide-Name-Tips", "通りすがりの人々がVの噂をする。マスクをしていれば、相手には誰だか見当をつけることしかできない。"); // EN: "People talk about you as you pass. Masked, they can only guess."
     this.Text("Cyberbane-Guide-Talk", "住人との会話"); // EN: "Talking to people"
     this.Text("Cyberbane-Guide-Talk-Text", "ストリートではほとんどの相手に話しかけられる。相手は自分の声で応じ、Vも返事をする。"); // EN: "You can talk to almost anybody on the street. People answer in their own voice, and V talks back."
     this.Text("Cyberbane-Guide-Talk-Do", "武器をしまって近づき、相手を見ながらFキー、またはコントローラーのAを押す。\n何が起きているか、誰がこの縄張りを仕切っているかを聞ける。\nギャングからライバルの隠れ家や安全な通行を買ったり、金を払って追っ手を引き上げさせたりできる。\n挨拶する、圧をかける、銃が抜かれる前に説得する。\n口を割らせたいなら、背後からつかむ、倒れた相手のそばにしゃがむ、またはスキャンする。"); // EN: "Put your gun away, walk up and look at them, then press F, or A on a controller.\nAsk what's going on, or who runs these streets.\nBuy a Rival's hiding place or safe passage from a ganger, or pay them to call off a crew.\nGreet them, lean on them, or talk one down before anybody draws.\nTo make somebody talk, grab a ganger from behind, crouch over one you've put down, or scan one."
@@ -9119,6 +9309,16 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Guide-Gangs-How", "構成員を殺せば関係は悪化する。頼みを聞く、一緒に戦う、相手の敵を痛めつけると改善する。\n敵対すれば刺客が来る。報復に発展すれば、構成員は見つけ次第撃ってくる。\n友好的なギャングは手を貸し、料金もまけてくれる。時には見返りを求められる。"); // EN: "Kill their people and you slide down. Do them favours, fight beside them or hurt their enemies and you climb.\nHostile gangs send crews after you, and in a vendetta their people shoot on sight.\nFriendly gangs help you and charge you less, and now and then they ask for something back."
     this.Text("Cyberbane-Guide-Gangs-Do", "「ギャング」で勢力を選ぶと、現在の関係とその理由がわかる。\n敵に金を払って手打ちにできる。数日ごとに安い金額で見逃してもらうこともできるが、相手は潤い、Vは弱く見られる。"); // EN: "Pick a gang on the Gangs screen to see where you stand with them and why.\nPay an enemy off for real peace, or pay less every few days to be left alone, which makes them richer and you look weaker."
     this.Text("Cyberbane-Guide-Gangs-Settings", "「ギャングから見たV」で任意の関係に設定できる。「勢力」では個別に無効にできる。"); // EN: "\"How gangs and corps see you\" puts any of them where you want them, and \"Factions\" switches one off."
+    this.Text("Cyberbane-Guide-InTheGang", "ギャングの一員"); // EN: "In the gang"
+    this.Text("Cyberbane-Guide-InTheGang-Text", "ギャングとの同盟関係を保つと、いずれ仲間に誘われる。"); // EN: "Stay Allied with a gang and sooner or later they ask you to join."
+    this.Text("Cyberbane-Guide-InTheGang-How", "最初は見習い。仕事をこなし、敵対ギャングのライバルを倒し、仲間を救えば、構成員、副官、右腕へと昇格する。\n掟を一度破ると警告を受け、1週間以内にもう一度破ると追放される。\n上納金は毎週徴収される。昇格するたびに額は下がる。"); // EN: "You start as a prospect. Duties, enemy Rivals put down and their people saved raise you to soldier, lieutenant, right hand.\nBreak their one rule and you're warned; again within a week and you're out.\nDues are taken weekly, less at each rank."
+    this.Text("Cyberbane-Guide-InTheGang-Do", "仲間はランクに応じた挨拶をし、敵対ギャングのライバルはVを優先して狙う。\n右腕になると、二人がボスの座を争うときに次のボスを指名できる。"); // EN: "Their people greet you by rank, and their enemies' Rivals come for you first.\nAs right hand, you name who leads when two of theirs fight over the chair."
+    this.Text("Cyberbane-Guide-InTheGang-Tips", "目撃者の前で身内を冷酷に殺すと警告を受ける。二度目か、身内のライバルを殺した時点で裏切り者扱いになる。\nMod設定の「ギャングの一員になる」でこの機能を無効にできる。"); // EN: "Kill one of theirs in cold blood in front of people and you're warned. Twice, or one of their Rivals, and you're a traitor.\n\"One of theirs\" in Mod Settings switches all of it off."
+    this.Text("Cyberbane-Guide-TheLaw", "NCPDとの関係"); // EN: "The law"
+    this.Text("Cyberbane-Guide-TheLaw-Text", "NCPDも独自にVを評価する。他の勢力と同じように「ギャング」画面で確認できる。"); // EN: "NCPD keeps its own view of you, on the Gangs screen like any gang's."
+    this.Text("Cyberbane-Guide-TheLaw-How", "ライバルを倒したり、サイバーサイコを生け捕りにしたりすると評価が上がる。警官を傷つけると下がる。"); // EN: "Every Rival you bring down and every cyberpsycho you put down alive raises it. Hurting officers drops it."
+    this.Text("Cyberbane-Guide-TheLaw-Do", "「友好」以上になると、警官はVに借りがあると認める。ライバルを倒すたびにNCPDから懸賞金が支払われ、1日1回、警官からライバルの潜伏先をタダで聞ける。"); // EN: "At Friendly or better, officers say they owe you. NCPD pays a bounty on every Rival you bring down, and once a day an officer tells you where a Rival is lying low, free."
+    this.Text("Cyberbane-Guide-TheLaw-Tips", "警察による追跡には影響しない。犯罪を犯せば今までどおり追われる。\nMod設定の「勢力」にある「NCPDとマックスタック」で無効にできる。"); // EN: "None of it changes how the police hunt you: a crime is still a crime.\n\"NCPD and MaxTac\" under \"Factions\" in Mod Settings switches it off."
     this.Text("Cyberbane-Guide-Hunted", "ギャングの襲撃"); // EN: "When they come for you"
     this.Text("Cyberbane-Guide-Hunted-Text", "Vを憎むギャングは頃合いを見て刺客を送る。次に動く勢力は「評判」で確認できる。"); // EN: "A gang that hates you sends people after you in its own time. The Standing screen shows whose turn is next."
     this.Text("Cyberbane-Guide-Hunted-How", "痛手を与えた直後、相手の縄張り、夜間には襲撃が早まる。\n先に偵察役が来ることが多い。止めるか金を握らせれば、部隊に見つからずに済む。\n走行中の道路で部隊が待ち伏せすることもある。\n部隊の大半を倒すと残りは逃げ、増援を連れて戻ってくることがある。\n同じギャングの構成員を大勢殺すと、Vのレベルとクロームに合わせて精鋭部隊が送り込まれる。"); // EN: "They come sooner if you've just hurt them, if you're on their streets, and at night.\nA scout often comes first. Stop the scout or pay them off and the crew never finds you.\nSometimes a crew waits for you on a road you're driving.\nWhen most of a crew is down the rest run, and they may come back with more.\nKill enough of one gang and it sends its apex squad, its best fighters, ready for your level and your chrome."
@@ -9138,6 +9338,14 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Guide-Rivals-How", "戦闘から逃れた相手、見逃した相手、Vを殺した相手がライバルになることがある。\nVが別件にかかっている間に、ギャング内でのし上がる。頂点に達すると上等なクロームを積み、護衛を連れて、ボス並みの戦いを仕掛けてくる。\n弱点がある奴もいる。ストリートの誰かがそれを知っている。\n殺せば大抵は終わりだが、家族が跡を継ぐことも、死んだはずの奴が戻ってくることもある。"); // EN: "You make one when somebody escapes a fight, when you let somebody live, or when somebody kills you.\nThey climb in their gang while you're busy. At the top they carry chrome worth taking, bring bodyguards and fight like a boss.\nSome have a weak spot, and somebody on the street knows it.\nKilling one usually ends it, though family may take their place and some people don't stay dead."
     this.Text("Cyberbane-Guide-Rivals-Do", "殺さずに倒して話しかける。見逃す、別のライバルの名を吐かせる、街から追い出す、恥をかかせる、クルーに誘うといった選択ができる。\n手打ちにすれば因縁を終わらせられる。相手のギャングとの関係が良ければ、「取引」で金を払って手を引かせることもできる。"); // EN: "Put one down alive and talk. Let them go, make them name another Rival, run them out of town, shame them or hire them.\nCall it even, or pay their gang in [Deal] if it likes you, to end it."
     this.Text("Cyberbane-Guide-Rivals-Settings", "「活動中のライバル最大数」と「ライバルの強さ」で人数と手強さを調整できる。"); // EN: "\"Max active Rivals\" and \"Rival strength\" set how many and how hard."
+    this.Text("Cyberbane-Guide-RivalComing", "ライバルが襲ってくるまで"); // EN: "When a Rival comes for you"
+    this.Text("Cyberbane-Guide-RivalComing-Text", "まず噂が届き、次にライバルがVの足取りを追い、近づいたら襲う機会をうかがう。"); // EN: "A Rival doesn't just turn up. Word reaches you first, then they pick up your trail, then they wait for their moment."
+    this.Text("Cyberbane-Guide-RivalComing-How", "まず、誰かがVのことを聞き回っていると仲介屋から連絡が来る。\n次にライバルが手口を知らせてくる。呼び出す、痕跡を残す、手下を先に送る、その場で待つなどだ。\n近づいてきたライバルは、Vが車や店を出たとき、仕事を終えたとき、相手の縄張りに入ったとき、地元で夜になったときなどに動く。\nライバルが近くにいると、そのギャングの仲間や聞き込みを見かけた人は気づいている。\n顔を合わせると、前にVにされたことをまず口にする。\n戦いが終わると、結果が相手に何をもたらしたかが分かる。"); // EN: "First a broker texts that somebody is asking about you.\nThen the Rival says how they mean to come: a call-out, a calling card, their people first, or a wait.\nOnce close they wait for a moment: you leaving a car or a shop, a job done, you on their streets, or night where they come from.\nTheir gang's people know when they're close, and so does anybody who saw them asking.\nThey open with what you did to them last time.\nOnce the fight is over you hear what it changed for them."
+    this.Text("Cyberbane-Guide-RivalAhead", "ライバルの裏をかく"); // EN: "Staying ahead of a Rival"
+    this.Text("Cyberbane-Guide-RivalAhead-Text", "ライバルが襲ってくることは避けられないが、どう迎え撃つかはV次第だ。"); // EN: "You can't stop a Rival coming, but you can choose how it goes."
+    this.Text("Cyberbane-Guide-RivalAhead-Do", "ライバルが近くにいる間に車で地区を出れば、一度だけまける。\n自宅にこもったり眠ったりすれば相手は待つが、その間に仲間を増やす。\n「ライバル」画面で相手の接近状況と、勝敗で何が変わるかを確認できる。"); // EN: "Drive out of the district while they're close and you lose them once.\nLie low at home or sleep it off and they wait, but bring more people.\nThe Rivals screen shows how close they are and what's riding on it."
+    this.Text("Cyberbane-Guide-RivalAhead-Tips", "同じライバルと遭遇するのは1日1回まで。\nVを2回続けて殺したライバルは、一人で来るようになる。"); // EN: "A Rival meets you once a day at most.\nOne who has killed you twice running stops bringing help."
+    this.Text("Cyberbane-Guide-RivalAhead-Settings", "「ライバルが近づいたときに時間を遅くする」で襲撃時のスロー演出を無効にできる。\n「ライバルが予告なしで来る確率」で、前触れなく襲ってくる頻度を調整できる。"); // EN: "\"Slow time as a Rival walks up\" turns off the slow moment when they arrive.\n\"Chance a Rival comes unannounced\" sets how often one skips all of this."
     this.Text("Cyberbane-Guide-RivalDeal", "ライバルへの対処"); // EN: "Dealing with a Rival"
     this.Text("Cyberbane-Guide-RivalDeal-Text", "ライバルが来るのを待たずに動ける。"); // EN: "You don't have to wait for a Rival to find you."
     this.Text("Cyberbane-Guide-RivalDeal-How", "強いライバルは、以前の依頼で制圧した場所を根城にすることがある。マップに表示され、中には部下と持ち物がそろっている。\n相手が近づき、まだ誰も撃っていなければ話せる。にらみ返す、先に抜く、立ち去る、一対一を申し出る、といった選択ができる。"); // EN: "A strong Rival may move into a place you cleared on an old gig. It goes on your map, with their crew and everything they own inside.\nWhen one gets close and nobody has fired yet, you can talk. Stare them down, draw first, walk away, or make it just the two of you."
@@ -9146,7 +9354,7 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Guide-Events", "近くのギャングイベント"); // EN: "Gang events near you"
     this.Text("Cyberbane-Guide-Events-Text", "ギャングは葬儀、パーティー、武器取引、ゆすり、会談を行う。噂が入り、場所と時刻がマップに載る。"); // EN: "Gangs hold funerals, parties, arms deals, shakedowns and sit-downs. You hear about them, and they go on your map with a time."
     this.Text("Cyberbane-Guide-Events-Do", "開始時刻に現場へ。早く着いたら姿を隠して待つか、「評判」から時刻を進める。\n銃撃が始まる前に片方に近づいて味方だと伝えると、一緒に戦える。\n友好的なギャングから会談に誘われることがある。決着の場にいれば、そのギャングの代わりに口を利くことになる。\n銃で会談をぶち壊せば取引の品を奪えるが、ライバルを作ることもある。"); // EN: "Be there when it starts. If you're early, wait out of sight or skip to the hour from the Standing screen.\nWalk up to one side before the shooting starts and say you're with them, and they fight beside you.\nA gang that likes you may invite you to its sit-down. Stand close when it's settled and you speak for them.\nBreak one up with a gun and you take what was on the table, and maybe make a Rival."
-    this.Text("Cyberbane-Guide-Events-Tips", "多少の遅刻なら相手は待つ。相手の到着が遅れる場合はメッセージが届く。"); // EN: "They wait a while if you're late, and if something holds them up a message tells you."
+    this.Text("Cyberbane-Guide-Events-Tips", "多少の遅刻なら相手は待つ。相手が足止めされるとメッセージが届く。\n街頭での抗争では、残り1～2人になった側が逃げ出す。"); // EN: "They wait a while if you're late, and text you if held up.\nIn a street fight, a side down to its last one or two runs."
     this.Text("Cyberbane-Guide-Events-Settings", "「時間スキップ（キー）」ならハブを開かず時刻を進められる。\n「ギャングが集まる頻度」でペースを調整できる。"); // EN: "\"Skip time (key)\" skips to the hour without opening the Hub.\n\"How often gangs get together\" sets the pace."
     this.Text("Cyberbane-Guide-Money", "運び屋、頼み事、取り立て"); // EN: "Bagmen, favours and debts"
     this.Text("Cyberbane-Guide-Money-Text", "ストリートでは常に金が動いている。その一部をVの懐に入れる手はある。"); // EN: "There's money moving on every street, and some of it can end up yours."
@@ -9211,7 +9419,7 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Guide-Territory", "支配下のストリート"); // EN: "Streets you hold"
     this.Text("Cyberbane-Guide-Territory-Text", "地区で勝つとクルーの足掛かりができる。勝ちを重ねれば地区を支配できる。"); // EN: "Win fights in a district and your crew gets a foothold there. Get enough and the district is yours."
     this.Text("Cyberbane-Guide-Territory-How", "仲間が街角に立つ。収入の半分はクルーの資金へ入り、残りは店がVのために預かる。\n奪われた側は取り返しに来る。数時間前に警告が届き、場所がマップに載る。顔を出さなければ縄張りを削られる。\nVが関わらなくてもギャング同士で縄張りを奪い合う。"); // EN: "Your people stand on its corners. Half of what it makes goes to the crew fund and the shops keep the other half for you.\nWhoever lost it wants it back. You get a few hours' warning and a place on your map, and staying away loses you ground.\nGangs take streets from each other too, with or without you."
-    this.Text("Cyberbane-Guide-Territory-Do", "地区の店主に話しかけると回収できる。\n「クルー」で地区ごとに副官を任命する。責任者のいない地区では収入が半減する。\n地区ごとの支配勢力は「ストリート」で確認できる。"); // EN: "Walk up to a shopkeeper there to collect.\nPut a Lieutenant in charge of each district on the Crew view. A district with nobody in charge brings in half.\nSee who holds what on the Streets screen."
+    this.Text("Cyberbane-Guide-Territory-Do", "地区の店主に話しかけると回収できる。\n「クルー」で地区ごとに副官を任命する。責任者のいない地区では収入が半減する。\n地区ごとの支配勢力は「ストリート」で確認できる。TweakXL導入時は、ワールドマップの勢力一覧にもVのクルーが表示される。"); // EN: "Walk up to a shopkeeper there to collect.\nPut a Lieutenant in charge of each district on the Crew view. A district with nobody in charge brings in half.\nSee who holds what on the Streets screen. With TweakXL, the world map lists your crew among its gangs."
     this.Text("Cyberbane-Guide-Territory-Settings", "「縄張り抗争」をオフにすると、各ギャングは自分の縄張りから出ない。"); // EN: "\"Turf wars\" off keeps every gang on its own streets."
     this.Text("Cyberbane-Guide-Share", "地区の共同統治"); // EN: "Sharing a district"
     this.Text("Cyberbane-Guide-Share-Text", "Vを仲間と見なすギャングが、クルーに地区の共同統治を提案することがある。"); // EN: "A gang that counts you as a friend may offer to run a district together with your crew."

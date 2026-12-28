@@ -217,6 +217,8 @@ public class CyberbaneCorpoText_jp_jp extends ModLocalizationPackage {
     // {0} the corporation holding the site, {1} the one coming for it, {2} when
     this.Text("CyberbaneCorpo-Hub-JobTakeover", "敵対的買収：{0}が{2}から{1}に対して施設を防衛する。"); // EN: "Hostile takeover: {0} holds a site against {1} from {2}."
     this.Text("CyberbaneCorpo-Hub-JobAsked", "返答待ち。"); // EN: "Waiting for your answer."
+    // After a courier's or freight's line once its hour has passed, until Cyberbane has its cars. {0} a time of day
+    this.Text("CyberbaneCorpo-Hub-JobDue", "出発地点で{0}までVを待つ。"); // EN: "It waits at its start for you until {0}."
     // {0} couriers stopped, {1} sites held
     this.Text("CyberbaneCorpo-Hub-DoneLine", "これまでの実績：運び屋の阻止{0}件、施設防衛{1}件。"); // EN: "Done for them so far: {0} couriers stopped, {1} sites held."
     // {0} the site's address
@@ -450,6 +452,9 @@ public class CyberbaneCorpoText_jp_jp extends ModLocalizationPackage {
     this.Text("CyberbaneCorpo-File-BoardSpent", "取締役会指令：今週は使用済み。"); // EN: "Board directive: used this week."
     this.Text("CyberbaneCorpo-File-OnInternship", "雇用制度：インターン中。従業員への加害は契約違反となる。"); // EN: "Program: you are interning here. Harming staff is a breach of contract."
     this.Text("CyberbaneCorpo-File-OnRetainer", "雇用制度：顧問契約中。先方からの連絡に返答すること。"); // EN: "Program: you are on retainer here. Answer their calls."
+    // {0} one of the Careers sentences below (CyberbaneCorpo-Careers-*, CyberbaneCorpo-Site-Careers*): why Human
+    // Resources is or isn't writing to V
+    this.Text("CyberbaneCorpo-File-Careers", "採用状況：{0}"); // EN: "Careers: {0}"
     // {0} eddies
     this.Text("CyberbaneCorpo-File-Bounty", "法務部：Vの首に{0}エディーの契約が出ている。"); // EN: "Legal: a contract of {0} eddies on your head."
     this.Text("CyberbaneCorpo-File-TeamOut", "先方の部隊がVを追っている。"); // EN: "A team of theirs is out after you."
@@ -602,10 +607,34 @@ public class CyberbaneCorpoText_jp_jp extends ModLocalizationPackage {
     this.Text("CyberbaneCorpo-Site-CareersStaffFired", "お客様との雇用契約は解除済みです。"); // EN: "Our records show your employment was terminated."
     this.Text("CyberbaneCorpo-Site-CareersNoRehire", "過去の雇用記録があります。当社では再雇用を行っておりません。"); // EN: "Our records show a previous employment. We do not rehire."
     this.Text("CyberbaneCorpo-Site-CareersElsewhere", "お客様は{0}に勤務中と記録されています。"); // EN: "Our records show you are working for {0}."
-    this.Text("CyberbaneCorpo-Site-CareersOpen", "クレド{0}以上の契約業者へ、募集をメッセージでお送りします。当社との関係が同盟でファイルに問題がなければ顧問契約を、区分が「認知済み」以下であればインターンをご案内します。"); // EN: "Openings go out by message to contractors with Street Cred {0} or more: a retainer to those we count as allies with a clean file, an internship to anyone whose file is no worse than Noticed."
     this.Text("CyberbaneCorpo-Site-CareersInternship", "短期インターン制度：7日間。修了時に{0}エディーをお支払いします。期間中の従業員への加害は契約違反となります。"); // EN: "Temporary Internship Program: seven days, {0} eddies on completion. Harming our staff while with us is a breach of contract."
     this.Text("CyberbaneCorpo-Site-CareersRetainer", "顧問契約：1週間の連絡待機。前金は{0}エディー。連絡に2回返答しないと契約は解除されます。"); // EN: "Retainer: a week on call, {0} eddies up front. Two calls left unanswered end it."
     this.Text("CyberbaneCorpo-Site-CareersServed", "全加盟企業でのインターン修了回数：{0}。"); // EN: "Internships completed with any member: {0}."
+    // Why Human Resources is or isn't writing to V, one whole sentence each, in Human Resources' voice. Shown on Careers,
+    // on the corporation's card in Your File, and after a guard's CyberbaneCorpo-Talk-WorkNo.
+    this.Text("CyberbaneCorpo-Careers-OpenRetainer", "顧問契約の条件を満たしています。近日中に人事部からメッセージをお送りします。"); // EN: "You meet our requirements for a retainer. Expect a message from Human Resources soon."
+    this.Text("CyberbaneCorpo-Careers-OpenInternship", "インターンの参加条件を満たしています。近日中に人事部からメッセージをお送りします。"); // EN: "You meet our requirements for an internship. Expect a message from Human Resources soon."
+    this.Text("CyberbaneCorpo-Careers-Running", "すでに当社の雇用制度に参加中です。"); // EN: "You are already on one of our programs."
+    // {0} the corporation whose offer is waiting
+    this.Text("CyberbaneCorpo-Careers-OfferElsewhere", "{0}からのオファーに未回答と記録されています。そちらにご返答いただくまで、当社からのご案内は保留となります。"); // EN: "Our records show an open offer to you from {0}. We wait until you have answered it."
+    this.Text("CyberbaneCorpo-Careers-Unknown", "無名の方のファイルは作成しておりません。まずはストリートで名を上げてください。"); // EN: "We do not keep files on unknowns. Make a name for yourself on the street first."
+    // {0} the Street Cred needed, {1} V's
+    this.Text("CyberbaneCorpo-Careers-Cred", "契約業者にはクレド{0}以上が必要です。現在のクレドは{1}です。"); // EN: "We place contractors with Street Cred {0} or more. Yours is {1}."
+    // {0} how the corporation counts V: Hostile or Vendetta (CyberbaneCorpo-Posture-*)
+    this.Text("CyberbaneCorpo-Careers-Standing", "当社との関係は「{0}」です。この状態では契約業者として採用できません。"); // EN: "We count you as {0}. We do not place contractors on those terms."
+    // {0} the tier of V's file with them (CyberbaneCorpo-Tier-*), {1} the worst tier still placed (Noticed)
+    this.Text("CyberbaneCorpo-Careers-File", "当社のファイルでは「{0}」と記録されています。契約業者として採用できるのは「{1}」以下の方に限ります。"); // EN: "Your file with us reads {0}. We only place contractors whose file is no worse than {1}."
+    // Partner Net's Careers lists every requirement, then whether V meets it: {0}, {1}, {2} or {3} at the end is
+    // CyberbaneCorpo-Careers-Met or CyberbaneCorpo-Careers-NotYet.
+    // {0} met or not yet
+    this.Text("CyberbaneCorpo-Careers-GateKnown", "ストリートで名が知られている：{0}"); // EN: "Known on the street: {0}"
+    // {0} the Street Cred needed, {1} V's, {2} met or not yet
+    this.Text("CyberbaneCorpo-Careers-GateCred", "クレド{0}以上（現在：{1}）：{2}"); // EN: "Street Cred {0} or more (yours: {1}): {2}"
+    // {0} how they count V (CyberbaneCorpo-Posture-*), {1} the tier of V's file (CyberbaneCorpo-Tier-*), {2} met or not yet
+    this.Text("CyberbaneCorpo-Careers-GateRetainer", "顧問契約：関係が「同盟」、ファイルが「対象外」（現在：{0}、{1}）：{2}"); // EN: "Retainer: counted as Allied, with a file reading Nobody (now {0}, {1}): {2}"
+    this.Text("CyberbaneCorpo-Careers-GateInternship", "インターン：関係が「中立」以上、ファイルが「認知済み」以下（現在：{0}、{1}）：{2}"); // EN: "Internship: counted as Neutral or better, with a file no worse than Noticed (now {0}, {1}): {2}"
+    this.Text("CyberbaneCorpo-Careers-Met", "達成"); // EN: "met"
+    this.Text("CyberbaneCorpo-Careers-NotYet", "未達成"); // EN: "not yet"
     // Investor Relations. {0} a corporation; in Next, {0} a stake and {1} what it makes you
     this.Text("CyberbaneCorpo-Site-NoStake", "{0}の株式は保有していません。"); // EN: "You hold no {0} stock."
     this.Text("CyberbaneCorpo-Site-StakeReading", "取引所から保有株を取得しています…"); // EN: "Reading your holdings from the exchange..."
@@ -656,6 +685,8 @@ public class CyberbaneCorpoText_jp_jp extends ModLocalizationPackage {
     this.Text("CyberbaneCorpo-Contract-OnBlind", "契約成立。時間は{0}から{1}の間。正確な時刻が欲しけりゃ相手の仲間を締め上げな。場所はマップに入れといた。"); // EN: "Contract's yours. Some time between {0} and {1}. Lean on their people if you want the hour. It's pinned."
     // V is at the contract's place before the target. {0} the hour they arrive.
     this.Text("CyberbaneCorpo-Contract-EarlyIntel", "早いね。情報では{0}だ。それまでは誰も来ない。"); // EN: "You're early. The package says {0}. Nobody's there until then."
+    // Finishes Cyberbane's Skip Time note: "Your target arrives at 21:00. Press F7 to skip to it."
+    this.Text("CyberbaneCorpo-Contract-SkipWhy", "標的の到着"); // EN: "Your target arrives"
     this.Text("CyberbaneCorpo-Contract-EarlyBlind", "早いね。まだ誰もいない。近くで待ちな。じきに来る。"); // EN: "You're early. Nobody's there yet. Stay close, they won't be long."
     // The target is due, V is there, and the street is too busy or too open to bring them in.
     this.Text("CyberbaneCorpo-Contract-Stalled", "もう近いけど、何かのせいであの通りに入れないみたいだ。邪魔にならないところで少し待って。"); // EN: "They're close, and something is keeping them off that street. Step back out of the way and give it a minute."
@@ -718,6 +749,9 @@ public class CyberbaneCorpoText_jp_jp extends ModLocalizationPackage {
     this.Text("CyberbaneCorpo-Asset-LineOn", "契約：{1}の「{0}」。{2}、{3}。"); // EN: "Contract: a {0} for {1}, on {2}, {3}."
     this.Text("CyberbaneCorpo-Asset-At", "{0}"); // EN: "at {0}"
     this.Text("CyberbaneCorpo-Asset-Between", "{0}から{1}の間"); // EN: "between {0} and {1}"
+    // Under a contract's line on the Hub, while it runs.
+    this.Text("CyberbaneCorpo-Asset-LineThere", "標的は現地にいる。"); // EN: "Your target is there now."
+    this.Text("CyberbaneCorpo-Asset-LineHeld", "標的は足止めされていて通りに入れない。邪魔にならない場所まで下がれ。"); // EN: "Held up: something is keeping them off that street. Step back out of the way."
     // {0} trust, {1} clean contracts, {2} of how many
     this.Text("CyberbaneCorpo-Asset-LineTrust", "ビアンカVからの信頼：{0}。直近{2}件の契約のうちクリーンな達成は{1}件。"); // EN: "Bianca V's trust: {0}. Clean: {1} of your last {2} contracts."
     this.Text("CyberbaneCorpo-Asset-LineOpen", "逃走し、まだ追われている標的：{0}。"); // EN: "Targets who got away and are still wanted: {0}."
@@ -749,6 +783,11 @@ public class CyberbaneCorpoText_jp_jp extends ModLocalizationPackage {
     this.Text("CyberbaneCorpo-Talk-SqueezeGiven", "…わかったよ。ほら。俺から手に入れたことは黙っててくれ。"); // EN: "...Fine. Here. You didn't get it from me."
     this.Text("CyberbaneCorpo-Talk-SqueezeRefused", "報告書に載せられる前に行け。"); // EN: "Move along, before this becomes a report."
     this.Text("CyberbaneCorpo-Talk-Break", "規定の休憩か。何か聞いてるか？"); // EN: "Mandated break. Heard anything?"
+    // V asks a guard for work: an offer comes at once if V meets the requirements, or the guard says why not.
+    this.Text("CyberbaneCorpo-Talk-Work", "何か仕事はないか？"); // EN: "Got work for me?"
+    this.Text("CyberbaneCorpo-Talk-WorkYes", "担当は人事部だ。メッセージを確認してくれ。"); // EN: "Human Resources handles that. Check your messages."
+    // {0} one of the Careers sentences (CyberbaneCorpo-Careers-*, CyberbaneCorpo-Site-Careers*), in Human Resources' voice
+    this.Text("CyberbaneCorpo-Talk-WorkNo", "人事部にあんたのことを問い合わせたよ。{0}"); // EN: "Ran your name past Human Resources. {0}"
     // {0} a corporation
     this.Text("CyberbaneCorpo-Break-Whistle", "{0}の人間がファイルを持って出ていくところだ。携帯の電源は切るな。"); // EN: "One of {0}'s people is about to walk out with files. Keep your phone on."
     // {0} who has a price on V, {1} eddies
@@ -947,7 +986,7 @@ public class CyberbaneCorpoText_jp_jp extends ModLocalizationPackage {
     this.Text("CyberbaneCorpo-Guide-Payroll", "企業に雇われる"); // EN: "On the payroll"
     this.Text("CyberbaneCorpo-Guide-Payroll-Text", "企業はVのような人材を雇う。オファーはメッセージで届く。"); // EN: "The corporations hire people like you, and the offers come as texts."
     this.Text("CyberbaneCorpo-Guide-Payroll-How", "短期インターンは1社で7日間、報酬は修了時。期間中は警備担当者がVを守る。\n顧問契約は同盟企業からの連絡に1週間応じる契約で、報酬は前払いだ。呼び出しには応じること。\n途中で辞めると、翌日に退職面談の担当部隊が訪ねてくる。\n合間には競合の運び屋や貨物の阻止、敵対的買収、内部告発者のファイル回収、秘密施設の仕事も来る。"); // EN: "The Temporary Internship Program is seven days with one corporation, paid at the end, and an officer guards you.\nThe Retainer is a week on call for a corporation that counts you as an ally, paid up front. Answer when they call.\nQuit early and an exit interview team visits you the next day.\nOther work comes in between: a competitor's courier or freight to stop, a hostile takeover, a whistleblower's files or a black site."
-    this.Text("CyberbaneCorpo-Guide-Payroll-Do", "メッセージに返信するか、企業のファイルからオファーを承諾する。\nどの仕事にもマップ上の場所と時刻がある。少しの遅刻なら相手は待つ。"); // EN: "Answer the text, or accept the offer on the corporation's file.\nEvery job has a place on your map and a time. If you're late, they wait a while."
+    this.Text("CyberbaneCorpo-Guide-Payroll-Do", "メッセージに返信するか、企業のファイルからオファーを承諾する。警備員に「何か仕事はないか？」と尋ねれば、条件を満たしていればすぐにオファーが届く。\nどの仕事にもマップ上の場所と時刻がある。少しの遅刻なら相手は待つ。"); // EN: "Answer the text, or accept on their file. Ask one of their guards \"Got work for me?\": if you qualify, an offer comes at once.\nEvery job has a place on your map and a time. If you're late, they wait a while."
     this.Text("CyberbaneCorpo-Guide-Payroll-Settings", "「インターンと顧問契約」で両方を無効にできる。他の仕事の間隔は「市内イベントの頻度」で調整する。"); // EN: "\"The Internship and the Retainer\" switches those off, and \"How often city events come\" sets the pace for the rest."
     this.Text("CyberbaneCorpo-Guide-Asset", "エージェント"); // EN: "The Asset"
     this.Text("CyberbaneCorpo-Guide-Asset-Text", "ビアンカVは別口の契約も持ち込む。標的、護衛、場所、時刻、条件が提示される。"); // EN: "Bianca V also offers contracts of another kind: a target, their guards, a place, a time, and terms."
@@ -963,4 +1002,8 @@ public class CyberbaneCorpoText_jp_jp extends ModLocalizationPackage {
     this.Text("CyberbaneCorpo-Guide-Mods-How", "Browser Extension Frameworkで、すべてのコンピューターのブラウザーにパートナー・ネットが加わる。ファイル、各種サービス、キャリア、投資家向け窓口、進行中の契約がそろっている。\nNCSEかNight City Exchangeを入れると、株の保有が待遇に反映される。小口保有でも警戒度の上昇が遅くなり、増やせばパートナーコードがもらえ、懸賞金の対象から外れる。\n保有を増やすと取締役に就任でき、「取締役会指令：Vのファイルを閉鎖」を使えるようになる。\nArasaka Office Jobを入れると、アラサカに勤務している間は身内と見なされ、追っ手が来ない。"); // EN: "With the Browser Extension Framework, every computer's browser has Partner Net, with your files, every service as a button, careers, investor relations and your contracts.\nWith NCSE or Night City Exchange, the stock you hold counts. A little makes your file grow slower, and more brings a partner code and no price on your head.\nHigher up there's a seat on the board, and at the top you can press \"Board directive: close my file\".\nWith Arasaka Office Job, while you work at Arasaka they treat you as one of their own and send nobody after you."
     this.Text("CyberbaneCorpo-Guide-Mods-Settings", "「ハブにもVのファイルを表示」をオンにすると、パートナー・ネット導入時もハブにファイルが残る。\n「企業株式」で株に関する機能を無効化できる。"); // EN: "\"Your File on the Hub as well\" keeps your files on the Hub when Partner Net has them.\n\"Stock in the corporations\" turns the stock part off."
   }
+
+  // CyberBane - Corpo Expansion no longer has these lines (or their keys are misspelt). Kept here, switched off,
+  // in case you want the words back; delete them when you are done.
+  // this.Text("CyberbaneCorpo-Site-CareersOpen", "クレド{0}以上の契約業者へ、募集をメッセージでお送りします。当社との関係が同盟でファイルに問題がなければ顧問契約を、区分が「認知済み」以下であればインターンをご案内します。");
 }
