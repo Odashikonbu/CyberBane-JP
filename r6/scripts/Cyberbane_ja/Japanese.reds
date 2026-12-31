@@ -339,9 +339,9 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Settings-SafeZoneSpawns", "安全地帯への敵出現を許可"); // EN: "Allow spawns in safe areas"
     this.Text("Cyberbane-Settings-QuestAreas", "クエストエリアを避ける"); // EN: "Stay out of quest areas"
     // NEW: translate this line
-    this.Text("Cyberbane-Settings-StoryWaits", "Wait for conversations and the story"); // EN: "Wait for conversations and the story"
+    this.Text("Cyberbane-Settings-StoryWaits", "会話中やストーリー進行中は追手を待機させる"); // EN: "Wait for conversations and the story"
     // NEW: translate this line
-    this.Text("Cyberbane-Settings-StoryWaits-Desc", "Nobody is sent after you while you talk, shop or loot, while the story limits what you can do, or while somebody from the story is with you. Turn it off if the Hub keeps saying you are talking or in a story when you are not. Off, people can walk in on a conversation or a job, even where you can't draw. Cutscenes stay protected."); // EN: "Nobody is sent after you while you talk, shop or loot, while the story limits what you can do, or while somebody from the story is with you. Turn it off if the Hub keeps saying you are talking or in a story when you are not. Off, people can walk in on a conversation or a job, even where you can't draw. Cutscenes stay protected."
+    this.Text("Cyberbane-Settings-StoryWaits-Desc", "会話、買い物、物資の回収中や、ストーリーによる行動制限中、ストーリー上の人物が同行している間は、追手が送り込まれない。該当しないのにハブで「会話中」や「ストーリー進行中」と表示され続ける場合はオフにする。オフにすると、武器を抜けない場所でも、会話や仕事の最中に追手が現れることがある。カットシーン中は設定にかかわらず追手が現れない。"); // EN: "Nobody is sent after you while you talk, shop or loot, while the story limits what you can do, or while somebody from the story is with you. Turn it off if the Hub keeps saying you are talking or in a story when you are not. Off, people can walk in on a conversation or a job, even where you can't draw. Cutscenes stay protected."
     this.Text("Cyberbane-Settings-QuestAreaRadius", "クエストエリアの半径（m）"); // EN: "Quest area size (metres)"
     this.Text("Cyberbane-Settings-QuestAreas-Desc", "進行中の任務（追跡指定の有無を問わない）、会話中、立入制限区域では追手が新たに送られず、すでに出現している追手もVが出るまで待つ。発見済みでも同様。ストーリーの専用シーンは設定にかかわらず保護される。"); // EN: "Nobody is sent after you while you are on a job (any active one, tracked or not), in a conversation or in a restricted area, and hunters already out hold back until you leave it, even once they have found you. The story's own scenes are protected whatever this is set to."
     this.Text("Cyberbane-Settings-QuestAreaRadius-Desc", "進行中の目標から、何m以内をクエストエリアと判定するか。80mでほぼすべての依頼地点を覆う。"); // EN: "How close to an active objective counts as being on the job. 80 covers almost every gig site."
@@ -447,9 +447,9 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Settings-RumorSpread", "噂の拡散範囲"); // EN: "Rumor spread"
     this.Text("Cyberbane-Settings-StreetCredFloor", "ストリートクレドによる最低評判"); // EN: "Street Cred reputation floor"
     // NEW: translate this line
-    this.Text("Cyberbane-Settings-StreetCredCap", "Low Street Cred holds your name back"); // EN: "Low Street Cred holds your name back"
+    this.Text("Cyberbane-Settings-StreetCredCap", "ストリートクレドで名声の上限を設定"); // EN: "Low Street Cred holds your name back"
     // NEW: translate this line
-    this.Text("Cyberbane-Settings-StreetCredCap-Desc", "Your Renown can't rise above what your Street Cred allows, and drops with it if another mod lowers it. Nothing you did is lost: your name comes back as your Street Cred does. Off by default."); // EN: "Your Renown can't rise above what your Street Cred allows, and drops with it if another mod lowers it. Nothing you did is lost: your name comes back as your Street Cred does. Off by default."
+    this.Text("Cyberbane-Settings-StreetCredCap-Desc", "名声の上限は現在のストリートクレドに応じて決まる。他のMODでストリートクレドが下がると、名声もそれに応じて下がる。これまでの実績は保持され、ストリートクレドが戻れば名声も回復する。初期設定はオフ。"); // EN: "Your Renown can't rise above what your Street Cred allows, and drops with it if another mod lowers it. Nothing you did is lost: your name comes back as your Street Cred does. Off by default."
 
     // ---- Settings: civilians --------------------------------------------
     this.Text("Cyberbane-Settings-CivReactions", "民間人の反応"); // EN: "Civilian reactions"
@@ -1111,7 +1111,7 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     // {0} a title of V's
     this.Text("Cyberbane-DeedEngine-HeardThemCallingYouToday", "今日、あんたを{0}って呼んでる奴らがいたぞ。"); // EN: "Heard them calling you {0} today."
     // NEW: translate this line
-    this.Text("Cyberbane-DeedEngine-ArasakaBlamesYou", "Arasaka has your name down for what happened at Konpeki Plaza. They're hostile to you now, and it will take a while to blow over."); // EN: "Arasaka has your name down for what happened at Konpeki Plaza. They're hostile to you now, and it will take a while to blow over."
+    this.Text("Cyberbane-DeedEngine-ArasakaBlamesYou", "紺碧プラザでの一件で、アラサカに目をつけられた。アラサカはVに敵対しており、ほとぼりが冷めるまでにはしばらくかかる。"); // EN: "Arasaka has your name down for what happened at Konpeki Plaza. They're hostile to you now, and it will take a while to blow over."
     this.Text("Cyberbane-DeedEngine-YourNameCameUpAgainToday", "今日もお前の名を耳にした。ずいぶん広まってる。"); // EN: "Your name came up again today. It is getting around."
   }
 
@@ -4667,7 +4667,7 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Hud-HowWidelyNightCityKnowsYour", "ナイトシティにどれだけ名が知られているか。"); // EN: "How widely Night City knows your name."
     // {0} a number
     // NEW: translate this line
-    this.Text("Cyberbane-Hud-HeldDownByYourStreetCred", "Held down by your low Street Cred. What you have done is worth {0}."); // EN: "Held down by your low Street Cred. What you have done is worth {0}."
+    this.Text("Cyberbane-Hud-HeldDownByYourStreetCred", "ストリートクレドが低いため、名声に上限が適用中。実際の活動による名声：{0}。"); // EN: "Held down by your low Street Cred. What you have done is worth {0}."
     this.Text("Cyberbane-Hud-HeldHereByYourStreetCred", "ストリートクレドによる最低値が適用中。実際の活動による名声：{0}。"); // EN: "Held here by your Street Cred. What you have done counts {0} so far."
     // {0} a number
     this.Text("Cyberbane-Hud-HowFrighteningYouAreTheStreet", "Vが与える恐怖。街の評価は{0}。この値が高いと相手が引き下がる。"); // EN: "How frightening you are. The street reads it as {0}: that is what makes people back off."
@@ -8886,7 +8886,7 @@ public class CyberbaneText_jp_jp extends ModLocalizationPackage {
     this.Text("Cyberbane-Tracking-SawYourRivalAskThemPay", "ライバルを目撃した人物。話を聞くか金で口止めしろ。さもないと先回りして警告されるかもしれない。"); // EN: "Saw your Rival. Ask them, pay them, or they may run ahead and warn them."
     this.Text("Cyberbane-Tracking-WalkingTheirTurf", "縄張りを巡回中。"); // EN: "Walking their turf."
     // NEW: translate this line
-    this.Text("Cyberbane-Tracking-TheOneYouAreAfter", "The one you're after."); // EN: "The one you're after."
+    this.Text("Cyberbane-Tracking-TheOneYouAreAfter", "追跡中の標的。"); // EN: "The one you're after."
     this.Text("Cyberbane-Tracking-HangingOutOnTheirOwnStreets", "自分たちの縄張りでたむろしている。ギャングの事情を聞ける相手だ。"); // EN: "Hanging out on their own streets. Somebody of theirs to talk to."
   }
 
